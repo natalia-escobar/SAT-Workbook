@@ -13686,7 +13686,7 @@ export const questions = [
     },
 
     {
-        id: "Par-YInt-3-AQ-1",
+        id: "Par44799",
         topic: "parabola",
         subtopic: "y-intercept",
         problem: 3,
@@ -13890,7 +13890,7 @@ export const questions = [
     },
 
     {
-        id: "Par-YInt-4-GP-1",
+        id: "Par21255",
         topic: "parabola",
         subtopic: "y-intercept",
         problem: 4,

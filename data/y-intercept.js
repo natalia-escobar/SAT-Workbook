@@ -25,13 +25,13 @@ const yIntercept = {
       ...asWorked(["Par-YInt-3-E-1"]),
       ...asGuided(["Par-YInt-3-GP-1"]),
       practice: asPractice(["Par-YInt-3-Q-1","Par-YInt-3-Q-2"]),
-      additionalPractice: asAdditional(["Par-YInt-3-AQ-1","Par-YInt-3-AQ-2","Par-YInt-3-AQ-3","Par-YInt-3-AQ-4"]),
+      additionalPractice: asAdditional(["Par44799","Par-YInt-3-AQ-2","Par-YInt-3-AQ-3","Par-YInt-3-AQ-4"]),
     },
 
     // Problem 4
     {
       ...asWorked(["Par-YInt-4-E-1"]),
-      ...asGuided(["Par-YInt-4-GP-1"]),
+      ...asGuided(["Par21255"]),
       practice: asPractice(["Par-YInt-4-Q-1","Par-YInt-4-Q-2"]),
       additionalPractice: asAdditional(["Par-YInt-4-AQ-1","Par-YInt-4-AQ-2","Par-YInt-4-AQ-3","Par-YInt-4-AQ-4"]),
     },

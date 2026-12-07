@@ -6,7 +6,7 @@ const amuniLesson4 = {
     problems: asClassroom(
         [
             "Par-YInt-4-E-1",
-            "Par-YInt-4-GP-1",
+            "Par21255",
             "Par-YInt-4-Q-1",
             "Par-YInt-4-AQ-1",
             "Par-YInt-4-AQ-2",

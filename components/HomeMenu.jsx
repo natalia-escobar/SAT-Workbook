@@ -102,6 +102,7 @@ export default function HomeMenu({ showDdcus }) {
         </Collapsible>
         <Collapsible title="Y-Intercept" defaultOpen={false}>
           <Card href="/workbook/parabola/quadratic-functions-graphs-and-points/y-intercept" title="Y-Intercept" />
+          <Card href="/workbook/parabola/quadratic-functions-graphs-and-points/y-intercept/quiz" title="Y-Intercept Quiz" kind="quiz" />
         </Collapsible>
         <Collapsible title="Vertex" defaultOpen={false}>
           <Card href="/workbook/parabola/quadratic-functions-graphs-and-points/vertex" title="Vertex" />
