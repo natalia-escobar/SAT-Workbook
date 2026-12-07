@@ -13379,7 +13379,7 @@ export const questions = [
             </div>
             <div class="mc-choice">
             <span class="mc-label">B</span>
-            <span>\\( \\frac{17}{2} \\)</span>
+            <span>\\( -\\frac{12}{2} \\)</span>
             </div>
             <div class="mc-choice correct">
             <span class="mc-label">C</span>
@@ -15554,7 +15554,7 @@ export const questions = [
     // Parabola - Vertex
 
     {
-    id: "Par-Vert-1-E-1",
+    id: "Par14528",
     topic: "parabola",
     subtopic: "vertex",
     problem: 1,
@@ -15599,7 +15599,7 @@ export const questions = [
   },
  
   {
-    id: "Par-Vert-1-GP-1",
+    id: "Par43778",
     topic: "parabola",
     subtopic: "vertex",
     problem: 1,
@@ -15644,7 +15644,7 @@ export const questions = [
   },
  
   {
-    id: "Par-Vert-1-Q-1",
+    id: "Par14410",
     topic: "parabola",
     subtopic: "vertex",
     problem: 1,
@@ -15685,7 +15685,7 @@ export const questions = [
   },
  
   {
-    id: "Par-Vert-1-Q-2",
+    id: "Par37818",
     topic: "parabola",
     subtopic: "vertex",
     problem: 1,
@@ -15726,7 +15726,7 @@ export const questions = [
   },
 
   {
-    id: "Par-Vert-1-AQ-1",
+    id: "Par13370",
     topic: "parabola",
     subtopic: "vertex",
     problem: 1,
@@ -15766,7 +15766,7 @@ export const questions = [
   },
 
   {
-    id: "Par-Vert-1-AQ-2",
+    id: "Par88716",
     topic: "parabola",
     subtopic: "vertex",
     problem: 1,
@@ -15806,7 +15806,7 @@ export const questions = [
   },
 
   {
-    id: "Par-Vert-1-AQ-3",
+    id: "Par51052",
     topic: "parabola",
     subtopic: "vertex",
     problem: 1,
@@ -15846,7 +15846,7 @@ export const questions = [
   },
 
   {
-    id: "Par-Vert-1-AQ-4",
+    id: "Par67506",
     topic: "parabola",
     subtopic: "vertex",
     problem: 1,

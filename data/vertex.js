@@ -8,14 +8,14 @@ const vertex = {
     // Problem 1
 
     {
-      ...asWorked("Par-Vert-1-E-1"),
-      ...asGuided("Par-Vert-1-GP-1"),
-      practice: asPractice(["Par-Vert-1-Q-1", "Par-Vert-1-Q-2"]),
+      ...asWorked("Par14528"),
+      ...asGuided("Par43778"),
+      practice: asPractice(["Par14410", "Par37818"]),
       additionalPractice: asAdditional([
-        "Par-Vert-1-AQ-1",
-        "Par-Vert-1-AQ-2",
-        "Par-Vert-1-AQ-3",
-        "Par-Vert-1-AQ-4",
+        "Par13370",
+        "Par88716",
+        "Par51052",
+        "Par67506",
       ]),
     },
 
