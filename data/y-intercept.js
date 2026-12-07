@@ -38,10 +38,10 @@ const yIntercept = {
 
     // Problem 5
     {
-      ...asWorked(["Par-YInt-5-E-1"]),
-      ...asGuided(["Par-YInt-5-GP-1"]),
-      practice: asPractice(["Par-YInt-5-Q-1","Par-YInt-5-Q-2"]),
-      additionalPractice: asAdditional(["Par-YInt-5-AQ-1","Par-YInt-5-AQ-2","Par-YInt-5-AQ-3","Par-YInt-5-AQ-4"]),
+      ...asWorked(["Par72857"]),
+      ...asGuided(["Par90047"]),
+      practice: asPractice(["Par65114","Par97762"]),
+      additionalPractice: asAdditional(["Par99355","Par93627","Par86241","Par75862"]),
     },
 
     // Problem 6
@@ -54,10 +54,10 @@ const yIntercept = {
 
     // Problem 7
     {
-      ...asWorked(["Par-YInt-7-E-1"]),
-      ...asGuided(["Par-YInt-7-GP-1"]),
-      practice: asPractice(["Par-YInt-7-Q-1","Par-YInt-7-Q-2"]),
-      additionalPractice: asAdditional(["Par-YInt-7-AQ-1","Par-YInt-7-AQ-2","Par-YInt-7-AQ-3","Par-YInt-7-AQ-4"]),
+      ...asWorked(["Par13517"]),
+      ...asGuided(["Par55209"]),
+      practice: asPractice(["Par84465","Par42054"]),
+      additionalPractice: asAdditional(["Par13031","Par38785","Par19287","Par17548"]),
     },
 
     // Problem 8

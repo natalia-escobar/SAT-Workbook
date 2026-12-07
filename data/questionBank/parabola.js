@@ -14178,7 +14178,7 @@ export const questions = [
     },
 
     {
-        id: "Par-YInt-5-E-1",
+        id: "Par72857",
         topic: "parabola",
         subtopic: "y-intercept",
         problem: 5,
@@ -14228,7 +14228,7 @@ export const questions = [
     },
 
     {
-        id: "Par-YInt-5-GP-1",
+        id: "Par90047",
         topic: "parabola",
         subtopic: "y-intercept",
         problem: 5,
@@ -14278,7 +14278,7 @@ export const questions = [
     },
 
     {
-        id: "Par-YInt-5-Q-1",
+        id: "Par65114",
         topic: "parabola",
         subtopic: "y-intercept",
         problem: 5,
@@ -14315,7 +14315,7 @@ export const questions = [
     },
 
     {
-        id: "Par-YInt-5-Q-2",
+        id: "Par97762",
         topic: "parabola",
         subtopic: "y-intercept",
         problem: 5,
@@ -14352,7 +14352,7 @@ export const questions = [
     },
 
     {
-        id: "Par-YInt-5-AQ-1",
+        id: "Par99355",
         topic: "parabola",
         subtopic: "y-intercept",
         problem: 5,
@@ -14390,7 +14390,7 @@ export const questions = [
     },
 
     {
-        id: "Par-YInt-5-AQ-2",
+        id: "Par93627",
         topic: "parabola",
         subtopic: "y-intercept",
         problem: 5,
@@ -14428,7 +14428,7 @@ export const questions = [
     },
 
     {
-        id: "Par-YInt-5-AQ-3",
+        id: "Par86241",
         topic: "parabola",
         subtopic: "y-intercept",
         problem: 5,
@@ -14466,7 +14466,7 @@ export const questions = [
     },
 
     {
-        id: "Par-YInt-5-AQ-4",
+        id: "Par75862",
         topic: "parabola",
         subtopic: "y-intercept",
         problem: 5,
@@ -14944,7 +14944,7 @@ export const questions = [
     },
 
     {
-        id: "Par-YInt-7-E-1",
+        id: "Par13517",
         topic: "parabola",
         subtopic: "y-intercept",
         problem: 7,
@@ -14999,7 +14999,7 @@ export const questions = [
     },
 
     {
-        id: "Par-YInt-7-GP-1",
+        id: "Par55209",
         topic: "parabola",
         subtopic: "y-intercept",
         problem: 7,
@@ -15054,7 +15054,7 @@ export const questions = [
     },
 
     {
-        id: "Par-YInt-7-Q-1",
+        id: "Par84465",
         topic: "parabola",
         subtopic: "y-intercept",
         problem: 7,
@@ -15078,7 +15078,7 @@ export const questions = [
     },
 
     {
-        id: "Par-YInt-7-Q-2",
+        id: "Par42054",
         topic: "parabola",
         subtopic: "y-intercept",
         problem: 7,
@@ -15102,7 +15102,7 @@ export const questions = [
     },
 
     {
-        id: "Par-YInt-7-AQ-1",
+        id: "Par13031",
         topic: "parabola",
         subtopic: "y-intercept",
         problem: 7,
@@ -15126,7 +15126,7 @@ export const questions = [
     },
 
     {
-        id: "Par-YInt-7-AQ-2",
+        id: "Par38785",
         topic: "parabola",
         subtopic: "y-intercept",
         problem: 7,
@@ -15150,7 +15150,7 @@ export const questions = [
     },
 
     {
-        id: "Par-YInt-7-AQ-3",
+        id: "Par19287",
         topic: "parabola",
         subtopic: "y-intercept",
         problem: 7,
@@ -15174,7 +15174,7 @@ export const questions = [
     },
 
     {
-        id: "Par-YInt-7-AQ-4",
+        id: "Par17548",
         topic: "parabola",
         subtopic: "y-intercept",
         problem: 7,
