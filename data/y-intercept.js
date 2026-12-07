@@ -6,18 +6,18 @@ const yIntercept = {
   workedProblems: [
     // Problem 1
     {
-      ...asWorked(["Par-YInt-1-E-1"]),
-      ...asGuided(["Par-YInt-1-GP-1"]),
-      practice: asPractice(["Par-YInt-1-Q-1","Par-YInt-1-Q-2"]),
-      additionalPractice: asAdditional(["Par-YInt-1-AQ-1","Par-YInt-1-AQ-2","Par-YInt-1-AQ-3","Par-YInt-1-AQ-4"]),
+      ...asWorked(["Par70373"]),
+      ...asGuided(["Par64795"]),
+      practice: asPractice(["Par52998","Par52777"]),
+      additionalPractice: asAdditional(["Par44396","Par89177","Par23410","Par80558"]),
     },
 
     // Problem 2
     {
-      ...asWorked(["Par-YInt-2-E-1"]),
-      ...asGuided(["Par-YInt-2-GP-1"]),
-      practice: asPractice(["Par-YInt-2-Q-1","Par-YInt-2-Q-2"]),
-      additionalPractice: asAdditional(["Par-YInt-2-AQ-1","Par-YInt-2-AQ-2","Par-YInt-2-AQ-3","Par-YInt-2-AQ-4"]),
+      ...asWorked(["Par95921"]),
+      ...asGuided(["Par72550"]),
+      practice: asPractice(["Par75068","Par68539"]),
+      additionalPractice: asAdditional(["Par89022","Par36176","Par60944","Par83398"]),
     },
 
     // Problem 3
@@ -46,10 +46,10 @@ const yIntercept = {
 
     // Problem 6
     {
-      ...asWorked(["Par-YInt-6-E-1","Par-YInt-6-E-2","Par-YInt-6-E-3","Par-YInt-6-E-4","Par-YInt-6-E-5"]),
-      ...asGuided(["Par-YInt-6-GP-1","Par-YInt-6-GP-2","Par-YInt-6-GP-3","Par-YInt-6-GP-4"]),
-      practice: asPractice(["Par-YInt-6-Q-1","Par-YInt-6-Q-2"]),
-      additionalPractice: asAdditional(["Par-YInt-6-AQ-1","Par-YInt-6-AQ-2","Par-YInt-6-AQ-3"]),
+      ...asWorked(["Par19703","Par20781","Par75590","Par12271","Par65514"]),
+      ...asGuided(["Par96045","Par45731","Par66706","Par21111"]),
+      practice: asPractice(["Par98837","Par24831"]),
+      additionalPractice: asAdditional(["Par68295","Par77863","Par54234"]),
     },
 
     // Problem 7
@@ -62,10 +62,10 @@ const yIntercept = {
 
     // Problem 8
     {
-      ...asWorked(["Par-YInt-8-E-1"]),
-      ...asGuided(["Par-YInt-8-GP-1"]),
-      practice: asPractice(["Par-YInt-8-Q-1","Par-YInt-8-Q-2"]),
-      additionalPractice: asAdditional(["Par-YInt-8-AQ-1","Par-YInt-8-AQ-2","Par-YInt-8-AQ-3","Par-YInt-8-AQ-4"]),
+      ...asWorked(["Par16540"]),
+      ...asGuided(["Par88524"]),
+      practice: asPractice(["Par53325","Par21426"]),
+      additionalPractice: asAdditional(["Par64774","Par20571","Par88311","Par21187"]),
     },
   ],
 };

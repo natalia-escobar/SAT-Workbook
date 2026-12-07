@@ -105,8 +105,6 @@ export default function HomeMenu({ showDdcus }) {
         </Collapsible>
         <Collapsible title="Vertex" defaultOpen={false}>
           <Card href="/workbook/parabola/quadratic-functions-graphs-and-points/vertex" title="Vertex" />
-          <Card href="/workbook/parabola/quadratic-functions-graphs-and-points/x-intercept" title="X-Intercept" />
-          <Card href="/workbook/parabola/quadratic-functions-graphs-and-points/discriminant-theory" title="Discriminant Theory" />
         </Collapsible>
         <Collapsible title="X-Intercept" defaultOpen={false}>
           <Card href="/workbook/parabola/quadratic-functions-graphs-and-points/x-intercept" title="X-Intercept" />

@@ -12720,7 +12720,7 @@ export const questions = [
     // Parabola - Y-Intercept
 
     {
-        id: "Par-YInt-1-E-1",
+        id: "Par70373",
         topic: "parabola",
         subtopic: "y-intercept",
         problem: 1,
@@ -12776,7 +12776,7 @@ export const questions = [
     },
 
     {
-        id: "Par-YInt-1-GP-1",
+        id: "Par64795",
         topic: "parabola",
         subtopic: "y-intercept",
         problem: 1,
@@ -12835,7 +12835,7 @@ export const questions = [
     },
 
     {
-        id: "Par-YInt-1-Q-1",
+        id: "Par52998",
         topic: "parabola",
         subtopic: "y-intercept",
         problem: 1,
@@ -12887,7 +12887,7 @@ export const questions = [
     },
 
     {
-        id: "Par-YInt-1-Q-2",
+        id: "Par52777",
         topic: "parabola",
         subtopic: "y-intercept",
         problem: 1,
@@ -12939,7 +12939,7 @@ export const questions = [
     },
 
     {
-        id: "Par-YInt-1-AQ-1",
+        id: "Par44396",
         topic: "parabola",
         subtopic: "y-intercept",
         problem: 1,
@@ -12987,7 +12987,7 @@ export const questions = [
     },
 
     {
-        id: "Par-YInt-1-AQ-2",
+        id: "Par89177",
         topic: "parabola",
         subtopic: "y-intercept",
         problem: 1,
@@ -13035,7 +13035,7 @@ export const questions = [
     },
 
     {
-        id: "Par-YInt-1-AQ-3",
+        id: "Par23410",
         topic: "parabola",
         subtopic: "y-intercept",
         problem: 1,
@@ -13083,7 +13083,7 @@ export const questions = [
     },
 
     {
-        id: "Par-YInt-1-AQ-4",
+        id: "Par80558",
         topic: "parabola",
         subtopic: "y-intercept",
         problem: 1,
@@ -13131,7 +13131,7 @@ export const questions = [
     },
 
     {
-        id: "Par-YInt-2-E-1",
+        id: "Par95921",
         topic: "parabola",
         subtopic: "y-intercept",
         problem: 2,
@@ -13165,7 +13165,7 @@ export const questions = [
     },
 
     {
-        id: "Par-YInt-2-GP-1",
+        id: "Par72550",
         topic: "parabola",
         subtopic: "y-intercept",
         problem: 2,
@@ -13220,7 +13220,7 @@ export const questions = [
     },
 
     {
-        id: "Par-YInt-2-Q-1",
+        id: "Par75068",
         topic: "parabola",
         subtopic: "y-intercept",
         problem: 2,
@@ -13268,7 +13268,7 @@ export const questions = [
     },
 
     {
-        id: "Par-YInt-2-Q-2",
+        id: "Par68539",
         topic: "parabola",
         subtopic: "y-intercept",
         problem: 2,
@@ -13316,7 +13316,7 @@ export const questions = [
     },
 
     {
-        id: "Par-YInt-2-AQ-1",
+        id: "Par89022",
         topic: "parabola",
         subtopic: "y-intercept",
         problem: 2,
@@ -13364,7 +13364,7 @@ export const questions = [
     },
 
     {
-        id: "Par-YInt-2-AQ-2",
+        id: "Par36176",
         topic: "parabola",
         subtopic: "y-intercept",
         problem: 2,
@@ -13412,7 +13412,7 @@ export const questions = [
     },
 
     {
-        id: "Par-YInt-2-AQ-3",
+        id: "Par60944",
         topic: "parabola",
         subtopic: "y-intercept",
         problem: 2,
@@ -13460,7 +13460,7 @@ export const questions = [
     },
 
     {
-        id: "Par-YInt-2-AQ-4",
+        id: "Par83398",
         topic: "parabola",
         subtopic: "y-intercept",
         problem: 2,
@@ -14504,7 +14504,7 @@ export const questions = [
     },
 
     {
-        id: "Par-YInt-6-E-1",
+        id: "Par19703",
         topic: "parabola",
         subtopic: "y-intercept",
         problem: 6,
@@ -14542,7 +14542,7 @@ export const questions = [
     },
 
     {
-        id: "Par-YInt-6-E-2",
+        id: "Par20781",
         topic: "parabola",
         subtopic: "y-intercept",
         problem: 6,
@@ -14580,7 +14580,7 @@ export const questions = [
     },
 
     {
-        id: "Par-YInt-6-E-3",
+        id: "Par75590",
         topic: "parabola",
         subtopic: "y-intercept",
         problem: 6,
@@ -14624,7 +14624,7 @@ export const questions = [
     },
 
     {
-        id: "Par-YInt-6-E-4",
+        id: "Par12271",
         topic: "parabola",
         subtopic: "y-intercept",
         problem: 6,
@@ -14664,7 +14664,7 @@ export const questions = [
     },
 
     {
-        id: "Par-YInt-6-E-5",
+        id: "Par65514",
         topic: "parabola",
         subtopic: "y-intercept",
         problem: 6,
@@ -14711,7 +14711,7 @@ export const questions = [
     },
 
     {
-        id: "Par-YInt-6-GP-1",
+        id: "Par96045",
         topic: "parabola",
         subtopic: "y-intercept",
         problem: 6,
@@ -14737,7 +14737,7 @@ export const questions = [
     },
 
     {
-        id: "Par-YInt-6-GP-2",
+        id: "Par45731",
         topic: "parabola",
         subtopic: "y-intercept",
         problem: 6,
@@ -14763,7 +14763,7 @@ export const questions = [
     },
 
     {
-        id: "Par-YInt-6-GP-3",
+        id: "Par66706",
         topic: "parabola",
         subtopic: "y-intercept",
         problem: 6,
@@ -14795,7 +14795,7 @@ export const questions = [
     },
 
     {
-        id: "Par-YInt-6-GP-4",
+        id: "Par21111",
         topic: "parabola",
         subtopic: "y-intercept",
         problem: 6,
@@ -14823,7 +14823,7 @@ export const questions = [
     },
 
     {
-        id: "Par-YInt-6-Q-1",
+        id: "Par98837",
         topic: "parabola",
         subtopic: "y-intercept",
         problem: 6,
@@ -14842,7 +14842,7 @@ export const questions = [
     },
 
     {
-        id: "Par-YInt-6-Q-2",
+        id: "Par24831",
         topic: "parabola",
         subtopic: "y-intercept",
         problem: 6,
@@ -14867,7 +14867,7 @@ export const questions = [
     },
 
     {
-        id: "Par-YInt-6-AQ-1",
+        id: "Par68295",
         topic: "parabola",
         subtopic: "y-intercept",
         problem: 6,
@@ -14888,7 +14888,7 @@ export const questions = [
     },
 
     {
-        id: "Par-YInt-6-AQ-2",
+        id: "Par77863",
         topic: "parabola",
         subtopic: "y-intercept",
         problem: 6,
@@ -14916,7 +14916,7 @@ export const questions = [
     },
 
     {
-        id: "Par-YInt-6-AQ-3",
+        id: "Par54234",
         topic: "parabola",
         subtopic: "y-intercept",
         problem: 6,
@@ -15198,7 +15198,7 @@ export const questions = [
     },
 
     {
-        id: "Par-YInt-8-E-1",
+        id: "Par16540",
         topic: "parabola",
         subtopic: "y-intercept",
         problem: 8,
@@ -15252,7 +15252,7 @@ export const questions = [
     },
 
     {
-        id: "Par-YInt-8-GP-1",
+        id: "Par88524",
         topic: "parabola",
         subtopic: "y-intercept",
         problem: 8,
@@ -15306,7 +15306,7 @@ export const questions = [
     },
 
     {
-        id: "Par-YInt-8-Q-1",
+        id: "Par53325",
         topic: "parabola",
         subtopic: "y-intercept",
         problem: 8,
@@ -15347,7 +15347,7 @@ export const questions = [
     },
 
     {
-        id: "Par-YInt-8-Q-2",
+        id: "Par21426",
         topic: "parabola",
         subtopic: "y-intercept",
         problem: 8,
@@ -15388,7 +15388,7 @@ export const questions = [
     },
 
     {
-        id: "Par-YInt-8-AQ-1",
+        id: "Par64774",
         topic: "parabola",
         subtopic: "y-intercept",
         problem: 8,
@@ -15429,7 +15429,7 @@ export const questions = [
     },
 
     {
-        id: "Par-YInt-8-AQ-2",
+        id: "Par20571",
         topic: "parabola",
         subtopic: "y-intercept",
         problem: 8,
@@ -15470,7 +15470,7 @@ export const questions = [
     },
 
     {
-        id: "Par-YInt-8-AQ-3",
+        id: "Par88311",
         topic: "parabola",
         subtopic: "y-intercept",
         problem: 8,
@@ -15511,7 +15511,7 @@ export const questions = [
     },
 
     {
-        id: "Par-YInt-8-AQ-4",
+        id: "Par21187",
         topic: "parabola",
         subtopic: "y-intercept",
         problem: 8,
@@ -36541,6 +36541,49 @@ export const questions = [
       <div class="mc-choice">
         <span class="mc-label">D</span>
         <span>\\( t(x) = 6x^2 - 16x - 11 \\)</span>
+      </div>
+    </div>`,
+    answer: "A",
+    graph: null,
+    graphChoices: null,
+    steps: [],
+    screenshot: "",
+    videoId: ""
+  },
+
+    {
+    id: "Par39233",
+    topic: "parabola",
+    subtopic: "y-intercept",
+    problem: 1,
+    questionType: "WE",
+    difficulty: 2,
+    tags: [],
+    text: `<p>The functions \\(h\\) and \\(j\\) are defined by</p>
+    <p class="eq">
+      \\( h(x) = 11x^2 + 4x - 28 \\)</p>
+    <p>and</p>
+    <p class="eq">
+      \\( j(x) = 6x^2 - 15x + 19. \\)</p>
+    <p>What is the value of</p>
+    <p class="eq">
+      \\( (h - j)(0)? \\)</p>
+    <div class="mc-choices">
+      <div class="mc-choice correct">
+        <span class="mc-label">A</span>
+        <span>\\(-47\\)</span>
+      </div>
+      <div class="mc-choice">
+        <span class="mc-label">B</span>
+        <span>\\(-9\\)</span>
+      </div>
+      <div class="mc-choice">
+        <span class="mc-label">C</span>
+        <span>\\(9\\)</span>
+      </div>
+      <div class="mc-choice">
+        <span class="mc-label">D</span>
+        <span>\\(47\\)</span>
       </div>
     </div>`,
     answer: "A",
