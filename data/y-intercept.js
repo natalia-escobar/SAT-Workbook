@@ -22,18 +22,18 @@ const yIntercept = {
 
     // Problem 3
     {
-      ...asWorked(["Par-YInt-3-E-1"]),
-      ...asGuided(["Par-YInt-3-GP-1"]),
-      practice: asPractice(["Par-YInt-3-Q-1","Par-YInt-3-Q-2"]),
-      additionalPractice: asAdditional(["Par44799","Par-YInt-3-AQ-2","Par-YInt-3-AQ-3","Par-YInt-3-AQ-4"]),
+      ...asWorked(["Par92601"]),
+      ...asGuided(["Par92601"]),
+      practice: asPractice(["Par72374","Par80934"]),
+      additionalPractice: asAdditional(["Par44799","Par18469","Par44799","Par24841"]),
     },
 
     // Problem 4
     {
-      ...asWorked(["Par-YInt-4-E-1"]),
+      ...asWorked(["Par39735"]),
       ...asGuided(["Par21255"]),
-      practice: asPractice(["Par-YInt-4-Q-1","Par-YInt-4-Q-2"]),
-      additionalPractice: asAdditional(["Par-YInt-4-AQ-1","Par-YInt-4-AQ-2","Par-YInt-4-AQ-3","Par-YInt-4-AQ-4"]),
+      practice: asPractice(["Par26799","Par61621"]),
+      additionalPractice: asAdditional(["Par55334","Par58609","Par48927","Par24748"]),
     },
 
     // Problem 5

@@ -1,0 +1,84 @@
+{
+  "ranAt": "2026-12-08T16:14:33.206Z",
+  "renames": [
+    {
+      "from": "Par-YInt-3-AQ-2",
+      "to": "Par18469",
+      "events": 4,
+      "notes": 0
+    },
+    {
+      "from": "Par-YInt-3-AQ-4",
+      "to": "Par24841",
+      "events": 2,
+      "notes": 0
+    },
+    {
+      "from": "Par-YInt-3-E-1",
+      "to": "Par92601",
+      "events": 25,
+      "notes": 1
+    },
+    {
+      "from": "Par-YInt-3-GP-1",
+      "to": "Par92601",
+      "events": 6,
+      "notes": 2
+    },
+    {
+      "from": "Par-YInt-3-Q-1",
+      "to": "Par72374",
+      "events": 1,
+      "notes": 0
+    },
+    {
+      "from": "Par-YInt-3-Q-2",
+      "to": "Par80934",
+      "events": 1,
+      "notes": 0
+    },
+    {
+      "from": "Par-YInt-4-AQ-1",
+      "to": "Par55334",
+      "events": 17,
+      "notes": 0
+    },
+    {
+      "from": "Par-YInt-4-AQ-2",
+      "to": "Par58609",
+      "events": 10,
+      "notes": 0
+    },
+    {
+      "from": "Par-YInt-4-AQ-3",
+      "to": "Par48927",
+      "events": 1,
+      "notes": 0
+    },
+    {
+      "from": "Par-YInt-4-AQ-4",
+      "to": "Par24748",
+      "events": 1,
+      "notes": 0
+    },
+    {
+      "from": "Par-YInt-4-E-1",
+      "to": "Par39735",
+      "events": 40,
+      "notes": 3
+    },
+    {
+      "from": "Par-YInt-4-Q-1",
+      "to": "Par26799",
+      "events": 11,
+      "notes": 0
+    },
+    {
+      "from": "Par-YInt-4-Q-2",
+      "to": "Par61621",
+      "events": 2,
+      "notes": 0
+    }
+  ],
+  "skippedNotes": []
+}

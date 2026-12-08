@@ -5,11 +5,11 @@ const amuniLesson4 = {
     slug: "amuni-lesson-4",
     problems: asClassroom(
         [
-            "Par-YInt-4-E-1",
+            "Par39735",
             "Par21255",
-            "Par-YInt-4-Q-1",
-            "Par-YInt-4-AQ-1",
-            "Par-YInt-4-AQ-2",
+            "Par26799",
+            "Par55334",
+            "Par58609",
             "Par99355",
             "Par93627",
             "Par19703",

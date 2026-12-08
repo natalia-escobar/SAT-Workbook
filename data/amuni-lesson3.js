@@ -37,9 +37,9 @@ const amuniLesson3 = {
     "Par-YInt-CQ-3",   // NEW — provisional id
     "Par-YInt-CQ-4",   // NEW — provisional id
     "Par-YInt-CQ-5",   // NEW — provisional id
-    "Par-YInt-3-E-1",
-    "Par-YInt-3-GP-1",
-    "Par-YInt-3-Q-1",
+    "Par92601",
+    "Par92601",
+    "Par72374",
 
     ]),
 };
