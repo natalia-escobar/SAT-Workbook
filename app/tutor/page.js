@@ -3,6 +3,7 @@
 // and then by group. Groups are created by admins on the Tutors screen.
 import Link from "next/link";
 import { getMyProfile, getMyStudents } from "@/lib/tutor";
+import { AssignWorkButton } from "@/components/AssignWork";
 
 export const dynamic = "force-dynamic";
 
@@ -63,7 +64,7 @@ function StudentCard({ s }) {
   );
 }
 
-const subhead = { fontSize: 13, fontWeight: 600, color: "#777", margin: "20px 0 0 4px" };
+const subhead = { fontSize: 13, fontWeight: 600, color: "#777", margin: "20px 0 0 4px", display: "flex", alignItems: "center", justifyContent: "space-between", gap: 12 };
 
 // One tutor's students arranged by group. A student in two groups appears under both.
 // With no groups set up yet, it's the plain list.
@@ -84,7 +85,13 @@ function GroupedStudents({ students }) {
       {sections.map((g) => (
         <div key={g.id}>
           <div style={subhead}>
-            {g.name} · {g.students.length} {g.students.length === 1 ? "student" : "students"}
+            <span>{g.name} · {g.students.length} {g.students.length === 1 ? "student" : "students"}</span>
+            {/* assign the same questions to everyone in this group */}
+            <AssignWorkButton
+              small
+              label="Assign work to group"
+              students={g.students.map((s) => ({ id: s.id, name: s.full_name }))}
+            />
           </div>
           {g.students.map((s) => <StudentCard key={`${g.id}-${s.id}`} s={s} />)}
         </div>

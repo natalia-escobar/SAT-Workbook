@@ -1,10 +1,10 @@
 // app/progress/page.js — the logged-in student's own progress.
-// Everything they've done as a timeline, newest first, split into in-class and independent
-// work (components/StudentTimeline.jsx), with quizzes inside the block where they were
-// taken. Each question is marked right or wrong. Correct answers are never shown here.
+// A simpler version of what their tutor sees (components/StudentProgress.jsx): how much of
+// each lesson they've done overall, then their questions lesson by lesson, each marked
+// right or wrong, and their quizzes. Correct answers are never shown here.
 import { redirect } from "next/navigation";
 import { getMyReport } from "@/lib/tutor";
-import StudentTimeline from "@/components/StudentTimeline";
+import StudentProgress from "@/components/StudentProgress";
 
 export const dynamic = "force-dynamic";
 
@@ -12,7 +12,7 @@ export default async function ProgressPage() {
   const report = await getMyReport();
   if (!report) redirect("/login?next=/progress");
 
-  const { quizzes: taken, workbook, classroom, timeline } = report;
+  const { quizzes: taken, workbook, classroom, overall } = report;
 
   // overall numbers (latest answer per question; latest attempt per quiz)
   const allAnswered = [...workbook, ...classroom].reduce((n, b) => n + b.attempted, 0)
@@ -29,7 +29,7 @@ export default async function ProgressPage() {
         {allAnswered ? ` · ${pct}% correct` : ""}
       </p>
 
-      <StudentTimeline timeline={timeline} viewer="student" />
+      <StudentProgress overall={overall} quizzes={taken} />
     </main>
   );
 }

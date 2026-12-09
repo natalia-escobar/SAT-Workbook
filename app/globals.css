@@ -778,3 +778,33 @@ button.app-nav-group.app-nav-sub { font-size: 13.5px; padding: 7px 12px; }
   white-space: normal;
   line-height: 1.3;
 }
+
+
+/* ── Assigned work ──────────────────────────────────────────────────────
+  Red dot above a bubble whose problem still has assigned questions to answer,
+  and the "Assigned" tag on a question. */
+.stop-strip.tracked { padding-top: 10px; }
+.stop-strip.tracked .stop.todo { position: relative; }
+.stop-strip.tracked .stop.todo::after {
+  content: "";
+  position: absolute;
+  top: -9px;
+  left: 50%;
+  width: 5px;
+  height: 5px;
+  margin-left: -2.5px;
+  border-radius: 50%;
+  background: #D13B31;
+}
+.assigned-tag {
+  display: inline-block;
+  margin-left: 10px;
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: #FCE8E8;
+  color: #A62D25;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: .02em;
+  text-transform: none;
+}

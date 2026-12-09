@@ -16,7 +16,7 @@ import useShowAnswers from "@/lib/useShowAnswers";
 import { gradeFreeResponse, asQuiz } from "@/lib/questions";
 import QuizView from "@/components/QuizView";
 import quizzes from "@/data/quizzes";
-import { logEvent, getSavedAnswers, getNotes, getLessonPosition, saveLessonPosition, getMyRole } from "@/lib/db";
+import { logEvent, getSavedAnswers, getNotes, getLessonPosition, saveLessonPosition, getMyRole, getMyAssignedIds } from "@/lib/db";
 import QuestionNote from "@/components/QuestionNote";
 
 /**
@@ -147,9 +147,16 @@ function WorkedExampleCarousel({ problem, problemIndex, showIds, showAnswers, no
   );
 }
 
-function AdditionalPracticeQuestion({ text, index, graph, graphChoices, id, showIds, showAnswers, container, savedAnswer, onAnswered, answer, notes, onNoteSaved }) {
-  const [open, setOpen] = useState(false);
+function AdditionalPracticeQuestion({ text, index, graph, graphChoices, id, showIds, showAnswers, container, savedAnswer, onAnswered, answer, notes, onNoteSaved, assigned, startOpen }) {
+  const [open, setOpen] = useState(!!startOpen);
   const boxRef = useRef(null);
+  const cardRef = useRef(null);
+  // arriving from the to-do list: bring this question into view
+  useEffect(() => {
+    if (!startOpen) return;
+    const t = setTimeout(() => cardRef.current?.scrollIntoView({ behavior: "smooth", block: "center" }), 300);
+    return () => clearTimeout(t);
+  }, []);
   const isMultipleChoice = text.includes("mc-choice") || graphChoices;
   const [typed, setTyped] = useState("");
   const [savedFlag, setSavedFlag] = useState(false);
@@ -205,13 +212,14 @@ function AdditionalPracticeQuestion({ text, index, graph, graphChoices, id, show
   };
 
   return (
-    <div className="additional-practice-card">
+    <div className="additional-practice-card" ref={cardRef}>
       <div
         style={{ display: "flex", alignItems: "center", justifyContent: "space-between", cursor: "pointer" }}
         onClick={() => setOpen((o) => !o)}
       >
         <div className="practice-num" style={{ marginBottom: 0 }}>
           Problem {index + 1}
+          {assigned && <span className="assigned-tag">Assigned</span>}
           {showIds && id && <span className="qid" style={{ marginLeft: 12, float: "none" }}>{id}</span>}
         </div>
         <i className={`ti ti-chevron-down`} style={{ fontSize: "16px", color: "#aaa", transition: "transform .2s", transform: open ? "rotate(180deg)" : "rotate(0)" }} />
@@ -307,7 +315,23 @@ export default function WorkbookView({ topic }) {
   // `ready` stays false until the saved position has been checked, so nothing is
   // shown, logged, or saved for problem 1 before the jump happens.
   const [ready, setReady] = useState(false);
+  // a question the student was sent to from their to-do list (?q=<question id>)
+  const [focusId, setFocusId] = useState(null);
   useEffect(() => {
+    const wanted = new URLSearchParams(window.location.search).get("q");
+    if (wanted) {
+      const p = topic.workedProblems.findIndex((prob) =>
+        [...(prob.practice || []), ...(prob.additionalPractice || [])].some((x) => x.id === wanted)
+      );
+      const i = p >= 0 ? slots.findIndex((s) => s.type === "problem" && s.problemIndex === p) : -1;
+      if (i >= 0) {
+        // go straight to that problem instead of where they left off
+        setFocusId(wanted);
+        setSlotIndex(i);
+        setReady(true);
+        return;
+      }
+    }
     let cancelled = false;
     const giveUp = new Promise((resolve) => setTimeout(() => resolve(null), 2000));
     Promise.race([getLessonPosition(container), giveUp])
@@ -324,9 +348,14 @@ export default function WorkbookView({ topic }) {
   // A problem is "done" when every in-class practice and additional practice question
   // has a saved answer (right or wrong), "partial" when only some do.
   const [isStudent, setIsStudent] = useState(false);
+  const [assignedIds, setAssignedIds] = useState(() => new Set()); // questions assigned to this student
   useEffect(() => {
     let cancelled = false;
-    getMyRole().then((r) => { if (!cancelled) setIsStudent(r === "student"); });
+    getMyRole().then((r) => {
+      if (cancelled) return;
+      setIsStudent(r === "student");
+      if (r === "student") getMyAssignedIds().then((ids) => { if (!cancelled) setAssignedIds(ids); });
+    });
     return () => { cancelled = true; };
   }, []);
   const progress = useMemo(
@@ -342,6 +371,18 @@ export default function WorkbookView({ topic }) {
       }),
     [topic, saved]
   );
+
+  // problems that still have an assigned question to answer (red dot on the bubble)
+  const todoProblems = useMemo(() => {
+    const set = new Set();
+    if (assignedIds.size === 0) return set;
+    topic.workedProblems.forEach((p, i) => {
+      const open = [...(p.practice || []), ...(p.additionalPractice || [])]
+        .some((q) => q.id && assignedIds.has(q.id) && !(q.id in saved));
+      if (open) set.add(i);
+    });
+    return set;
+  }, [topic, assignedIds, saved]);
 
   // Remember the problem they're on each time it changes.
   useEffect(() => {
@@ -385,7 +426,7 @@ export default function WorkbookView({ topic }) {
             <h1 style={{ fontSize: "1.6rem", fontWeight: 600, marginBottom: "4px" }}>{topic.name}</h1>
             {topic.lesson && <p style={{ fontSize: "15px", color: "#555", margin: 0 }}>{topic.lesson}</p>}
         </div>
-        <ProblemNav slots={slots} slotIndex={slotIndex} setSlotIndex={setSlotIndex} showIds={showIds} progress={isStudent ? progress : undefined} />
+        <ProblemNav slots={slots} slotIndex={slotIndex} setSlotIndex={setSlotIndex} showIds={showIds} progress={isStudent ? progress : undefined} todo={isStudent ? todoProblems : undefined} />
         {def ? (
           <div className="mini-quiz-card">
             <QuizView
@@ -415,7 +456,7 @@ export default function WorkbookView({ topic }) {
       </div>
       {/* <h1 style={{ fontSize: "1.6rem", fontWeight: 600, marginBottom: "16px" }}>{topic.name}</h1> */}
       {/* <HowThisWorks /> */}
-      <ProblemNav slots={slots} slotIndex={slotIndex} setSlotIndex={setSlotIndex} showIds={showIds} progress={isStudent ? progress : undefined} />
+      <ProblemNav slots={slots} slotIndex={slotIndex} setSlotIndex={setSlotIndex} showIds={showIds} progress={isStudent ? progress : undefined} todo={isStudent ? todoProblems : undefined} />
 
       <SectionAccordion icon="ti-book" title="Worked example" defaultOpen={true} key={`we-${problemIndex}`}>
         <WorkedExampleCarousel problem={problem} problemIndex={problemIndex} showIds={showIds} showAnswers={showAnswers} notes={notes} onNoteSaved={onNoteSaved} key={`wec-${problemIndex}`} />
@@ -444,9 +485,9 @@ export default function WorkbookView({ topic }) {
       </SectionAccordion>
 
       {problem.practice && problem.practice.length > 0 && (
-      <SectionAccordion icon="ti-pencil" title="In-class practice problems" defaultOpen={false} key={`pp-${problemIndex}`}>
+      <SectionAccordion icon="ti-pencil" title="In-class practice problems" defaultOpen={problem.practice.some((p) => p.id === focusId)} key={`pp-${problemIndex}`}>
         {problem.practice.map((p, i) => (
-          <AdditionalPracticeQuestion key={`${problemIndex}-pp-${i}`} text={p.text} index={i} graph={p.graph} graphChoices={p.graphChoices} id={p.id} showIds={showIds} showAnswers={showAnswers} container={topic.slug || topic.name} savedAnswer={saved[p.id]} onAnswered={(qid, letter) => setSaved((s) => ({ ...s, [qid]: letter }))} answer={p.answer} notes={notes} onNoteSaved={onNoteSaved}/>
+          <AdditionalPracticeQuestion key={`${problemIndex}-pp-${i}`} text={p.text} index={i} graph={p.graph} graphChoices={p.graphChoices} id={p.id} showIds={showIds} showAnswers={showAnswers} container={topic.slug || topic.name} savedAnswer={saved[p.id]} onAnswered={(qid, letter) => setSaved((s) => ({ ...s, [qid]: letter }))} answer={p.answer} notes={notes} onNoteSaved={onNoteSaved} assigned={isStudent && assignedIds.has(p.id)} startOpen={p.id === focusId}/>
         ))}
       </SectionAccordion>
       )}
@@ -455,9 +496,9 @@ export default function WorkbookView({ topic }) {
         <div style={{ borderTop: "1px solid #e0e0de", margin: "20px 0" }} />
       )}
       {problem.additionalPractice && problem.additionalPractice.length > 0 && (
-        <SectionAccordion icon="ti-notebook" title="Additional practice" defaultOpen={false} key={`ap-${problemIndex}`}>
+        <SectionAccordion icon="ti-notebook" title="Additional practice" defaultOpen={problem.additionalPractice.some((p) => p.id === focusId)} key={`ap-${problemIndex}`}>
           {problem.additionalPractice.map((p, i) => (
-            <AdditionalPracticeQuestion key={`${problemIndex}-ap-${i}`} text={p.text} index={i} graph={p.graph} graphChoices={p.graphChoices} id={p.id} showIds={showIds} showAnswers={showAnswers} container={topic.slug || topic.name} savedAnswer={saved[p.id]} onAnswered={(qid, letter) => setSaved((s) => ({ ...s, [qid]: letter }))} answer={p.answer} notes={notes} onNoteSaved={onNoteSaved}/>
+            <AdditionalPracticeQuestion key={`${problemIndex}-ap-${i}`} text={p.text} index={i} graph={p.graph} graphChoices={p.graphChoices} id={p.id} showIds={showIds} showAnswers={showAnswers} container={topic.slug || topic.name} savedAnswer={saved[p.id]} onAnswered={(qid, letter) => setSaved((s) => ({ ...s, [qid]: letter }))} answer={p.answer} notes={notes} onNoteSaved={onNoteSaved} assigned={isStudent && assignedIds.has(p.id)} startOpen={p.id === focusId}/>
           ))}
         </SectionAccordion>
       )}

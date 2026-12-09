@@ -8,6 +8,7 @@ import Link from "next/link";
 import { StartClassButton } from "@/components/ClassSession";
 import { getMyRole, getLastLessonPosition } from "@/lib/db";
 import { PARABOLA_MENU, DDCUS_MENU } from "@/data/lessonMenu";
+import { getMyTodo } from "@/lib/assignments";
 
 function Collapsible({ title, defaultOpen, children }) {
   const [open, setOpen] = useState(defaultOpen);
@@ -150,19 +151,147 @@ function ContinueCard({ last }) {
   );
 }
 
+// Student home: one lesson with assigned work still to do. Click the line to open the
+// list of assigned questions; each one links straight to that question in the lesson.
+const ROLE_LABEL = { PR: "In-class practice", AQ: "Additional practice" };
+
+// Due dates are plain days ("2026-12-12"), due by the end of that day in the student's own time.
+const todayYmd = () => {
+  const d = new Date();
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+};
+const dueText = (ymd) => {
+  const [y, m, d] = String(ymd).split("-").map(Number);
+  return new Date(y, m - 1, d).toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric" });
+};
+
+function TodoItem({ item }) {
+  const started = item.done > 0;
+  const linkTo = (questionId) => (item.href ? `${item.href}?q=${encodeURIComponent(questionId)}` : null);
+  const startHref = item.next ? linkTo(item.next.questionId) : item.href;
+  const today = todayYmd();
+  const overdue = !!item.due && item.due < today;
+
+  return (
+    <details
+      style={{
+        border: "0.5px solid #e0e0de",
+        borderRadius: "12px",
+        background: "#fff",
+        marginTop: "8px",
+      }}
+    >
+      <summary
+        style={{
+          display: "flex",
+          alignItems: "center",
+          justifyContent: "space-between",
+          gap: "16px",
+          padding: "18px 24px",
+          cursor: "pointer",
+          listStyle: "none",
+        }}
+      >
+        <div style={{ display: "flex", alignItems: "center", gap: "12px", minWidth: 0 }}>
+          <i className="ti ti-chevron-right tutor-chevron" style={{ fontSize: "16px", color: "#aaa", flexShrink: 0 }} />
+          <div style={{ minWidth: 0 }}>
+            <div style={{ fontSize: "17px", fontWeight: 600 }}>
+              {item.topic} · {item.title}
+            </div>
+            <div style={{ fontSize: "14px", color: "#777", marginTop: "4px" }}>
+              {item.total} question{item.total === 1 ? "" : "s"} · {item.done} done
+              {item.due && (
+                overdue
+                  ? <span style={{ color: "#c0392b", fontWeight: 600 }}> · Overdue (was due {dueText(item.due)})</span>
+                  : <span> · Due {item.due === today ? "today" : dueText(item.due)}</span>
+              )}
+            </div>
+          </div>
+        </div>
+        {startHref && (
+          <Link
+            href={startHref}
+            style={{
+              flexShrink: 0,
+              padding: "10px 18px",
+              borderRadius: "8px",
+              background: "#D13B31",
+              color: "#fff",
+              fontSize: "14px",
+              fontWeight: 500,
+              whiteSpace: "nowrap",
+              textDecoration: "none",
+            }}
+          >
+            {started ? "Continue" : "Start"} &rarr;
+          </Link>
+        )}
+      </summary>
+
+      <div style={{ padding: "0 24px 14px 52px" }}>
+        {(item.questions ?? []).map((q) => {
+          const href = linkTo(q.id);
+          const row = (
+            <>
+              <i
+                className={`ti ${q.done ? "ti-circle-check" : "ti-circle"}`}
+                style={{ fontSize: "16px", color: q.done ? "#2e7d32" : "#c8c8c6", flexShrink: 0 }}
+              />
+              <span style={{ flex: 1, color: q.done ? "#888" : "#1a1a1a" }}>
+                Problem {q.problem} · {ROLE_LABEL[q.role] ?? "Question"} {q.n}
+              </span>
+              {q.done ? (
+                <span style={{ fontSize: "13px", color: "#888" }}>Done</span>
+              ) : q.due && q.due < today ? (
+                <span style={{ fontSize: "13px", color: "#c0392b", fontWeight: 600 }}>Overdue</span>
+              ) : (
+                <span style={{ fontSize: "13px", color: "#888" }}>{q.due ? `Due ${q.due === today ? "today" : dueText(q.due)}` : "To do"}</span>
+              )}
+            </>
+          );
+          const rowStyle = {
+            display: "flex",
+            alignItems: "center",
+            gap: "10px",
+            padding: "9px 0",
+            borderTop: "0.5px solid #eeeeec",
+            fontSize: "14px",
+            textDecoration: "none",
+            color: "inherit",
+          };
+          return href
+            ? <Link key={q.id} href={href} style={rowStyle}>{row}</Link>
+            : <div key={q.id} style={rowStyle}>{row}</div>;
+        })}
+      </div>
+    </details>
+  );
+}
+
 export default function HomeMenu({ showDdcus }) {
   // undefined = still checking who is signed in
   const [role, setRole] = useState(undefined);
   const [last, setLast] = useState(null);
+  const [todo, setTodo] = useState([]); // lessons with assigned work not finished yet
 
   useEffect(() => {
     let cancelled = false;
     const giveUp = new Promise((resolve) => setTimeout(() => resolve(null), 3000));
     (async () => {
       const r = await Promise.race([getMyRole(), giveUp]);
-      const pos = r === "student" ? await getLastLessonPosition() : null;
+      let pos = null;
+      let open = [];
+      if (r === "student") {
+        const [p, t] = await Promise.all([
+          getLastLessonPosition(),
+          getMyTodo().catch(() => ({ items: [] })),
+        ]);
+        pos = p;
+        open = (t?.items ?? []).filter((it) => it.done < it.total);
+      }
       if (cancelled) return;
       setLast(pos);
+      setTodo(open);
       setRole(r);
     })();
     return () => { cancelled = true; };
@@ -178,12 +307,20 @@ export default function HomeMenu({ showDdcus }) {
         {/* empty spacer the same height as the old "Home" heading, so the page content keeps its position */}
         <div aria-hidden="true" style={{ fontSize: "1.6rem", fontWeight: 600, marginBottom: "20px", visibility: "hidden" }}>&nbsp;</div>
 
+        {/* assigned work still to do, if any */}
+        {todo.length > 0 && (
+          <div style={{ marginBottom: "28px" }}>
+            <div style={sectionLabel}>To do</div>
+            {todo.map((item) => <TodoItem key={item.slug} item={item} />)}
+          </div>
+        )}
+
         {last ? (
           <>
             <div style={sectionLabel}>Continue where you left off</div>
             <ContinueCard last={last} />
           </>
-        ) : (
+        ) : todo.length > 0 ? null : (
           <p style={{ fontSize: "15px", color: "#555" }}>
             You haven&rsquo;t started a lesson yet. Open <strong>Lessons</strong> in the sidebar to begin.
           </p>

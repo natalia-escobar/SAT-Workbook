@@ -10,6 +10,7 @@
 import { useEffect, useState, useTransition } from "react";
 import { startClass, updateClassStudents, endClass } from "@/lib/classSession";
 import useClassSession, { refreshClassState, resetClassState, openClassPicker, closeClassPicker } from "@/lib/useClassSession";
+import { AssignWindow } from "@/components/AssignWork";
 
 const GREEN = "#2e7d32";
 const smallButton = {
@@ -182,6 +183,8 @@ export default function ClassBar() {
   const [confirming, setConfirming] = useState(false);
   const [error, setError] = useState("");
   const [pending, startTransition] = useTransition();
+  // the class that just ended: { id, students } while the "Assign work?" window is open
+  const [justEnded, setJustEnded] = useState(null);
 
   // Load on arrival, then keep in step: every minute, and whenever the tab is looked at again
   // (so a class ended on another device, or closed automatically, disappears here too).
@@ -201,17 +204,33 @@ export default function ClassBar() {
 
   const end = () => {
     setError("");
+    // remember who was in the class before it disappears, for the Assign work window
+    const ended = session ? { id: session.id, students: session.students } : null;
     startTransition(async () => {
       const result = await endClass();
       if (!result?.ok) { setError(result?.error || "Couldn't end the class."); return; }
       await refreshClassState();
       setConfirming(false);
+      if (ended?.students?.length) setJustEnded(ended);
     });
   };
 
   return (
     <>
       {picker && <Picker key={picker} mode={picker} roster={roster} session={session} />}
+
+      {/* after End class: offer to assign work to the students who were in it */}
+      {justEnded && (
+        <AssignWindow
+          key={justEnded.id}
+          students={justEnded.students}
+          classSessionId={justEnded.id}
+          title="Assign work?"
+          intro="Class ended. Tick any questions to assign, or skip if there's no homework."
+          cancelLabel="Skip"
+          onClose={() => setJustEnded(null)}
+        />
+      )}
 
       {session && (
         <div

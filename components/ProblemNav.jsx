@@ -7,13 +7,15 @@
 //   slotIndex / setSlotIndex: position in that sequence
 //   progress (optional, students only): one entry per problem — "done" | "partial" | "".
 //     When given, bubbles fill in to show progress and the current one gets a red ring.
+//   todo (optional): Set of problem indexes that still have assigned questions to answer;
+//     those bubbles get a small red dot above them.
 
 import { useState } from "react";
 import ShowAnswersSwitch from "./ShowAnswersSwitch";
 
 export default function ProblemNav({
   problemIndex, total, setProblemIndex, isFirst, isLast,
-  slots, slotIndex, setSlotIndex, showIds, progress,
+  slots, slotIndex, setSlotIndex, showIds, progress, todo,
 }) {
   const hasSlots = Array.isArray(slots);
   const [editing, setEditing] = useState(false);
@@ -51,10 +53,11 @@ export default function ProblemNav({
 
   const statusOf = (s) => (progress && s.type === "problem" ? progress[s.problemIndex] || "" : "");
   const statusText = { done: " (complete)", partial: " (in progress)" };
+  const hasTodo = (s) => !!todo && s.type === "problem" && todo.has(s.problemIndex);
   const stopTitle = (s) =>
     s.type === "quiz"
       ? `Mini quiz after problem ${s.afterProblem}`
-      : `Problem ${s.problemIndex + 1}${statusText[statusOf(s)] || ""}`;
+      : `Problem ${s.problemIndex + 1}${statusText[statusOf(s)] || ""}${hasTodo(s) ? " · assigned work" : ""}`;
 
   const label = { fontSize: "11px", fontWeight: 500, textTransform: "uppercase", letterSpacing: ".05em", color: "#888" };
 
@@ -104,7 +107,7 @@ export default function ProblemNav({
             <button
               key={i}
               type="button"
-              className={`stop ${s.type} ${i === slotIndex ? "active" : ""} ${statusOf(s)}`}
+              className={`stop ${s.type} ${i === slotIndex ? "active" : ""} ${statusOf(s)} ${hasTodo(s) ? "todo" : ""}`}
               onClick={() => setSlotIndex(i)}
               title={stopTitle(s)}
               aria-label={stopTitle(s)}
