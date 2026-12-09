@@ -16,7 +16,7 @@ import useShowAnswers from "@/lib/useShowAnswers";
 import { gradeFreeResponse, asQuiz } from "@/lib/questions";
 import QuizView from "@/components/QuizView";
 import quizzes from "@/data/quizzes";
-import { logEvent, getSavedAnswers, getNotes } from "@/lib/db";
+import { logEvent, getSavedAnswers, getNotes, getLessonPosition, saveLessonPosition, getMyRole } from "@/lib/db";
 import QuestionNote from "@/components/QuestionNote";
 
 /**
@@ -222,7 +222,24 @@ function AdditionalPracticeQuestion({ text, index, graph, graphChoices, id, show
           <div ref={boxRef} onClick={isMultipleChoice ? handleChoiceClick : undefined}>
             <MathContent html={text} className="practice-text" onRendered={applySaved} />
           </div>
-          {graphChoices && <GraphChoices choices={graphChoices} showFeedback={false} />}
+          {graphChoices && (
+            <GraphChoices
+              choices={graphChoices}
+              showFeedback={false}
+              savedAnswer={savedAnswer}
+              onAnswer={(label, isCorrect) => {
+                logEvent({
+                  questionId: id,
+                  eventType: "answered",
+                  answer: label,
+                  correct: isCorrect,
+                  context: "workbook",
+                  containerId: container,
+                });
+                onAnswered?.(id, label);
+              }}
+            />
+          )}
           {!isMultipleChoice && !graphChoices && (
             <div style={{ display: "flex", justifyContent: "center", marginTop: "16px" }}>
               <input
@@ -286,7 +303,60 @@ export default function WorkbookView({ topic }) {
     getNotes(collectIds(topic)).then(setNotes);
   }, [container]);
 
+  // ── Resume: a student reopens the lesson on the problem they were last on ──
+  // `ready` stays false until the saved position has been checked, so nothing is
+  // shown, logged, or saved for problem 1 before the jump happens.
+  const [ready, setReady] = useState(false);
   useEffect(() => {
+    let cancelled = false;
+    const giveUp = new Promise((resolve) => setTimeout(() => resolve(null), 2000));
+    Promise.race([getLessonPosition(container), giveUp])
+      .then((pos) => {
+        if (cancelled || !pos) return;
+        const i = slots.findIndex((s) => s.type === "problem" && s.problemIndex === pos.problem_number - 1);
+        if (i > 0) setSlotIndex(i);
+      })
+      .finally(() => { if (!cancelled) setReady(true); });
+    return () => { cancelled = true; };
+  }, [container]);
+
+  // ── Bubble progress (students only) ──
+  // A problem is "done" when every in-class practice and additional practice question
+  // has a saved answer (right or wrong), "partial" when only some do.
+  const [isStudent, setIsStudent] = useState(false);
+  useEffect(() => {
+    let cancelled = false;
+    getMyRole().then((r) => { if (!cancelled) setIsStudent(r === "student"); });
+    return () => { cancelled = true; };
+  }, []);
+  const progress = useMemo(
+    () =>
+      topic.workedProblems.map((p) => {
+        const ids = [...(p.practice || []), ...(p.additionalPractice || [])]
+          .map((q) => q.id)
+          .filter(Boolean);
+        if (ids.length === 0) return "";
+        const answered = ids.filter((qid) => qid in saved).length;
+        if (answered === 0) return "";
+        return answered === ids.length ? "done" : "partial";
+      }),
+    [topic, saved]
+  );
+
+  // Remember the problem they're on each time it changes.
+  useEffect(() => {
+    if (!ready) return;
+    saveLessonPosition({
+      containerId: container,
+      problemNumber: problemIndex + 1,
+      path: window.location.pathname,
+      title: topic.name,
+      subtitle: topic.lesson || null,
+    });
+  }, [ready, slotIndex]);
+
+  useEffect(() => {
+    if (!ready) return;
     if (window.MathJax) window.MathJax.typesetPromise();
     if (isQuizSlot) return;
     logEvent({
@@ -295,7 +365,10 @@ export default function WorkbookView({ topic }) {
       context: "workbook",
       containerId: topic.slug || topic.name,
     });
-  }, [slotIndex]);
+  }, [slotIndex, ready]);
+
+  // Brief blank while the saved position is looked up (avoids a flash of problem 1).
+  if (!ready) return <main className="page" />;
 
   // ── Mini quiz stop ──
   if (isQuizSlot) {
@@ -312,7 +385,7 @@ export default function WorkbookView({ topic }) {
             <h1 style={{ fontSize: "1.6rem", fontWeight: 600, marginBottom: "4px" }}>{topic.name}</h1>
             {topic.lesson && <p style={{ fontSize: "15px", color: "#555", margin: 0 }}>{topic.lesson}</p>}
         </div>
-        <ProblemNav slots={slots} slotIndex={slotIndex} setSlotIndex={setSlotIndex} showIds={showIds} />
+        <ProblemNav slots={slots} slotIndex={slotIndex} setSlotIndex={setSlotIndex} showIds={showIds} progress={isStudent ? progress : undefined} />
         {def ? (
           <div className="mini-quiz-card">
             <QuizView
@@ -342,7 +415,7 @@ export default function WorkbookView({ topic }) {
       </div>
       {/* <h1 style={{ fontSize: "1.6rem", fontWeight: 600, marginBottom: "16px" }}>{topic.name}</h1> */}
       {/* <HowThisWorks /> */}
-      <ProblemNav slots={slots} slotIndex={slotIndex} setSlotIndex={setSlotIndex} showIds={showIds} />
+      <ProblemNav slots={slots} slotIndex={slotIndex} setSlotIndex={setSlotIndex} showIds={showIds} progress={isStudent ? progress : undefined} />
 
       <SectionAccordion icon="ti-book" title="Worked example" defaultOpen={true} key={`we-${problemIndex}`}>
         <WorkedExampleCarousel problem={problem} problemIndex={problemIndex} showIds={showIds} showAnswers={showAnswers} notes={notes} onNoteSaved={onNoteSaved} key={`wec-${problemIndex}`} />

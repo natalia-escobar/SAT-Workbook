@@ -5,13 +5,15 @@
 // when `slots` is given, a sequence mixing problems and mini quizzes:
 //   slots: [{ type: "problem", problemIndex }, { type: "quiz", quizId, afterProblem }, ...]
 //   slotIndex / setSlotIndex: position in that sequence
+//   progress (optional, students only): one entry per problem — "done" | "partial" | "".
+//     When given, bubbles fill in to show progress and the current one gets a red ring.
 
 import { useState } from "react";
 import ShowAnswersSwitch from "./ShowAnswersSwitch";
 
 export default function ProblemNav({
   problemIndex, total, setProblemIndex, isFirst, isLast,
-  slots, slotIndex, setSlotIndex, showIds,
+  slots, slotIndex, setSlotIndex, showIds, progress,
 }) {
   const hasSlots = Array.isArray(slots);
   const [editing, setEditing] = useState(false);
@@ -46,6 +48,13 @@ export default function ProblemNav({
     if (e.key === "Enter") handleSubmit();
     if (e.key === "Escape") setEditing(false);
   };
+
+  const statusOf = (s) => (progress && s.type === "problem" ? progress[s.problemIndex] || "" : "");
+  const statusText = { done: " (complete)", partial: " (in progress)" };
+  const stopTitle = (s) =>
+    s.type === "quiz"
+      ? `Mini quiz after problem ${s.afterProblem}`
+      : `Problem ${s.problemIndex + 1}${statusText[statusOf(s)] || ""}`;
 
   const label = { fontSize: "11px", fontWeight: 500, textTransform: "uppercase", letterSpacing: ".05em", color: "#888" };
 
@@ -90,15 +99,15 @@ export default function ProblemNav({
       {/* second row: stop strip on the left (workbooks), tutor Show-answers switch on the right */}
       <div className="nav-row2">
         {hasSlots ? (
-        <div className="stop-strip">
+        <div className={`stop-strip ${progress ? "tracked" : ""}`}>
           {slots.map((s, i) => (
             <button
               key={i}
               type="button"
-              className={`stop ${s.type} ${i === slotIndex ? "active" : ""}`}
+              className={`stop ${s.type} ${i === slotIndex ? "active" : ""} ${statusOf(s)}`}
               onClick={() => setSlotIndex(i)}
-              title={s.type === "quiz" ? `Mini quiz after problem ${s.afterProblem}` : `Problem ${s.problemIndex + 1}`}
-              aria-label={s.type === "quiz" ? `Mini quiz after problem ${s.afterProblem}` : `Problem ${s.problemIndex + 1}`}
+              title={stopTitle(s)}
+              aria-label={stopTitle(s)}
             >
               {s.type === "quiz" && <i className="ti ti-clock" />}
             </button>

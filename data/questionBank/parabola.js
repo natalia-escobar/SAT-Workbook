@@ -13559,7 +13559,7 @@ export const questions = [
     },
 
     {
-        id: "Par92601",
+        id: "Par27385",
         topic: "parabola",
         subtopic: "y-intercept",
         problem: 3,
@@ -13686,7 +13686,7 @@ export const questions = [
     },
 
     {
-        id: "Par44799",
+        id: "Par18212",
         topic: "parabola",
         subtopic: "y-intercept",
         problem: 3,
@@ -15886,7 +15886,7 @@ export const questions = [
   },
 
   {
-    id: "Par-Vert-2-E-1",
+    id: "Par48640",
     topic: "parabola",
     subtopic: "vertex",
     problem: 1,
@@ -15926,7 +15926,7 @@ export const questions = [
   },
 
   {
-    id: "Par-Vert-2-GP-1",
+    id: "Par68850",
     topic: "parabola",
     subtopic: "vertex",
     problem: 1,
@@ -15964,7 +15964,7 @@ export const questions = [
   },
 
   {
-    id: "Par-Vert-2-Q-1",
+    id: "Par94588",
     topic: "parabola",
     subtopic: "vertex",
     problem: 1,
@@ -16002,7 +16002,7 @@ export const questions = [
   },
 
   {
-    id: "Par-Vert-2-Q-2",
+    id: "Par27979",
     topic: "parabola",
     subtopic: "vertex",
     problem: 1,
@@ -16653,7 +16653,7 @@ export const questions = [
   },
 
   {
-    id: "Par-Vert-5-E-1",
+    id: "Par39776",
     topic: "parabola",
     subtopic: "vertex",
     problem: 5,
@@ -16741,7 +16741,7 @@ export const questions = [
   },
  
   {
-    id: "Par-Vert-5-GP-1",
+    id: "Par60720",
     topic: "parabola",
     subtopic: "vertex",
     problem: 5,
@@ -16828,7 +16828,7 @@ export const questions = [
   },
  
   {
-    id: "Par-Vert-5-Q-1",
+    id: "Par31371",
     topic: "parabola",
     subtopic: "vertex",
     problem: 5,
@@ -16853,7 +16853,7 @@ export const questions = [
   },
  
   {
-    id: "Par-Vert-5-Q-2",
+    id: "Par17950",
     topic: "parabola",
     subtopic: "vertex",
     problem: 5,
@@ -36587,6 +36587,830 @@ export const questions = [
       </div>
     </div>`,
     answer: "A",
+    graph: null,
+    graphChoices: null,
+    steps: [],
+    screenshot: "",
+    videoId: ""
+  },
+
+    {
+    id: "Par90811",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "WE",
+    difficulty: 2,
+    tags: [],
+    text: `<p>The graph shows the height of water sprayed by a decorative fountain, where \\(x\\) is the horizontal distance, in feet, from the fountain nozzle and \\(h(x)\\) is the height of the water, in feet.</p>
+    <p>Based on the graph, what is the <strong>maximum height</strong> reached by the water?</p>
+    <div class="mc-choices">
+      <div class="mc-choice">
+        <span class="mc-label">A</span>
+        <span>\\(8\\) feet</span>
+      </div>
+      <div class="mc-choice">
+        <span class="mc-label">B</span>
+        <span>\\(12\\) feet</span>
+      </div>
+      <div class="mc-choice correct">
+        <span class="mc-label">C</span>
+        <span>\\(18\\) feet</span>
+      </div>
+      <div class="mc-choice">
+        <span class="mc-label">D</span>
+        <span>\\(26\\) feet</span>
+      </div>
+    </div>`,
+    answer: "C",
+    graph: {
+      expressions: [
+        { latex: "y = -0.08(x-12)^2 + 18", color: "#2563eb" },
+        { latex: "(12, 18)", color: "#2563eb" }
+      ],
+      bounds: { left: -2, right: 28, bottom: -2, top: 22 }
+    },
+    graphChoices: null,
+    steps: [],
+    screenshot: "",
+    videoId: ""
+  },
+
+  {
+    id: "Par55690",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "GP",
+    difficulty: 2,
+    tags: [],
+    text: `<p>The graph shows the sound level at different locations in an outdoor venue during a concert, where \\(x\\) is the distance, in meters, from the left entrance of the venue and \\(s(x)\\) is the sound level, in decibels.</p>
+    <p>Based on the graph, at what distance from the left entrance is the <strong>sound level greatest</strong>?</p>
+    <div class="mc-choices">
+      <div class="mc-choice">
+        <span class="mc-label">A</span>
+        <span>\\(20\\) meters</span>
+      </div>
+      <div class="mc-choice correct">
+        <span class="mc-label">B</span>
+        <span>\\(30\\) meters</span>
+      </div>
+      <div class="mc-choice">
+        <span class="mc-label">C</span>
+        <span>\\(46\\) meters</span>
+      </div>
+      <div class="mc-choice">
+        <span class="mc-label">D</span>
+        <span>\\(92\\) meters</span>
+      </div>
+    </div>`,
+    answer: "B",
+    graph: {
+      expressions: [
+        { latex: "y = -0.02(x-30)^2 + 92", color: "#2563eb" },
+        { latex: "(30, 92)", color: "#2563eb" }
+      ],
+      bounds: { left: -10, right: 70, bottom: 0, top: 110 }
+    },
+    graphChoices: null,
+    steps: [],
+    screenshot: "",
+    videoId: ""
+  },
+
+  {
+    id: "Par22323",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "PR",
+    difficulty: 2,
+    tags: [],
+    text: `<p>The graph shows the amount of electricity produced by a solar panel during part of a day, where \\(t\\) is the number of hours after \\(8{:}00\\) a.m. and \\(E(t)\\) is the electrical power produced, in watts.</p>
+    <p>According to the graph, at what time does the solar panel produce its <strong>maximum electrical power</strong>?</p>
+    <div class="mc-choices">
+      <div class="mc-choice">
+        <span class="mc-label">A</span>
+        <span>\\(10{:}00\\) a.m.</span>
+      </div>
+      <div class="mc-choice">
+        <span class="mc-label">B</span>
+        <span>\\(11{:}00\\) a.m.</span>
+      </div>
+      <div class="mc-choice correct">
+        <span class="mc-label">C</span>
+        <span>\\(1{:}00\\) p.m.</span>
+      </div>
+      <div class="mc-choice">
+        <span class="mc-label">D</span>
+        <span>\\(5{:}00\\) p.m.</span>
+      </div>
+    </div>`,
+    answer: "C",
+    graph: {
+      expressions: [
+        { latex: "y = -3(x-5)^2 + 84", color: "#2563eb" },
+        { latex: "(5, 84)", color: "#2563eb" }
+      ],
+      bounds: { left: -1, right: 11, bottom: 0, top: 100 }
+    },
+    graphChoices: null,
+    steps: [],
+    screenshot: "",
+    videoId: ""
+  },
+
+  {
+    id: "Par25312",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "PR",
+    difficulty: 2,
+    tags: [],
+    text: `<p>The graph shows the elevation along a hiking trail, where \\(x\\) is the distance, in miles, from the beginning of the trail and \\(d(x)\\) is the elevation, in hundreds of feet above sea level.</p>
+    <p>Based on the graph, what is the <strong>minimum elevation</strong> along this portion of the trail?</p>
+    <div class="mc-choices">
+      <div class="mc-choice">
+        <span class="mc-label">A</span>
+        <span>\\(8\\) hundred feet</span>
+      </div>
+      <div class="mc-choice">
+        <span class="mc-label">B</span>
+        <span>\\(16\\) hundred feet</span>
+      </div>
+      <div class="mc-choice correct">
+        <span class="mc-label">C</span>
+        <span>\\(24\\) hundred feet</span>
+      </div>
+      <div class="mc-choice">
+        <span class="mc-label">D</span>
+        <span>\\(32\\) hundred feet</span>
+      </div>
+    </div>`,
+    answer: "C",
+    graph: {
+      expressions: [
+        { latex: "y = 0.5(x-8)^2 + 24", color: "#2563eb" },
+        { latex: "(8, 24)", color: "#2563eb" }
+      ],
+      bounds: { left: 2, right: 14, bottom: 22, top: 30 }
+    },
+    graphChoices: null,
+    steps: [],
+    screenshot: "",
+    videoId: ""
+  },
+
+  {
+    id: "Par66609",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "AQ",
+    difficulty: 2,
+    tags: [],
+    text: `<p>The graph shows the temperature inside an industrial oven during a test, where \\(t\\) is the number of minutes after the test begins and \\(T(t)\\) is the temperature, in degrees Celsius.</p>
+    <p>Based on the graph, <strong>how many minutes after the test begins does the maximum temperature occur</strong>?</p>
+    <div class="mc-choices">
+      <div class="mc-choice">
+        <span class="mc-label">A</span>
+        <span>\\(2\\) minutes</span>
+      </div>
+      <div class="mc-choice correct">
+        <span class="mc-label">B</span>
+        <span>\\(6\\) minutes</span>
+      </div>
+      <div class="mc-choice">
+        <span class="mc-label">C</span>
+        <span>\\(12\\) minutes</span>
+      </div>
+      <div class="mc-choice">
+        <span class="mc-label">D</span>
+        <span>\\(180\\) minutes</span>
+      </div>
+    </div>`,
+    answer: "B",
+    graph: {
+      expressions: [
+        { latex: "y = -2(x-6)^2 + 180", color: "#2563eb" },
+        { latex: "(6, 180)", color: "#2563eb" }
+      ],
+      bounds: { left: -1, right: 14, bottom: 0, top: 200 }
+    },
+    graphChoices: null,
+    steps: [],
+    screenshot: "",
+    videoId: ""
+  },
+
+  {
+    id: "Par46337",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "AQ",
+    difficulty: 2,
+    tags: [],
+    text: `<p>The graph shows the number of visitors at a museum during a special exhibit, where \\(t\\) is the number of hours after the museum opens and \\(V(t)\\) is the number of visitors in the museum.</p>
+    <p>According to the graph, what is the <strong>maximum number of visitors</strong> in the museum?</p>
+    <div class="mc-choices">
+      <div class="mc-choice">
+        <span class="mc-label">A</span>
+        <span>\\(4\\)</span>
+      </div>
+      <div class="mc-choice">
+        <span class="mc-label">B</span>
+        <span>\\(15\\)</span>
+      </div>
+      <div class="mc-choice">
+        <span class="mc-label">C</span>
+        <span>\\(260\\)</span>
+      </div>
+      <div class="mc-choice correct">
+        <span class="mc-label">D</span>
+        <span>\\(520\\)</span>
+      </div>
+    </div>`,
+    answer: "D",
+    graph: {
+      expressions: [
+        { latex: "y = -15(x-4)^2 + 520", color: "#2563eb" },
+        { latex: "(4, 520)", color: "#2563eb" }
+      ],
+      bounds: { left: -1, right: 10, bottom: 0, top: 600 }
+    },
+    graphChoices: null,
+    steps: [],
+    screenshot: "",
+    videoId: ""
+  },
+
+  {
+    id: "Par88790",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "AQ",
+    difficulty: 2,
+    tags: [],
+    text: `<p>The graph shows the cost of producing a certain number of custom ceramic pieces, where \\(x\\) is the number of ceramic pieces produced and \\(C(x)\\) is the total production cost, in dollars.</p>
+    <p>Based on the graph, how many ceramic pieces should be produced for the <strong>production cost to be minimized</strong>?</p>
+    <div class="mc-choices">
+      <div class="mc-choice">
+        <span class="mc-label">A</span>
+        <span>\\(4\\)</span>
+      </div>
+      <div class="mc-choice correct">
+        <span class="mc-label">B</span>
+        <span>\\(25\\)</span>
+      </div>
+      <div class="mc-choice">
+        <span class="mc-label">C</span>
+        <span>\\(100\\)</span>
+      </div>
+      <div class="mc-choice">
+        <span class="mc-label">D</span>
+        <span>\\(1{,}200\\)</span>
+      </div>
+    </div>`,
+    answer: "B",
+    graph: {
+      expressions: [
+        { latex: "y = 4(x-25)^2 + 1200", color: "#2563eb" },
+        { latex: "(25, 1200)", color: "#2563eb" }
+      ],
+      bounds: { left: 15, right: 35, bottom: 1150, top: 1450 }
+    },
+    graphChoices: null,
+    steps: [],
+    screenshot: "",
+    videoId: ""
+  },
+
+  {
+    id: "Par57183",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "AQ",
+    difficulty: 2,
+    tags: [],
+    text: `<p>The graph shows the amount of fuel used by a delivery vehicle, where \\(v\\) is the vehicle's average speed, in miles per hour, and \\(F(v)\\) is the amount of fuel used, in gallons.</p>
+    <p>According to the graph, what is the <strong>minimum amount of fuel</strong> the vehicle uses?</p>
+    <div class="mc-choices">
+      <div class="mc-choice">
+        <span class="mc-label">A</span>
+        <span>\\(0.03\\) gallon</span>
+      </div>
+      <div class="mc-choice">
+        <span class="mc-label">B</span>
+        <span>\\(5\\) gallons</span>
+      </div>
+      <div class="mc-choice correct">
+        <span class="mc-label">C</span>
+        <span>\\(6.5\\) gallons</span>
+      </div>
+      <div class="mc-choice">
+        <span class="mc-label">D</span>
+        <span>\\(50\\) gallons</span>
+      </div>
+    </div>`,
+    answer: "C",
+    graph: {
+      expressions: [
+        { latex: "y = 0.03(x-50)^2 + 6.5", color: "#2563eb" },
+        { latex: "(50, 6.5)", color: "#2563eb" }
+      ],
+      bounds: { left: 40, right: 60, bottom: 6, top: 10 }
+    },
+    graphChoices: null,
+    steps: [],
+    screenshot: "",
+    videoId: ""
+  },
+
+    {
+    id: "Par26204",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 2,
+    questionType: "WE",
+    difficulty: 1,
+    tags: [],
+    text: `<p>The graph of a parabola is shown.</p>
+    <p>Which of the following correctly identifies the <strong>vertex</strong> and the <strong>direction</strong> in which the parabola opens?</p>
+    <div class="mc-choices">
+      <div class="mc-choice correct">
+        <span class="mc-label">A</span>
+        <span>The vertex is \\((4, 7)\\), and the parabola opens upward.</span>
+      </div>
+      <div class="mc-choice">
+        <span class="mc-label">B</span>
+        <span>The vertex is \\((-4, 7)\\), and the parabola opens upward.</span>
+      </div>
+      <div class="mc-choice">
+        <span class="mc-label">C</span>
+        <span>The vertex is \\((4, 7)\\), and the parabola opens downward.</span>
+      </div>
+      <div class="mc-choice">
+        <span class="mc-label">D</span>
+        <span>The vertex is \\((-4, 7)\\), and the parabola opens downward.</span>
+      </div>
+    </div>`,
+    answer: "A",
+    graph: {
+      expressions: [
+        { latex: "y = 3(x-4)^2 + 7", color: "#2563eb" },
+        { latex: "(4, 7)", color: "#2563eb" }
+      ],
+      bounds: { left: -1, right: 9, bottom: -5, top: 40 }
+    },
+    graphChoices: null,
+    steps: [],
+    screenshot: "",
+    videoId: ""
+  },
+
+  {
+    id: "Par60771",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 2,
+    questionType: "GP",
+    difficulty: 1,
+    tags: [],
+    text: `<p>The graph of a parabola is shown.</p>
+    <p>Which of the following correctly identifies the <strong>vertex</strong> and the <strong>direction</strong> in which the parabola opens?</p>
+    <div class="mc-choices">
+      <div class="mc-choice">
+        <span class="mc-label">A</span>
+        <span>The vertex is \\((-6, 5)\\), and the parabola opens downward.</span>
+      </div>
+      <div class="mc-choice">
+        <span class="mc-label">B</span>
+        <span>The vertex is \\((6, -5)\\), and the parabola opens upward.</span>
+      </div>
+      <div class="mc-choice correct">
+        <span class="mc-label">C</span>
+        <span>The vertex is \\((6, 5)\\), and the parabola opens downward.</span>
+      </div>
+      <div class="mc-choice">
+        <span class="mc-label">D</span>
+        <span>The vertex is \\((-6, -5)\\), and the parabola opens upward.</span>
+      </div>
+    </div>`,
+    answer: "C",
+    graph: {
+      expressions: [
+        { latex: "y = -2(x-6)^2 + 5", color: "#2563eb" },
+        { latex: "(6, 5)", color: "#2563eb" }
+      ],
+      bounds: { left: 1, right: 11, bottom: -30, top: 10 }
+    },
+    graphChoices: null,
+    steps: [],
+    screenshot: "",
+    videoId: ""
+  },
+
+  {
+    id: "Par99717",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 2,
+    questionType: "PR",
+    difficulty: 1,
+    tags: [],
+    text: `<p>The graph of a parabola is shown.</p>
+    <p>Which of the following correctly identifies the <strong>vertex</strong> and the <strong>direction</strong> in which the parabola opens?</p>
+    <div class="mc-choices">
+      <div class="mc-choice">
+        <span class="mc-label">A</span>
+        <span>The vertex is \\((3, -8)\\), and the parabola opens upward.</span>
+      </div>
+      <div class="mc-choice correct">
+        <span class="mc-label">B</span>
+        <span>The vertex is \\((-3, -8)\\), and the parabola opens upward.</span>
+      </div>
+      <div class="mc-choice">
+        <span class="mc-label">C</span>
+        <span>The vertex is \\((-3, 8)\\), and the parabola opens downward.</span>
+      </div>
+      <div class="mc-choice">
+        <span class="mc-label">D</span>
+        <span>The vertex is \\((3, 8)\\), and the parabola opens downward.</span>
+      </div>
+    </div>`,
+    answer: "B",
+    graph: {
+      expressions: [
+        { latex: "y = 5(x+3)^2 - 8", color: "#2563eb" },
+        { latex: "(-3, -8)", color: "#2563eb" }
+      ],
+      bounds: { left: -7, right: 1, bottom: -12, top: 40 }
+    },
+    graphChoices: null,
+    steps: [],
+    screenshot: "",
+    videoId: ""
+  },
+
+  {
+    id: "Par50289",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 2,
+    questionType: "PR",
+    difficulty: 1,
+    tags: [],
+    text: `<p>The graph of a parabola is shown.</p>
+    <p>Which of the following correctly identifies the <strong>vertex</strong> and the <strong>direction</strong> in which the parabola opens?</p>
+    <div class="mc-choices">
+      <div class="mc-choice">
+        <span class="mc-label">A</span>
+        <span>The vertex is \\((7, -2)\\), and the parabola opens downward.</span>
+      </div>
+      <div class="mc-choice">
+        <span class="mc-label">B</span>
+        <span>The vertex is \\((-7, 2)\\), and the parabola opens upward.</span>
+      </div>
+      <div class="mc-choice">
+        <span class="mc-label">C</span>
+        <span>The vertex is \\((7, 2)\\), and the parabola opens upward.</span>
+      </div>
+      <div class="mc-choice correct">
+        <span class="mc-label">D</span>
+        <span>The vertex is \\((-7, -2)\\), and the parabola opens downward.</span>
+      </div>
+    </div>`,
+    answer: "D",
+    graph: {
+      expressions: [
+        { latex: "y = -4(x+7)^2 - 2", color: "#2563eb" },
+        { latex: "(-7, -2)", color: "#2563eb" }
+      ],
+      bounds: { left: -11, right: -3, bottom: -40, top: 4 }
+    },
+    graphChoices: null,
+    steps: [],
+    screenshot: "",
+    videoId: ""
+  },
+
+  {
+    id: "Par14588",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 2,
+    questionType: "AQ",
+    difficulty: 1,
+    tags: [],
+    text: `<p>The graph of a parabola is shown.</p>
+    <p>Which of the following correctly identifies the <strong>vertex</strong> and the <strong>direction</strong> in which the parabola opens?</p>
+    <div class="mc-choices">
+      <div class="mc-choice correct">
+        <span class="mc-label">A</span>
+        <span>The vertex is \\((2, -11)\\), and the parabola opens upward.</span>
+      </div>
+      <div class="mc-choice">
+        <span class="mc-label">B</span>
+        <span>The vertex is \\((-2, -11)\\), and the parabola opens upward.</span>
+      </div>
+      <div class="mc-choice">
+        <span class="mc-label">C</span>
+        <span>The vertex is \\((2, 11)\\), and the parabola opens downward.</span>
+      </div>
+      <div class="mc-choice">
+        <span class="mc-label">D</span>
+        <span>The vertex is \\((-2, 11)\\), and the parabola opens downward.</span>
+      </div>
+    </div>`,
+    answer: "A",
+    graph: {
+      expressions: [
+        { latex: "y = 6(x-2)^2 - 11", color: "#2563eb" },
+        { latex: "(2, -11)", color: "#2563eb" }
+      ],
+      bounds: { left: -2, right: 6, bottom: -15, top: 45 }
+    },
+    graphChoices: null,
+    steps: [],
+    screenshot: "",
+    videoId: ""
+  },
+
+  {
+    id: "Par78957",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 2,
+    questionType: "AQ",
+    difficulty: 1,
+    tags: [],
+    text: `<p>The graph of a parabola is shown.</p>
+    <p>Which of the following correctly identifies the <strong>vertex</strong> and the <strong>direction</strong> in which the parabola opens?</p>
+    <div class="mc-choices">
+      <div class="mc-choice">
+        <span class="mc-label">A</span>
+        <span>The vertex is \\((5, 9)\\), and the parabola opens downward.</span>
+      </div>
+      <div class="mc-choice correct">
+        <span class="mc-label">B</span>
+        <span>The vertex is \\((-5, 9)\\), and the parabola opens downward.</span>
+      </div>
+      <div class="mc-choice">
+        <span class="mc-label">C</span>
+        <span>The vertex is \\((-5, -9)\\), and the parabola opens upward.</span>
+      </div>
+      <div class="mc-choice">
+        <span class="mc-label">D</span>
+        <span>The vertex is \\((5, -9)\\), and the parabola opens upward.</span>
+      </div>
+    </div>`,
+    answer: "B",
+    graph: {
+      expressions: [
+        { latex: "y = -3(x+5)^2 + 9", color: "#2563eb" },
+        { latex: "(-5, 9)", color: "#2563eb" }
+      ],
+      bounds: { left: -9, right: -1, bottom: -25, top: 14 }
+    },
+    graphChoices: null,
+    steps: [],
+    screenshot: "",
+    videoId: ""
+  },
+
+  {
+    id: "Par71152",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 2,
+    questionType: "AQ",
+    difficulty: 1,
+    tags: [],
+    text: `<p>The graph of a parabola is shown.</p>
+    <p>Which of the following correctly identifies the <strong>vertex</strong> and the <strong>direction</strong> in which the parabola opens?</p>
+    <div class="mc-choices">
+      <div class="mc-choice">
+        <span class="mc-label">A</span>
+        <span>The vertex is \\((8, 4)\\), and the parabola opens downward.</span>
+      </div>
+      <div class="mc-choice">
+        <span class="mc-label">B</span>
+        <span>The vertex is \\((-8, -4)\\), and the parabola opens downward.</span>
+      </div>
+      <div class="mc-choice correct">
+        <span class="mc-label">C</span>
+        <span>The vertex is \\((-8, 4)\\), and the parabola opens upward.</span>
+      </div>
+      <div class="mc-choice">
+        <span class="mc-label">D</span>
+        <span>The vertex is \\((8, -4)\\), and the parabola opens upward.</span>
+      </div>
+    </div>`,
+    answer: "C",
+    graph: {
+      expressions: [
+        { latex: "y = 2(x+8)^2 + 4", color: "#2563eb" },
+        { latex: "(-8, 4)", color: "#2563eb" }
+      ],
+      bounds: { left: -13, right: -3, bottom: -4, top: 40 }
+    },
+    graphChoices: null,
+    steps: [],
+    screenshot: "",
+    videoId: ""
+  },
+
+  {
+    id: "Par43981",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 2,
+    questionType: "AQ",
+    difficulty: 1,
+    tags: [],
+    text: `<p>The graph of a parabola is shown.</p>
+    <p>Which of the following correctly identifies the <strong>vertex</strong> and the <strong>direction</strong> in which the parabola opens?</p>
+    <div class="mc-choices">
+      <div class="mc-choice">
+        <span class="mc-label">A</span>
+        <span>The vertex is \\((-3, -6)\\), and the parabola opens upward.</span>
+      </div>
+      <div class="mc-choice">
+        <span class="mc-label">B</span>
+        <span>The vertex is \\((3, 6)\\), and the parabola opens upward.</span>
+      </div>
+      <div class="mc-choice">
+        <span class="mc-label">C</span>
+        <span>The vertex is \\((-3, 6)\\), and the parabola opens downward.</span>
+      </div>
+      <div class="mc-choice correct">
+        <span class="mc-label">D</span>
+        <span>The vertex is \\((3, -6)\\), and the parabola opens downward.</span>
+      </div>
+    </div>`,
+    answer: "D",
+    graph: {
+      expressions: [
+        { latex: "y = -7(x-3)^2 - 6", color: "#2563eb" },
+        { latex: "(3, -6)", color: "#2563eb" }
+      ],
+      bounds: { left: -1, right: 7, bottom: -70, top: 4 }
+    },
+    graphChoices: null,
+    steps: [],
+    screenshot: "",
+    videoId: ""
+  },
+
+    {
+    id: "Par21417",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 3,
+    questionType: "AQ",
+    difficulty: 1,
+    tags: [],
+    text: `<p>The function \\(G\\) is defined by</p>
+    <p class="eq">\\(G(x) = 14(x + 11)^2 - 73\\)</p>
+    <p>What is the <strong>minimum value</strong> of \\(G(x)\\)?</p>`,
+    answer: "-73",
+    graph: null,
+    graphChoices: null,
+    steps: [],
+    screenshot: "",
+    videoId: ""
+  },
+
+  {
+    id: "Par20730",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 3,
+    questionType: "AQ",
+    difficulty: 1,
+    tags: [],
+    text: `<p>For all real values of \\(t\\),</p>
+    <p class="eq">\\(P(t) = 18\\left(t - \\dfrac{7}{2}\\right)^2 + 29\\)</p>
+    <p>What is the <strong>least possible value</strong> of \\(P(t)\\)?</p>`,
+    answer: "29",
+    graph: null,
+    graphChoices: null,
+    steps: [],
+    screenshot: "",
+    videoId: ""
+  },
+
+  {
+    id: "Par40818",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 3,
+    questionType: "AQ",
+    difficulty: 1,
+    tags: [],
+    text: `<p>The quadratic function \\(R\\) is given by</p>
+    <p class="eq">\\(R(m) = 27(m + 8.5)^2 - 116\\)</p>
+    <p>What is the <strong>minimum value</strong> attained by \\(R(m)\\)?</p>`,
+    answer: "-116",
+    graph: null,
+    graphChoices: null,
+    steps: [],
+    screenshot: "",
+    videoId: ""
+  },
+
+  {
+    id: "Par27809",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 3,
+    questionType: "AQ",
+    difficulty: 1,
+    tags: [],
+    text: `<p>For every real number \\(n\\),</p>
+    <p class="eq">\\(Q(n) = 32\\left(n - \\dfrac{13}{4}\\right)^2 + 57\\)</p>
+    <p>What is the <strong>smallest possible value</strong> of \\(Q(n)\\)?</p>`,
+    answer: "57",
+    graph: null,
+    graphChoices: null,
+    steps: [],
+    screenshot: "",
+    videoId: ""
+  },
+
+  {
+    id: "Par23341",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 3,
+    questionType: "AQ",
+    difficulty: 1,
+    tags: [],
+    text: `<p>The function \\(H\\) is defined by</p>
+    <p class="eq">\\(H(x) = -16(x + 13)^2 + 91\\)</p>
+    <p>What is the <strong>maximum value</strong> of \\(H(x)\\)?</p>`,
+    answer: "91",
+    graph: null,
+    graphChoices: null,
+    steps: [],
+    screenshot: "",
+    videoId: ""
+  },
+
+  {
+    id: "Par18043",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 3,
+    questionType: "AQ",
+    difficulty: 1,
+    tags: [],
+    text: `<p>For all real values of \\(r\\),</p>
+    <p class="eq">\\(W(r) = -22\\left(r - \\dfrac{9}{2}\\right)^2 - 37\\)</p>
+    <p>What is the <strong>greatest possible value</strong> of \\(W(r)\\)?</p>`,
+    answer: "-37",
+    graph: null,
+    graphChoices: null,
+    steps: [],
+    screenshot: "",
+    videoId: ""
+  },
+
+  {
+    id: "Par61576",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 3,
+    questionType: "AQ",
+    difficulty: 1,
+    tags: [],
+    text: `<p>The quadratic function \\(K\\) is given by</p>
+    <p class="eq">\\(K(p) = -35(p + 6.25)^2 + 148\\)</p>
+    <p>What is the <strong>maximum value</strong> attained by \\(K(p)\\)?</p>`,
+    answer: "148",
+    graph: null,
+    graphChoices: null,
+    steps: [],
+    screenshot: "",
+    videoId: ""
+  },
+
+  {
+    id: "Par16101",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 3,
+    questionType: "AQ",
+    difficulty: 1,
+    tags: [],
+    text: `<p>As \\(z\\) varies over all real numbers,</p>
+    <p class="eq">\\(M(z) = -28\\left(z - \\dfrac{15}{4}\\right)^2 - 64\\)</p>
+    <p>What is the <strong>largest possible value</strong> of \\(M(z)\\)?</p>`,
+    answer: "-64",
     graph: null,
     graphChoices: null,
     steps: [],

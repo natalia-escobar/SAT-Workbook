@@ -22,9 +22,9 @@ const vertex = {
     // Problem 2
 
     {
-      ...asWorked("Par-Vert-2-E-1"),
-      ...asGuided("Par-Vert-2-GP-1"),
-      practice: asPractice(["Par-Vert-2-Q-1", "Par-Vert-2-Q-2"]),
+      ...asWorked("Par48640"),
+      ...asGuided("Par68850"),
+      practice: asPractice(["Par94588", "Par27979"]),
       additionalPractice: asAdditional([
         "Par-Vert-2-AQ-1",
         "Par-Vert-2-AQ-2",
@@ -54,9 +54,9 @@ const vertex = {
     // Problem 5
 
     {
-      ...asWorked(["Par-Vert-5-E-1", "Par-Vert-5-E-2", "Par-Vert-5-E-3"]),
-      ...asGuided(["Par-Vert-5-GP-1", "Par-Vert-5-GP-2", "Par-Vert-5-GP-3"]),
-      practice: asPractice(["Par-Vert-5-Q-1", "Par-Vert-5-Q-2"]),
+      ...asWorked(["Par39776", "Par-Vert-5-E-2", "Par-Vert-5-E-3"]),
+      ...asGuided(["Par60720", "Par-Vert-5-GP-2", "Par-Vert-5-GP-3"]),
+      practice: asPractice(["Par31371", "Par17950"]),
       additionalPractice: asAdditional(["Par-Vert-5-AQ-1", "Par-Vert-5-AQ-2", "Par-Vert-5-AQ-3", "Par-Vert-5-AQ-4"]),
     },
 

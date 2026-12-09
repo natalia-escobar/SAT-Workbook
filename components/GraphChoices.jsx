@@ -76,13 +76,23 @@ function MiniGraph({ graphDef, label, isCorrect, isSelected, onSelect, showFeedb
   );
 }
 
-export default function GraphChoices({ choices, onAnswer, showFeedback = true, readOnly = false }) {
+// onAnswer(label, isCorrect) fires each time a student picks a graph, so the caller can save it.
+// savedAnswer is the label ("A", "B", …) of a previously saved pick, shown again on reopen.
+export default function GraphChoices({ choices, onAnswer, showFeedback = true, readOnly = false, savedAnswer = null }) {
   const correctIndex = readOnly ? choices.findIndex((c) => c.correct) : null;
   const [selected, setSelected] = useState(readOnly ? correctIndex : null);
   const [answered, setAnswered] = useState(readOnly);
 
+  // restore a saved pick once it has loaded
+  useEffect(() => {
+    if (readOnly || !savedAnswer) return;
+    const i = choices.findIndex((c) => String(c.label).trim() === String(savedAnswer).trim());
+    if (i >= 0) setSelected(i);
+  }, [savedAnswer]);
+
   const handleSelect = (index) => {
     setSelected(index);
+    if (!readOnly) onAnswer?.(choices[index].label, !!choices[index].correct);
   };
 
   return (

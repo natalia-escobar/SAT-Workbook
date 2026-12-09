@@ -743,3 +743,38 @@ button.app-nav-group.app-nav-sub { font-size: 13.5px; padding: 7px 12px; }
   .app-sidebar.has-tree { flex-wrap: wrap; }
   .app-sidebar.has-tree .app-nav-tree { order: 5; width: 100%; flex-direction: column; }
 }
+
+/* ── Student progress bubbles ───────────────────────────────────────────
+   Only applies when the strip has the "tracked" class (students).
+   hollow = nothing answered · half = some answered · black = all answered
+   red ring = the problem you're on */
+
+.stop-strip.tracked { gap: 8px; padding: 4px 2px; }
+
+.stop-strip.tracked .stop.partial {
+  border-color: #1a1a1a;
+  background: linear-gradient(90deg, #1a1a1a 50%, transparent 50%) border-box;
+}
+.stop-strip.tracked .stop.done {
+  border-color: #1a1a1a;
+  background: #1a1a1a;
+}
+
+/* current problem: ring only, so the fill underneath still shows progress */
+.stop-strip.tracked .stop.active {
+  box-shadow: 0 0 0 2px #f9f9f8, 0 0 0 3.5px #D13B31;
+}
+.stop-strip.tracked .stop.active:not(.done):not(.partial) {
+  background: transparent;
+  border-color: #c8c8c6;
+}
+.stop-strip.tracked .stop.quiz.active {
+  color: #1a1a1a;
+  border-color: #1a1a1a;
+}
+
+/* ── Sidebar tree: long lesson names wrap instead of being cut off ───── */
+.app-nav-tree .app-nav-children .app-nav-link {
+  white-space: normal;
+  line-height: 1.3;
+}

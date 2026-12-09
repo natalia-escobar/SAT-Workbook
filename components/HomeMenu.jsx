@@ -3,9 +3,11 @@
 // components/HomeMenu.jsx
 // The home page menu. app/page.js decides on the server whether to show the DDCUS section.
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import Link from "next/link";
 import { StartClassButton } from "@/components/ClassSession";
+import { getMyRole, getLastLessonPosition } from "@/lib/db";
+import { PARABOLA_MENU, DDCUS_MENU } from "@/data/lessonMenu";
 
 function Collapsible({ title, defaultOpen, children }) {
   const [open, setOpen] = useState(defaultOpen);
@@ -76,7 +78,121 @@ function Card({ href, title, kind }) {
   );
 }
 
+// The full list of lessons, built from data/lessonMenu.js.
+// Tutors and admins see it on the home page; students use the sidebar instead.
+function MenuGroups({ groups }) {
+  return groups.map((g) => (
+    <Collapsible key={g.title} title={g.title} defaultOpen={false}>
+      {g.items.map((it) => (
+        <Card key={it.href} href={it.href} title={it.title} kind={it.kind} />
+      ))}
+    </Collapsible>
+  ));
+}
+
+function LessonMenu({ showDdcus }) {
+  return (
+    <>
+      <Collapsible title="Parabola" defaultOpen={false}>
+        <MenuGroups groups={PARABOLA_MENU} />
+      </Collapsible>
+
+      {/* Only shown to admins, DDCUS tutors, and their students. The real lock is in lib/supabase/proxy.js. */}
+      {showDdcus && (
+        <Collapsible title="DDCUS" defaultOpen={false}>
+          <MenuGroups groups={DDCUS_MENU} />
+        </Collapsible>
+      )}
+    </>
+  );
+}
+
+// Student home: one card that reopens the lesson they were last in.
+function ContinueCard({ last }) {
+  return (
+    <Link
+      href={last.path}
+      style={{
+        display: "flex",
+        alignItems: "center",
+        justifyContent: "space-between",
+        gap: "16px",
+        padding: "20px 24px",
+        border: "0.5px solid #e0e0de",
+        borderRadius: "12px",
+        background: "#fff",
+        textDecoration: "none",
+        color: "#1a1a1a",
+      }}
+    >
+      <div style={{ minWidth: 0 }}>
+        <div style={{ fontSize: "18px", fontWeight: 600 }}>
+          {last.title}
+          {last.subtitle ? ` · ${last.subtitle}` : ""}
+        </div>
+        <div style={{ fontSize: "14px", color: "#777", marginTop: "4px" }}>Problem {last.problem_number}</div>
+      </div>
+      <span
+        style={{
+          flexShrink: 0,
+          padding: "10px 18px",
+          borderRadius: "8px",
+          background: "#D13B31",
+          color: "#fff",
+          fontSize: "14px",
+          fontWeight: 500,
+          whiteSpace: "nowrap",
+        }}
+      >
+        Continue &rarr;
+      </span>
+    </Link>
+  );
+}
+
 export default function HomeMenu({ showDdcus }) {
+  // undefined = still checking who is signed in
+  const [role, setRole] = useState(undefined);
+  const [last, setLast] = useState(null);
+
+  useEffect(() => {
+    let cancelled = false;
+    const giveUp = new Promise((resolve) => setTimeout(() => resolve(null), 3000));
+    (async () => {
+      const r = await Promise.race([getMyRole(), giveUp]);
+      const pos = r === "student" ? await getLastLessonPosition() : null;
+      if (cancelled) return;
+      setLast(pos);
+      setRole(r);
+    })();
+    return () => { cancelled = true; };
+  }, []);
+
+  if (role === undefined) return <main className="page" />;
+
+  // ── Students ──
+  if (role === "student") {
+    const sectionLabel = { fontSize: "11px", fontWeight: 500, textTransform: "uppercase", letterSpacing: ".07em", color: "#888", marginBottom: "10px" };
+    return (
+      <main className="page">
+        {/* empty spacer the same height as the old "Home" heading, so the page content keeps its position */}
+        <div aria-hidden="true" style={{ fontSize: "1.6rem", fontWeight: 600, marginBottom: "20px", visibility: "hidden" }}>&nbsp;</div>
+
+        {last ? (
+          <>
+            <div style={sectionLabel}>Continue where you left off</div>
+            <ContinueCard last={last} />
+          </>
+        ) : (
+          <p style={{ fontSize: "15px", color: "#555" }}>
+            You haven&rsquo;t started a lesson yet. Open <strong>Lessons</strong> in the sidebar to begin.
+          </p>
+        )}
+      </main>
+    );
+  }
+
+  // ── Tutors and admins: unchanged ──
   return (
     <main className="page">
       <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: "16px", marginBottom: "20px" }}>
@@ -84,55 +200,7 @@ export default function HomeMenu({ showDdcus }) {
         {/* tutors and admins only; students see nothing here */}
         <StartClassButton />
       </div>
-  
-      <Collapsible title="Parabola" defaultOpen={false}>
-        <Collapsible title="Equivalent Forms" defaultOpen={false}>
-          <Card href="/workbook/parabola/equivalent-to/simple-equivalent-to" title="Equivalent Forms" />
-          <Card href="/workbook/parabola/equivalent-to/quiz" title="Equivalent Forms Quiz" kind="quiz" />
-        </Collapsible>
-        <Collapsible title="Evaluating a Function" defaultOpen={false}>
-          <Card href="/workbook/parabola/equivalent-to/evaluating-a-function" title="Evaluating a Function" />
-        </Collapsible>
-        <Collapsible title="Graphs & Points" defaultOpen={false}>
-          <Card href="/workbook/parabola/quadratic-functions-graphs-and-points/graphing-functions" title="Graphing Functions" />
-          <Card href="/workbook/parabola/quadratic-functions-graphs-and-points/graphing-translations" title="Graphing Translations" />
-          <Card href="/workbook/parabola/quadratic-functions-graphs-and-points/graphing-3c" title="Finding the Equation, Points on the Graph, or Graph" />
-          <Card href="/workbook/parabola/quadratic-functions-graphs-and-points/interpretation-of-point" title="Best Interpretation of a Point" />
-          <Card href="/workbook/parabola/quadratic-functions-graphs-and-points/quadratic-from-wp" title="Writing Quadratic Equations from a Word Problem" />
-        </Collapsible>
-        <Collapsible title="Y-Intercept" defaultOpen={false}>
-          <Card href="/workbook/parabola/quadratic-functions-graphs-and-points/y-intercept" title="Y-Intercept" />
-          <Card href="/workbook/parabola/quadratic-functions-graphs-and-points/y-intercept/quiz" title="Y-Intercept Quiz" kind="quiz" />
-        </Collapsible>
-        <Collapsible title="Vertex" defaultOpen={false}>
-          <Card href="/workbook/parabola/quadratic-functions-graphs-and-points/vertex" title="Vertex" />
-        </Collapsible>
-        <Collapsible title="X-Intercept" defaultOpen={false}>
-          <Card href="/workbook/parabola/quadratic-functions-graphs-and-points/x-intercept" title="X-Intercept" />
-          <Card href="/workbook/parabola/quadratic-functions-graphs-and-points/discriminant-theory" title="Discriminant Theory" />
-        </Collapsible>
-        <Collapsible title="Mixed Practice" defaultOpen={false}>
-        </Collapsible>
-        <Collapsible title="Miscellaneous" defaultOpen={false}>
-          <Card href="/workbook/parabola/misc/miscellaneous" title="Miscellaneous" />
-        </Collapsible>
-      </Collapsible>
-
-      {/* Only shown to admins, DDCUS tutors, and their students. The real lock is in lib/supabase/proxy.js. */}
-      {showDdcus && (
-        <Collapsible title="DDCUS" defaultOpen={false}>
-          <Collapsible title="Amuni's Class" defaultOpen={false}>
-            <Card href="/classroom/amuni/lesson-3" title="Lesson 3" />
-            <Card href="/classroom/amuni/lesson-4" title="Lesson 4" />
-            <Card href="/classroom/amuni/lesson-5" title="Lesson 5" />
-            <Card href="/classroom/amuni/lesson-6" title="Lesson 6" />
-          </Collapsible>
-          <Collapsible title="Natalia's Class" defaultOpen={false}>
-            <Card href="/classroom/natalia/triangles" title="Triangles" />
-          </Collapsible>
-        </Collapsible>
-      )}
+      <LessonMenu showDdcus={showDdcus} />
     </main>
   );
-
 }

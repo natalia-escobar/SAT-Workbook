@@ -23,9 +23,9 @@ const yIntercept = {
     // Problem 3
     {
       ...asWorked(["Par92601"]),
-      ...asGuided(["Par92601"]),
+      ...asGuided(["Par27385"]),
       practice: asPractice(["Par72374","Par80934"]),
-      additionalPractice: asAdditional(["Par44799","Par18469","Par44799","Par24841"]),
+      additionalPractice: asAdditional(["Par18212","Par18469","Par44799","Par24841"]),
     },
 
     // Problem 4

@@ -77,7 +77,23 @@ function GuidedPracticeCard({ gp, handleChoiceClick, selectedChoiceRef, containe
         {gp.graph && <DesmosGraph graph={gp.graph} />}
         <div className="guided-label">Problem</div>
         <MathContent html={gp.problem} className="guided-text" onRendered={restoreSaved} />
-        {gp.graphChoices && <GraphChoices choices={gp.graphChoices} />}
+        {gp.graphChoices && (
+          <GraphChoices
+            choices={gp.graphChoices}
+            savedAnswer={savedAnswer}
+            onAnswer={(label, isCorrect) => {
+              logEvent({
+                questionId: gp.id,
+                eventType: "answered",
+                answer: label,
+                correct: isCorrect,
+                context: "workbook",
+                containerId: container,
+              });
+              onAnswered?.(gp.id, label);
+            }}
+          />
+        )}
         {/* write-in problems have no choice to highlight, so show the answer itself */}
         {showAnswers && answerValue && !gp.problem.includes("mc-choice") && (
           <div style={{ display: "flex", justifyContent: "center" }}>

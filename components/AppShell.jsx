@@ -5,54 +5,80 @@
 // and the page content beside it. The sidebar can collapse to an icon rail; the choice is
 // remembered per browser. On /login and /signup (or logged out) it's just the content.
 
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { supabase, signOut } from "@/lib/db";
 import useShowAnswers, { setShowAnswers } from "@/lib/useShowAnswers";
 import ClassBar from "@/components/ClassSession";
+import { PARABOLA_MENU, DDCUS_MENU } from "@/data/lessonMenu";
 
 const STORAGE_KEY = "sidebar-collapsed";
 
-// ── Admin sidebar ──────────────────────────────────────────────────────
-// Admins get a grouped menu. A group (has `children`) only opens and closes;
-// a link (has `href`) goes to a page. To add a section later, add an entry
-// here — e.g. another topic next to Parabola, or ACT next to SAT.
-const isLessonPath = (p) =>
-  !p.startsWith("/tutor") && !p.startsWith("/progress") && !p.startsWith("/admin");
+// ── Sidebar menu ───────────────────────────────────────────────────────
+// A group (has `children`) only opens and closes; a link (has `href`) goes to a page.
+// Everyone gets the same Lessons section, built from data/lessonMenu.js, where Parabola
+// opens into its full list of lessons. People with DDCUS access also get a DDCUS section.
+// Admins additionally get Curriculum and Management.
+// To add a lesson, edit data/lessonMenu.js. To add a topic next to Parabola, or ACT next
+// to SAT, add an entry in lessonsSection() below.
+const lessonLink = (it) => ({ label: it.title, href: it.href, match: (p) => p === it.href });
 
-const ADMIN_NAV = [
-  {
-    id: "curriculum", label: "Curriculum", icon: "ti-books",
-    children: [
-      { label: "Figure builder", href: "/admin/figures", match: (p) => p.startsWith("/admin/figures") },
-    ],
-  },
-  {
-    id: "lessons", label: "Lessons", icon: "ti-book",
-    children: [
-      {
-        id: "sat", label: "SAT",
-        children: [
-          {
-            id: "sat-math", label: "Math",
-            children: [
-              { label: "Parabola", href: "/", match: isLessonPath },
-            ],
-          },
-        ],
-      },
-    ],
-  },
-  {
-    id: "management", label: "Management", icon: "ti-users",
-    children: [
-      { label: "Students", href: "/tutor", match: (p) => p.startsWith("/tutor") },
-      { label: "Tutors", href: "/admin/classes", match: (p) => p.startsWith("/admin/classes") },
-    ],
-  },
-];
-const TOP_IDS = ADMIN_NAV.map((n) => n.id);
+// A heading with one lesson becomes a plain link; empty headings are left out.
+function menuToNodes(groups, prefix, flattenSingles) {
+  return groups
+    .filter((g) => g.items.length > 0)
+    .map((g, i) =>
+      flattenSingles && g.items.length === 1
+        ? lessonLink(g.items[0])
+        : { id: `${prefix}-${i}`, label: g.title, children: g.items.map(lessonLink) }
+    );
+}
+
+const lessonsSection = () => ({
+  id: "lessons", label: "Lessons", icon: "ti-book",
+  children: [
+    {
+      id: "sat", label: "SAT",
+      children: [
+        {
+          id: "sat-math", label: "Math",
+          children: [
+            { id: "parabola", label: "Parabola", children: menuToNodes(PARABOLA_MENU, "par", true) },
+          ],
+        },
+      ],
+    },
+  ],
+});
+
+const ddcusSection = () => ({
+  id: "ddcus", label: "DDCUS", icon: "ti-school",
+  children: menuToNodes(DDCUS_MENU, "ddcus", false),
+});
+
+function buildNav(role, showDdcus) {
+  const lessons = [lessonsSection(), ...(showDdcus ? [ddcusSection()] : [])];
+  if (role !== "admin") return lessons;
+  return [
+    {
+      id: "curriculum", label: "Curriculum", icon: "ti-books",
+      children: [
+        { label: "Figure builder", href: "/admin/figures", match: (p) => p.startsWith("/admin/figures") },
+      ],
+    },
+    ...lessons,
+    {
+      id: "management", label: "Management", icon: "ti-users",
+      children: [
+        { label: "Students", href: "/tutor", match: (p) => p.startsWith("/tutor") },
+        { label: "Tutors", href: "/admin/classes", match: (p) => p.startsWith("/admin/classes") },
+      ],
+    },
+  ];
+}
+// only one of these top-level sections is open at a time
+const TOP_IDS = ["curriculum", "lessons", "ddcus", "management"];
 
 // ids of the groups that contain the link for the current page
 function groupsForPath(nodes, pathname, trail = []) {
@@ -73,10 +99,10 @@ export default function AppShell({ children }) {
   const [me, setMe] = useState(null);
   const [collapsed, setCollapsed] = useState(false);
   const showAnswers = useShowAnswers();
-  // which admin groups are open. Everything starts closed on the home page;
+  // which sidebar groups are open. Everything starts closed on the home page;
   // on any other page the groups holding that page start open.
   const [openIds, setOpenIds] = useState(() =>
-    pathname === "/" ? [] : groupsForPath(ADMIN_NAV, pathname) ?? []
+    pathname === "/" ? [] : groupsForPath(buildNav("admin", false), pathname) ?? []
   );
 
   const toggleGroup = (id) => {
@@ -104,6 +130,25 @@ export default function AppShell({ children }) {
     return () => { cancelled = true; };
   }, [pathname]);
 
+  // ── sidebar menu for whoever is signed in ──
+  const role = me?.role ?? null;
+  const [showDdcus, setShowDdcus] = useState(false);
+  useEffect(() => {
+    if (!role) return;
+    let cancelled = false;
+    fetch("/api/ddcus-access")
+      .then((r) => (r.ok ? r.json() : { access: false }))
+      .then((d) => { if (!cancelled) setShowDdcus(!!d.access); })
+      .catch(() => {});
+    return () => { cancelled = true; };
+  }, [role]);
+  const nav = useMemo(() => buildNav(role, showDdcus), [role, showDdcus]);
+  // once the menu is known, open the groups that hold the page they're on
+  useEffect(() => {
+    if (!role) return;
+    setOpenIds(pathname === "/" ? [] : groupsForPath(nav, pathname) ?? []);
+  }, [nav]);
+
   // remembered collapse state
   useEffect(() => {
     try { setCollapsed(localStorage.getItem(STORAGE_KEY) === "1"); } catch {}
@@ -123,6 +168,7 @@ export default function AppShell({ children }) {
   const inTutorView = pathname.startsWith("/tutor");
   const inProgress = pathname.startsWith("/progress");
   const isAdmin = me.role === "admin";
+  const isStudent = !isTutor;
 
   const renderAdminNav = (nodes, depth = 0) =>
     nodes.map((n) => {
@@ -169,7 +215,7 @@ export default function AppShell({ children }) {
 
   return (
     <div className={`app-shell ${collapsed ? "collapsed" : ""}`}>
-      <aside className={`app-sidebar ${isAdmin ? "has-tree" : ""}`}>
+      <aside className="app-sidebar has-tree">
         <div className="app-sidebar-top">
           <Link href="/" className="app-brand" title="Beck Workbook">
             <span className="app-brand-full">Beck College Prep</span>
@@ -186,28 +232,21 @@ export default function AppShell({ children }) {
           </button>
         </div>
 
-        {isAdmin ? (
-          <nav className="app-nav app-nav-tree">{renderAdminNav(ADMIN_NAV)}</nav>
-        ) : (
-          <nav className="app-nav">
-            <Link href="/" className={`app-nav-link ${!inTutorView && !inProgress ? "active" : ""}`} title="Workbooks">
-              <i className="ti ti-book" />
-              <span>Workbooks</span>
+        <nav className="app-nav app-nav-tree">
+          {renderAdminNav(nav)}
+          {isStudent && (
+            <Link href="/progress" className={`app-nav-link ${inProgress ? "active" : ""}`} title="My progress">
+              <i className="ti ti-chart-bar" />
+              <span>My progress</span>
             </Link>
-            {!isTutor && (
-              <Link href="/progress" className={`app-nav-link ${inProgress ? "active" : ""}`} title="My progress">
-                <i className="ti ti-chart-bar" />
-                <span>My progress</span>
-              </Link>
-            )}
-            {isTutor && (
-              <Link href="/tutor" className={`app-nav-link ${inTutorView ? "active" : ""}`} title="My students">
-                <i className="ti ti-users" />
-                <span>My students</span>
-              </Link>
-            )}
-          </nav>
-        )}
+          )}
+          {isTutor && !isAdmin && (
+            <Link href="/tutor" className={`app-nav-link ${inTutorView ? "active" : ""}`} title="My students">
+              <i className="ti ti-users" />
+              <span>My students</span>
+            </Link>
+          )}
+        </nav>
 
         {isTutor && (
           <button
