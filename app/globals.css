@@ -808,3 +808,85 @@ button.app-nav-group.app-nav-sub { font-size: 13.5px; padding: 7px 12px; }
   letter-spacing: .02em;
   text-transform: none;
 }
+
+/* ── Narrow windows and phones: the sidebar is a bar at the top of the page ──
+   Keep this block at the very end of the file so it wins over the rules above. */
+.app-sidebar { z-index: 50; }
+
+@media (max-width: 768px) {
+  /* The menu scrolls away with the page instead of sticking on top of the lesson. */
+  .app-sidebar,
+  .app-shell.collapsed .app-sidebar {
+    position: static;
+    width: 100%;
+    height: auto;
+    padding: 10px 12px;
+    background: #fafaf8;
+    border-right: none;
+    border-bottom: 0.5px solid #e0e0de;
+    overflow: visible;
+  }
+
+  /* A sidebar that was collapsed on a wide screen still shows its menu here
+     (the collapse button is hidden at this size, so it could never be reopened). */
+  .app-shell.collapsed .app-sidebar-top { position: static; padding: 0 8px 0 0; }
+  .app-shell.collapsed .app-brand { display: inline; }
+  .app-shell.collapsed .app-nav { display: flex; }
+  .app-shell.collapsed .app-switch { display: flex; }
+  .app-shell.collapsed .app-account { display: flex; }
+  .app-shell.collapsed .app-main { padding-top: 0; }
+}
+
+/* ── Narrow windows: the menu is a row across the top, and each section opens
+   as a dropdown underneath (Curriculum ▾  Lessons ▾  DDCUS ▾  Management ▾). ── */
+@media (max-width: 768px) {
+  .app-sidebar,
+  .app-shell.collapsed .app-sidebar { position: relative; }
+
+  /* the row */
+  .app-sidebar.has-tree .app-nav-tree {
+    position: relative;
+    order: 5;
+    width: 100%;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 2px 4px;
+    margin-top: 6px;
+  }
+  .app-nav-tree > .app-nav-link,
+  .app-nav-tree > .app-nav-section > button.app-nav-group {
+    width: auto;
+    padding: 7px 10px;
+    gap: 6px;
+    font-size: 14px;
+  }
+  /* section names only in the row; icons would crowd it */
+  .app-nav-tree > .app-nav-section > button.app-nav-group > .ti:first-child { display: none; }
+
+  /* small arrow pointing down, flipping up while the dropdown is open */
+  .app-nav-tree > .app-nav-section > button.app-nav-group > .app-nav-chevron {
+    margin-left: 2px;
+    transform: rotate(90deg);
+  }
+  .app-nav-tree > .app-nav-section > button.app-nav-group.open > .app-nav-chevron {
+    transform: rotate(-90deg);
+  }
+
+  /* the dropdown: a panel under the row, on top of the page */
+  .app-nav-tree > .app-nav-section > .app-nav-children {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    z-index: 70;
+    margin: 6px 0 0;
+    padding: 8px;
+    max-height: 70vh;
+    overflow-y: auto;
+    background: #fff;
+    border: 0.5px solid #e0e0de;
+    border-radius: 10px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, .12);
+  }
+}

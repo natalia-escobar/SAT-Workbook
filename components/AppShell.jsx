@@ -5,7 +5,7 @@
 // and the page content beside it. The sidebar can collapse to an icon rail; the choice is
 // remembered per browser. On /login and /signup (or logged out) it's just the content.
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { supabase, signOut } from "@/lib/db";
@@ -24,7 +24,8 @@ const STORAGE_KEY = "sidebar-collapsed";
 // to SAT, add an entry in lessonsSection() below.
 const lessonLink = (it) => ({ label: it.title, href: it.href, match: (p) => p === it.href });
 
-// A heading with one lesson becomes a plain link; empty headings are left out.
+// Every heading is a folder holding its lessons; empty headings are left out.
+// (Pass flattenSingles = true to turn a one-lesson heading into a plain link instead.)
 function menuToNodes(groups, prefix, flattenSingles) {
   return groups
     .filter((g) => g.items.length > 0)
@@ -44,7 +45,7 @@ const lessonsSection = () => ({
         {
           id: "sat-math", label: "Math",
           children: [
-            { id: "parabola", label: "Parabola", children: menuToNodes(PARABOLA_MENU, "par", true) },
+            { id: "parabola", label: "Parabola", children: menuToNodes(PARABOLA_MENU, "par", false) },
           ],
         },
       ],
@@ -143,11 +144,31 @@ export default function AppShell({ children }) {
     return () => { cancelled = true; };
   }, [role]);
   const nav = useMemo(() => buildNav(role, showDdcus), [role, showDdcus]);
-  // once the menu is known, open the groups that hold the page they're on
+  // once the menu is known, open the groups that hold the page they're on.
+  // On a narrow window the menu sits above the page, so it starts closed there
+  // and closes again after a link is chosen, to keep the lesson in view.
+  const isNarrow = () => typeof window !== "undefined" && window.matchMedia("(max-width: 768px)").matches;
   useEffect(() => {
     if (!role) return;
-    setOpenIds(pathname === "/" ? [] : groupsForPath(nav, pathname) ?? []);
+    setOpenIds(pathname === "/" || isNarrow() ? [] : groupsForPath(nav, pathname) ?? []);
   }, [nav]);
+  useEffect(() => {
+    if (isNarrow()) setOpenIds([]);
+  }, [pathname]);
+  // narrow window: the sections are dropdowns, so clicking anywhere else closes them
+  const navRef = useRef(null);
+  useEffect(() => {
+    const onDown = (e) => {
+      if (!isNarrow()) return;
+      if (navRef.current && !navRef.current.contains(e.target)) setOpenIds((prev) => (prev.length ? [] : prev));
+    };
+    document.addEventListener("mousedown", onDown);
+    document.addEventListener("touchstart", onDown);
+    return () => {
+      document.removeEventListener("mousedown", onDown);
+      document.removeEventListener("touchstart", onDown);
+    };
+  }, []);
 
   // remembered collapse state
   useEffect(() => {
@@ -232,7 +253,7 @@ export default function AppShell({ children }) {
           </button>
         </div>
 
-        <nav className="app-nav app-nav-tree">
+        <nav className="app-nav app-nav-tree" ref={navRef}>
           {renderAdminNav(nav)}
           {isStudent && (
             <Link href="/progress" className={`app-nav-link ${inProgress ? "active" : ""}`} title="My progress">
