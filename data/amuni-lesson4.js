@@ -1,0 +1,57 @@
+import { asClassroom } from "@/lib/questions";
+
+const amuniLesson4 = {
+    name: "DDCUS-A Lesson 4",
+    slug: "amuni-lesson-4",
+    problems: asClassroom(
+        [
+            "Par39735",
+            "Par21255",
+            "Par26799",
+            "Par55334",
+            "Par58609",
+            "Par99355",
+            "Par93627",
+            "Par19703",
+            "Par20781",
+            "Par75590",
+            "Par12271",
+            "Par65514",
+            "Par16540",
+            "Par88524",
+            "Par53325",
+            "Par13370",
+            "Par88716",
+            "Par51052",
+            "Par-Vert-2-AQ-1",
+            "Par-Vert-2-AQ-2",
+            "Par-Vert-2-AQ-3",
+            "Par-Vert-3-E-1",
+            "Par-Vert-3-Q-1",
+            "Par-Vert-3-Q-2",
+            "Par-Vert-4-E-1",
+            "Par-Vert-4-GP-1",
+            "Par-Vert-4-Q-1",
+            "Par-Vert-4-AQ-1",
+            "Par-Vert-4-AQ-2",
+            "Par39776",
+            "Par-Vert-5-E-2",
+            "Par-Vert-5-E-3",
+            "Par60720",
+            "Par-Vert-5-GP-2",
+            "Par-Vert-5-GP-3",
+            "Par-Vert-6-E-1",
+            "Par-Vert-6-GP-1",
+            "Par-Vert-6-Q-1",
+            "Par-Vert-7-E-1",
+            "Par-Vert-7-GP-1",
+            "Par-Vert-7-Q-1",
+            "Par-Vert-8-E-1",
+            "Par-Vert-8-GP-1",
+            "Par-Vert-8-Q-1",
+        ]
+    )
+
+};
+
+export default amuniLesson4;

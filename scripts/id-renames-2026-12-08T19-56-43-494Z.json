@@ -1,0 +1,54 @@
+{
+  "ranAt": "2026-12-08T19:56:43.494Z",
+  "renames": [
+    {
+      "from": "Par-Vert-2-E-1",
+      "to": "Par48640",
+      "events": 12,
+      "notes": 3
+    },
+    {
+      "from": "Par-Vert-2-GP-1",
+      "to": "Par68850",
+      "events": 4,
+      "notes": 0
+    },
+    {
+      "from": "Par-Vert-2-Q-1",
+      "to": "Par94588",
+      "events": 4,
+      "notes": 0
+    },
+    {
+      "from": "Par-Vert-2-Q-2",
+      "to": "Par27979",
+      "events": 6,
+      "notes": 0
+    },
+    {
+      "from": "Par-Vert-5-E-1",
+      "to": "Par39776",
+      "events": 9,
+      "notes": 0
+    },
+    {
+      "from": "Par-Vert-5-GP-1",
+      "to": "Par60720",
+      "events": 2,
+      "notes": 0
+    },
+    {
+      "from": "Par-Vert-5-Q-1",
+      "to": "Par31371",
+      "events": 2,
+      "notes": 0
+    },
+    {
+      "from": "Par-Vert-5-Q-2",
+      "to": "Par17950",
+      "events": 2,
+      "notes": 0
+    }
+  ],
+  "skippedNotes": []
+}

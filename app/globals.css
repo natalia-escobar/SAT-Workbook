@@ -146,6 +146,7 @@
   .xy-table{border-collapse:collapse;font-size:13px}
   .xy-table td{border:1px solid #ccc;padding:5px 10px;text-align:center;min-width:32px}
   .xy-table tr:first-child td{background:#f5f5f3;font-weight:500;color:#555}
+  .xy-table-center {margin: 12px auto;}
   .problem-statement .mc-choice.correct .xy-table td{border-color:#9FE1CB}
   .problem-statement .mc-choice.correct .xy-table tr:first-child td{background:#9FE1CB;color:#085041}
   .nav-btn{padding:4px 10px;border:0.5px solid #e0e0de;border-radius:6px;background:#fff;cursor:pointer;font-size:12px;color:#555}
@@ -223,8 +224,17 @@
 
 .quiz-dots{display:flex;gap:6px;align-items:center;margin-bottom:16px;flex-wrap:wrap}
 .quiz-dot{width:10px;height:10px;border-radius:50%;border:none;background:#e0e0de;cursor:pointer;padding:0;transition:all .15s}
-.quiz-dot.active{background:#D13B31;transform:scale(1.2)}
-.quiz-dot.answered{background:#1D9E75}
+.quiz-dot.active {
+  background: transparent;
+  border: 2px solid #1a1a1a;
+}
+.quiz-dot.active.answered {
+  background: #1a1a1a;
+}
+.quiz-dot.answered {
+  background: #1a1a1a;
+  border-color: #1a1a1a;
+}
 
 .quiz-question{background:#fff;border:0.5px solid #e0e0de;border-radius:12px;padding:24px;margin-bottom:16px}
 .quiz-problem-text{font-size:16px;line-height:1.7}
@@ -256,3 +266,627 @@
 .example-carousel-dot.active{background:#D13B31}
 .example-carousel-arrow{background:none;border:1px solid #e0e0de;border-radius:6px;width:28px;height:28px;display:flex;align-items:center;justify-content:center;cursor:pointer;color:#555}
 .example-carousel-arrow:disabled{opacity:.3;cursor:default}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: #888;
+  text-decoration: none;
+  margin-bottom: 8px;
+}
+.back-link:hover {
+  color: #1a1a1a;
+}
+
+/* styling for questionIds on problem page */
+
+.qid {
+  float: right;
+  font-family: ui-monospace, Menlo, monospace;
+  font-size: 11px;
+  color: #b0b0ad;
+  letter-spacing: .02em;
+  user-select: all;
+  text-transform: none;
+}
+
+.classroom-graph {
+  max-width: 560px;
+  margin: 0 auto 16px;
+}
+
+.eq { text-align: center; margin: 12px 0; }
+
+/* results rows are now buttons */
+.quiz-results-row {
+  width: 100%;
+  background: #fff;
+  cursor: pointer;
+  text-align: left;
+  font: inherit;
+  color: inherit;
+}
+.quiz-results-row:hover { background: #f8f8f6; }
+.quiz-results-row.open { border-bottom-left-radius: 0; border-bottom-right-radius: 0; }
+ 
+.quiz-results-detail {
+  border: 0.5px solid #e0e0de;
+  border-top: none;
+  border-radius: 0 0 8px 8px;
+  padding: 16px;
+  background: #fafaf8;
+}
+ 
+/* QuestionCard */
+.question-card { text-align: left; }
+.question-card .mc-choice { border-radius: 8px; }
+ 
+/* never show the keyed answer unless show-key is set (tutor) */
+.question-card-body .mc-choice.correct { background: inherit; color: inherit; font-weight: inherit; }
+ 
+/* the student's pick */
+.question-card .mc-choice.qc-selected.qc-right { outline: 2px solid #2e7d32; background: #eef7ee; }
+.question-card .mc-choice.qc-selected.qc-wrong { outline: 2px solid #c0392b; background: #fbeeec; }
+ 
+/* the keyed answer, tutor view only */
+.question-card .mc-choice.qc-key { background: #eef7ee; }
+.question-card .mc-choice.qc-key .mc-label { background: #2e7d32; color: #fff; }
+ 
+/* write-in display */
+.question-card-writein { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 14px; }
+.qc-answer {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 14px;
+  border: 1.5px solid #e0e0de;
+  border-radius: 8px;
+  font-size: 14px;
+}
+.qc-answer-label { font-size: 12px; color: #777; }
+.qc-answer-value { font-weight: 600; }
+.qc-answer.qc-right { border-color: #2e7d32; background: #eef7ee; }
+.qc-answer.qc-right .ti { color: #2e7d32; }
+.qc-answer.qc-wrong { border-color: #c0392b; background: #fbeeec; }
+.qc-answer.qc-wrong .ti { color: #c0392b; }
+.qc-answer.qc-key { border-color: #2e7d32; }
+
+/* ── App shell / sidebar ────────────────────────────────────────────────
+   Append to app/globals.css. */
+
+.app-shell {
+  display: flex;
+  min-height: 100vh;
+}
+
+.app-sidebar {
+  width: 240px;
+  flex-shrink: 0;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding: 20px 12px;
+  border-right: 0.5px solid #e0e0de;
+  background: #fafaf8;
+  box-sizing: border-box;
+  transition: width .2s ease;
+}
+.app-shell.collapsed .app-sidebar { width: 64px; }
+
+/* top row: brand + toggle */
+.app-sidebar-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4px 16px 12px;
+}
+.app-brand {
+  font-weight: 600;
+  font-size: 15px;
+  color: #1a1a1a;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.app-brand-short { display: none; }
+.app-shell.collapsed .app-brand-full { display: none; }
+.app-shell.collapsed .app-brand-short { display: inline; }
+.app-shell.collapsed .app-sidebar-top {
+  flex-direction: column;
+  gap: 8px;
+  padding: 0 0 12px;
+}
+
+.app-toggle {
+  background: none;
+  border: none;
+  padding: 6px;
+  border-radius: 6px;
+  color: #999;
+  cursor: pointer;
+  font-size: 18px;
+  line-height: 1;
+}
+.app-toggle:hover { background: #f0f0ee; color: #1a1a1a; }
+
+/* nav */
+.app-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.app-nav-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 12px;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #555;
+  text-decoration: none;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.app-nav-link .ti { font-size: 18px; color: #999; flex-shrink: 0; }
+.app-nav-link:hover { background: #f0f0ee; color: #1a1a1a; }
+.app-nav-link.active { background: #fff; color: #1a1a1a; font-weight: 600; border: 0.5px solid #e0e0de; }
+.app-nav-link.active .ti { color: #1a1a1a; }
+.app-shell.collapsed .app-nav-link { justify-content: center; padding: 9px 0; }
+.app-shell.collapsed .app-nav-link span { display: none; }
+
+/* account block */
+.app-account {
+  margin-top: auto;
+  padding: 12px 12px 0;
+  border-top: 0.5px solid #e0e0de;
+  font-size: 13px;
+}
+.app-account-name { font-weight: 600; color: #1a1a1a; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.app-account-role {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  color: #777;
+  margin-top: 2px;
+}
+.app-signout {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  margin-top: 12px;
+  padding: 8px 10px;
+  background: none;
+  border: 1.5px solid #e0e0de;
+  border-radius: 8px;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  color: #1a1a1a;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.app-signout:hover { background: #fff; }
+.app-shell.collapsed .app-account { padding: 12px 0 0; }
+.app-shell.collapsed .app-account-text { display: none; }
+.app-shell.collapsed .app-signout { margin-top: 0; padding: 8px 0; }
+.app-shell.collapsed .app-signout span { display: none; }
+
+.app-main {
+  flex: 1;
+  min-width: 0;
+}
+
+/* phones: sidebar becomes a top bar; collapse toggle hidden */
+@media (max-width: 768px) {
+  .app-shell { flex-direction: column; }
+  .app-sidebar, .app-shell.collapsed .app-sidebar {
+    width: 100%;
+    height: auto;
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 12px;
+    border-right: none;
+    border-bottom: 0.5px solid #e0e0de;
+  }
+  .app-sidebar-top, .app-shell.collapsed .app-sidebar-top { flex-direction: row; padding: 0 8px 0 0; }
+  .app-toggle { display: none; }
+  .app-shell.collapsed .app-brand-full { display: inline; }
+  .app-shell.collapsed .app-brand-short { display: none; }
+  .app-nav { flex-direction: row; }
+  .app-shell.collapsed .app-nav-link { padding: 9px 12px; }
+  .app-shell.collapsed .app-nav-link span { display: inline; }
+  .app-account, .app-shell.collapsed .app-account {
+    margin-top: 0;
+    margin-left: auto;
+    padding: 0;
+    border: none;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .app-account-text { display: none; }
+  .app-signout, .app-shell.collapsed .app-signout { margin: 0; width: auto; padding: 6px 10px; }
+  .app-shell.collapsed .app-signout span { display: inline; }
+}
+
+/* ── Tutor "Show answers" switch (sidebar) ─────────────────────────────
+   Append to app/globals.css. */
+
+.app-switch {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 16px;
+  padding: 9px 12px;
+  border-radius: 8px;
+  background: none;
+  border: none;
+  font: inherit;
+  font-size: 14px;
+  color: #555;
+  cursor: pointer;
+  white-space: nowrap;
+  overflow: hidden;
+  text-align: left;
+  width: 100%;
+}
+.app-switch .ti { font-size: 18px; color: #999; flex-shrink: 0; }
+.app-switch:hover { background: #f0f0ee; color: #1a1a1a; }
+.app-switch.on { color: #1a1a1a; }
+.app-switch.on .ti { color: #2e7d32; }
+.app-switch-label { flex: 1; }
+.app-switch-track {
+  width: 32px; height: 18px;
+  border-radius: 999px;
+  background: #d8d8d6;
+  position: relative;
+  flex-shrink: 0;
+  transition: background .15s;
+}
+.app-switch-knob {
+  position: absolute; top: 2px; left: 2px;
+  width: 14px; height: 14px;
+  border-radius: 50%;
+  background: #fff;
+  transition: transform .15s;
+}
+.app-switch.on .app-switch-track { background: #2e7d32; }
+.app-switch.on .app-switch-knob { transform: translateX(14px); }
+
+@media (max-width: 768px) {
+  .app-switch, .app-shell.collapsed .app-switch { margin: 0; width: auto; padding: 6px 10px; }
+}
+
+/* the inline Show-answers switch is independent of the sidebar */
+.app-shell.collapsed .app-switch.inline-switch { display: flex; }
+.app-shell.collapsed .app-switch.inline-switch .app-switch-label,
+.app-shell.collapsed .app-switch.inline-switch .app-switch-track { display: inline-block; }
+
+/* ── What the switch does inside a workbook ── */
+
+/* highlight the keyed multiple-choice answer in practice sections */
+.show-answers .practice-text .mc-choice.correct,
+.show-answers .guided-text .mc-choice.correct {
+  background: #eef7ee;
+  box-shadow: inset 0 0 0 1.5px #2e7d32;
+}
+.show-answers .practice-text .mc-choice.correct .mc-label,
+.show-answers .guided-text .mc-choice.correct .mc-label {
+  background: #2e7d32;
+  color: #fff;
+}
+
+/* write-in answer shown under the input */
+.show-answers-value {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 10px;
+  padding: 6px 12px;
+  border: 1.5px solid #2e7d32;
+  border-radius: 8px;
+  background: #eef7ee;
+  font-size: 14px;
+}
+.show-answers-value .label { font-size: 12px; color: #2e7d32; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
+.show-answers-value .value { font-weight: 600; }
+
+details > summary::-webkit-details-marker { display: none; }
+details[open] > summary .tutor-chevron { transform: rotate(90deg); }
+.tutor-chevron { transition: transform .2s; }
+
+/* collapsed: only the toggle button, floating at top-left */
+.app-shell.collapsed .app-sidebar {
+  width: 0;
+  padding: 0;
+  border-right: none;
+  background: transparent;
+  overflow: visible;
+}
+.app-shell.collapsed .app-sidebar-top {
+  position: fixed;
+  top: 16px;
+  left: 16px;
+  padding: 0;
+  z-index: 60;
+}
+.app-shell.collapsed .app-brand,
+.app-shell.collapsed .app-nav,
+.app-shell.collapsed .app-switch,
+.app-shell.collapsed .app-account {
+  display: none;
+}
+.app-shell.collapsed .app-toggle {
+  background: #fff;
+  border: 0.5px solid #e0e0de;
+  border-radius: 8px;
+  padding: 8px;
+  color: #555;
+}
+.app-shell.collapsed .app-toggle:hover { color: #1a1a1a; }
+
+/* keep page content clear of the floating button */
+.app-shell.collapsed .app-main { padding-top: 48px; }
+
+/* ── Mini quizzes inside a workbook ─────────────────────────────────────
+   Append to app/globals.css. */
+
+/* stop strip under the Problem N of M line */
+.stop-strip {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+.stop {
+  width: 10px;
+  height: 10px;
+  padding: 0;
+  border-radius: 50%;
+  border: 1.5px solid #c8c8c6;
+  background: transparent;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.stop:hover { border-color: #1a1a1a; }
+.stop.active { background: #1a1a1a; border-color: #1a1a1a; }
+.stop.quiz {
+  width: 18px;
+  height: 18px;
+  border-radius: 6px;
+  border-style: dashed;
+  color: #888;
+  font-size: 11px;
+}
+.stop.quiz.active { color: #fff; border-style: solid; }
+
+/* the embedded quiz */
+.mini-quiz-card {
+  border: 0.5px dashed #b0b0ae;
+  border-radius: 12px;
+  padding: 8px 24px 24px;
+  background: #fafaf8;
+}
+.quiz-inline .quiz-start,
+.quiz-inline .quiz-results { margin: 24px auto; }
+
+/* ── Nav second row: stop strip left, Show answers switch right ──────── */
+
+.nav-row2 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 8px;
+}
+.nav-row2 .stop-strip { margin-top: 0; }
+
+.app-switch.inline-switch {
+  width: auto;
+  margin: 0;
+  padding: 5px 10px 5px 8px;
+  border: 1.5px solid #e0e0de;
+  border-radius: 999px;
+  background: #fff;
+  font-size: 13px;
+  flex-shrink: 0;
+}
+.app-switch.inline-switch:hover { background: #fafaf8; }
+.app-switch.inline-switch.on { border-color: #2e7d32; }
+.app-switch.inline-switch .app-switch-label { flex: none; margin-right: 4px; }
+/* ── Admin sidebar: grouped menu (Curriculum / Lessons / Management) ──── */
+
+button.app-nav-group {
+  width: 100%;
+  background: none;
+  border: none;
+  font: inherit;
+  font-size: 14px;
+  text-align: left;
+  cursor: pointer;
+}
+.app-nav-group.open { color: #1a1a1a; font-weight: 600; }
+.app-nav-group.open > .ti { color: #1a1a1a; }
+
+.app-nav-link .app-nav-chevron {
+  margin-left: auto;
+  font-size: 14px;
+  color: #bbb;
+  transition: transform .15s;
+}
+.app-nav-group.open > .app-nav-chevron { transform: rotate(90deg); color: #999; }
+
+/* children line up under the parent's label */
+.app-nav-children {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding-left: 28px;
+  margin: 2px 0 4px;
+}
+.app-nav-children.nested { padding-left: 14px; }
+.app-nav-link.app-nav-sub,
+button.app-nav-group.app-nav-sub { font-size: 13.5px; padding: 7px 12px; }
+
+/* phones: the grouped menu drops below the top bar as a full-width list */
+@media (max-width: 768px) {
+  .app-sidebar.has-tree { flex-wrap: wrap; }
+  .app-sidebar.has-tree .app-nav-tree { order: 5; width: 100%; flex-direction: column; }
+}
+
+/* ── Student progress bubbles ───────────────────────────────────────────
+   Only applies when the strip has the "tracked" class (students).
+   hollow = nothing answered · half = some answered · black = all answered
+   red ring = the problem you're on */
+
+.stop-strip.tracked { gap: 8px; padding: 4px 2px; }
+
+.stop-strip.tracked .stop.partial {
+  border-color: #1a1a1a;
+  background: linear-gradient(90deg, #1a1a1a 50%, transparent 50%) border-box;
+}
+.stop-strip.tracked .stop.done {
+  border-color: #1a1a1a;
+  background: #1a1a1a;
+}
+
+/* current problem: ring only, so the fill underneath still shows progress */
+.stop-strip.tracked .stop.active {
+  box-shadow: 0 0 0 2px #f9f9f8, 0 0 0 3.5px #D13B31;
+}
+.stop-strip.tracked .stop.active:not(.done):not(.partial) {
+  background: transparent;
+  border-color: #c8c8c6;
+}
+.stop-strip.tracked .stop.quiz.active {
+  color: #1a1a1a;
+  border-color: #1a1a1a;
+}
+
+/* ── Sidebar tree: long lesson names wrap instead of being cut off ───── */
+.app-nav-tree .app-nav-children .app-nav-link {
+  white-space: normal;
+  line-height: 1.3;
+}
+
+
+/* ── Assigned work ──────────────────────────────────────────────────────
+  Red dot above a bubble whose problem still has assigned questions to answer,
+  and the "Assigned" tag on a question. */
+.stop-strip.tracked { padding-top: 10px; }
+.stop-strip.tracked .stop.todo { position: relative; }
+.stop-strip.tracked .stop.todo::after {
+  content: "";
+  position: absolute;
+  top: -9px;
+  left: 50%;
+  width: 5px;
+  height: 5px;
+  margin-left: -2.5px;
+  border-radius: 50%;
+  background: #D13B31;
+}
+.assigned-tag {
+  display: inline-block;
+  margin-left: 10px;
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: #FCE8E8;
+  color: #A62D25;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: .02em;
+  text-transform: none;
+}
+
+/* ── Narrow windows and phones: the sidebar is a bar at the top of the page ──
+   Keep this block at the very end of the file so it wins over the rules above. */
+.app-sidebar { z-index: 50; }
+
+@media (max-width: 768px) {
+  /* The menu scrolls away with the page instead of sticking on top of the lesson. */
+  .app-sidebar,
+  .app-shell.collapsed .app-sidebar {
+    position: static;
+    width: 100%;
+    height: auto;
+    padding: 10px 12px;
+    background: #fafaf8;
+    border-right: none;
+    border-bottom: 0.5px solid #e0e0de;
+    overflow: visible;
+  }
+
+  /* A sidebar that was collapsed on a wide screen still shows its menu here
+     (the collapse button is hidden at this size, so it could never be reopened). */
+  .app-shell.collapsed .app-sidebar-top { position: static; padding: 0 8px 0 0; }
+  .app-shell.collapsed .app-brand { display: inline; }
+  .app-shell.collapsed .app-nav { display: flex; }
+  .app-shell.collapsed .app-switch { display: flex; }
+  .app-shell.collapsed .app-account { display: flex; }
+  .app-shell.collapsed .app-main { padding-top: 0; }
+}
+
+/* ── Narrow windows: the menu is a row across the top, and each section opens
+   as a dropdown underneath (Curriculum ▾  Lessons ▾  DDCUS ▾  Management ▾). ── */
+@media (max-width: 768px) {
+  .app-sidebar,
+  .app-shell.collapsed .app-sidebar { position: relative; }
+
+  /* the row */
+  .app-sidebar.has-tree .app-nav-tree {
+    position: relative;
+    order: 5;
+    width: 100%;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 2px 4px;
+    margin-top: 6px;
+  }
+  .app-nav-tree > .app-nav-link,
+  .app-nav-tree > .app-nav-section > button.app-nav-group {
+    width: auto;
+    padding: 7px 10px;
+    gap: 6px;
+    font-size: 14px;
+  }
+  /* section names only in the row; icons would crowd it */
+  .app-nav-tree > .app-nav-section > button.app-nav-group > .ti:first-child { display: none; }
+
+  /* small arrow pointing down, flipping up while the dropdown is open */
+  .app-nav-tree > .app-nav-section > button.app-nav-group > .app-nav-chevron {
+    margin-left: 2px;
+    transform: rotate(90deg);
+  }
+  .app-nav-tree > .app-nav-section > button.app-nav-group.open > .app-nav-chevron {
+    transform: rotate(-90deg);
+  }
+
+  /* the dropdown: a panel under the row, on top of the page */
+  .app-nav-tree > .app-nav-section > .app-nav-children {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    z-index: 70;
+    margin: 6px 0 0;
+    padding: 8px;
+    max-height: 70vh;
+    overflow-y: auto;
+    background: #fff;
+    border: 0.5px solid #e0e0de;
+    border-radius: 10px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, .12);
+  }
+}

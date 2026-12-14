@@ -1,6 +1,7 @@
 import Script from "next/script";
 import "./globals.css";
-import DesmosCalculator from "@/components/DesmosCalculator";
+import CalculatorGate from "@/components/CalculatorGate";
+import AppShell from "@/components/AppShell";
 
 export const metadata = {
   title: "SAT Workbook",
@@ -21,7 +22,13 @@ export default function RootLayout({ children }) {
           id="mathjax-config"
           strategy="beforeInteractive"
           dangerouslySetInnerHTML={{
-          __html: `window.MathJax = { tex: { inlineMath: [["\\\\(","\\\\)"], ["$","$"]], displayMath: [["\\\\[","\\\\]"], ["$$","$$"]] } };`
+          __html: `window.MathJax = {
+            loader: { load: ["[tex]/boldsymbol"] },
+            tex: {
+            packages: { "[+]": ["boldsymbol"] },
+            inlineMath: [["\\\\(","\\\\)"], ["$","$"]],
+            displayMath: [["\\\\[","\\\\]"], ["$$","$$"]]
+          } };`
         }}
         />
         <Script
@@ -32,8 +39,8 @@ export default function RootLayout({ children }) {
           src="https://www.desmos.com/api/v1.9/calculator.js?apiKey=dcb31709b452b1cf9dc26972add0fda6"
           strategy="beforeInteractive"
         />
-        {children}
-        <DesmosCalculator />
+        <AppShell>{children}</AppShell>
+        <CalculatorGate />
       </body>
     </html>
   );
