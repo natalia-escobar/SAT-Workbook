@@ -10,7 +10,7 @@ import HowThisWorks from "@/components/HowThisWorks";
 import MathContent from "@/components/MathContent";
 import GraphChoices from "@/components/GraphChoices";
 import ProblemNav from "./ProblemNav";
-import Link from "next/link";
+import Breadcrumb from "@/components/Breadcrumb";
 import useShowIds from "@/lib/useShowIds";
 import useShowAnswers from "@/lib/useShowAnswers";
 import { gradeFreeResponse, asQuiz } from "@/lib/questions";
@@ -418,14 +418,7 @@ export default function WorkbookView({ topic }) {
     const hasNext = slotIndex < slots.length - 1;
     return (
       <main className={`page ${showAnswers ? "show-answers" : ""}`}>
-        <Link href="/" className="back-link">
-          <i className="ti ti-arrow-left" />
-          All workbooks
-        </Link>
-        <div style={{ marginBottom: "16px" }}>
-            <h1 style={{ fontSize: "1.6rem", fontWeight: 600, marginBottom: "4px" }}>{topic.name}</h1>
-            {topic.lesson && <p style={{ fontSize: "15px", color: "#555", margin: 0 }}>{topic.lesson}</p>}
-        </div>
+        <Breadcrumb fallbackTitle={topic.name} />
         <ProblemNav slots={slots} slotIndex={slotIndex} setSlotIndex={setSlotIndex} showIds={showIds} progress={isStudent ? progress : undefined} todo={isStudent ? todoProblems : undefined} />
         {def ? (
           <div className="mini-quiz-card">
@@ -446,14 +439,7 @@ export default function WorkbookView({ topic }) {
 
   return (
     <main className={`page ${showAnswers ? "show-answers" : ""}`}>
-      <Link href="/" className="back-link">
-        <i className="ti ti-arrow-left" />
-        All workbooks
-      </Link>
-      <div style={{ marginBottom: "16px" }}>
-          <h1 style={{ fontSize: "1.6rem", fontWeight: 600, marginBottom: "4px" }}>{topic.name}</h1>
-          {topic.lesson && <p style={{ fontSize: "15px", color: "#555", margin: 0 }}>{topic.lesson}</p>}
-      </div>
+      <Breadcrumb fallbackTitle={topic.name} />
       {/* <h1 style={{ fontSize: "1.6rem", fontWeight: 600, marginBottom: "16px" }}>{topic.name}</h1> */}
       {/* <HowThisWorks /> */}
       <ProblemNav slots={slots} slotIndex={slotIndex} setSlotIndex={setSlotIndex} showIds={showIds} progress={isStudent ? progress : undefined} todo={isStudent ? todoProblems : undefined} />

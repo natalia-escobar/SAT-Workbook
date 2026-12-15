@@ -8,7 +8,7 @@ import GraphChoices from "./GraphChoices";
 import ProblemNav from "./ProblemNav";
 import useShowIds from "@/lib/useShowIds";
 import useShowAnswers from "@/lib/useShowAnswers";
-import Link from "next/link";
+import Breadcrumb from "@/components/Breadcrumb";
 import { gradeFreeResponse } from "@/lib/questions";
 import { logEvent, getSavedAnswers, getNotes } from "@/lib/db";
 import QuestionNote from "./QuestionNote";
@@ -95,11 +95,7 @@ export default function ClassroomView({ topic }) {
 
   return (
     <main className={`page ${showAnswers ? "show-answers" : ""}`}>
-      <Link href="/" className="back-link">
-        <i className="ti ti-arrow-left" />
-        All workbooks
-      </Link>
-      <h1 style={{ fontSize: "1.6rem", fontWeight: 600, marginBottom: "16px" }}>{topic.name}</h1>
+      <Breadcrumb fallbackTitle={topic.name} />
 
       <ProblemNav problemIndex={problemIndex} total={total} setProblemIndex={setProblemIndex} isFirst={isFirst} isLast={isLast} />
 
@@ -168,4 +164,3 @@ export default function ClassroomView({ topic }) {
     </main>
   );
 }
-

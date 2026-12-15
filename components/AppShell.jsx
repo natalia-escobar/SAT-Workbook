@@ -11,102 +11,10 @@ import { usePathname, useRouter } from "next/navigation";
 import { supabase, signOut } from "@/lib/db";
 import useShowAnswers, { setShowAnswers } from "@/lib/useShowAnswers";
 import ClassBar from "@/components/ClassSession";
-import { PARABOLA_MENU, DDCUS_MENU } from "@/data/lessonMenu";
+// the menu tree itself lives in lib/nav.js, shared with the breadcrumb
+import { buildNav, TOP_IDS, groupsForPath, findNode } from "@/lib/nav";
 
 const STORAGE_KEY = "sidebar-collapsed";
-
-// ── Sidebar menu ───────────────────────────────────────────────────────
-// A group (has `children`) only opens and closes; a link (has `href`) goes to a page.
-// Everyone gets the same Lessons section, built from data/lessonMenu.js, where Parabola
-// opens into its full list of lessons. People with DDCUS access also get a DDCUS section.
-// Admins additionally get Curriculum and Management.
-// To add a lesson, edit data/lessonMenu.js. To add a topic next to Parabola, or ACT next
-// to SAT, add an entry in lessonsSection() below.
-const lessonLink = (it) => ({ label: it.title, href: it.href, match: (p) => p === it.href });
-
-// Every heading is a folder holding its lessons; empty headings are left out.
-// (Pass flattenSingles = true to turn a one-lesson heading into a plain link instead.)
-function menuToNodes(groups, prefix, flattenSingles) {
-  return groups
-    .filter((g) => g.items.length > 0)
-    .map((g, i) =>
-      flattenSingles && g.items.length === 1
-        ? lessonLink(g.items[0])
-        : { id: `${prefix}-${i}`, label: g.title, children: g.items.map(lessonLink) }
-    );
-}
-
-const lessonsSection = () => ({
-  id: "lessons", label: "Lessons", icon: "ti-book",
-  children: [
-    {
-      id: "sat", label: "SAT",
-      children: [
-        {
-          // flyout: on a wide screen Math opens side panels (topics, then subtopics, then
-          // lessons) that float over the page instead of dropping open inside the sidebar
-          id: "sat-math", label: "Math", flyout: true,
-          children: [
-            { id: "parabola", label: "Parabola", children: menuToNodes(PARABOLA_MENU, "par", false) },
-          ],
-        },
-      ],
-    },
-  ],
-});
-
-const ddcusSection = () => ({
-  id: "ddcus", label: "DDCUS", icon: "ti-school",
-  children: menuToNodes(DDCUS_MENU, "ddcus", false),
-});
-
-function buildNav(role, showDdcus) {
-  const lessons = [lessonsSection(), ...(showDdcus ? [ddcusSection()] : [])];
-  if (role !== "admin") return lessons;
-  return [
-    {
-      id: "curriculum", label: "Curriculum", icon: "ti-books",
-      children: [
-        { label: "Figure builder", href: "/admin/figures", match: (p) => p.startsWith("/admin/figures") },
-      ],
-    },
-    ...lessons,
-    {
-      id: "management", label: "Management", icon: "ti-users",
-      children: [
-        { label: "Students", href: "/tutor", match: (p) => p.startsWith("/tutor") },
-        { label: "Tutors", href: "/admin/classes", match: (p) => p.startsWith("/admin/classes") },
-      ],
-    },
-  ];
-}
-// only one of these top-level sections is open at a time
-const TOP_IDS = ["curriculum", "lessons", "ddcus", "management"];
-
-// ids of the groups that contain the link for the current page
-function groupsForPath(nodes, pathname, trail = []) {
-  for (const n of nodes) {
-    if (n.children) {
-      const found = groupsForPath(n.children, pathname, [...trail, n.id]);
-      if (found) return found;
-    } else if (n.match(pathname)) {
-      return trail;
-    }
-  }
-  return null;
-}
-
-// the menu entry with this id, wherever it sits in the tree
-function findNode(nodes, id) {
-  for (const n of nodes) {
-    if (n.id === id) return n;
-    if (n.children) {
-      const found = findNode(n.children, id);
-      if (found) return found;
-    }
-  }
-  return null;
-}
 
 export default function AppShell({ children }) {
   const pathname = usePathname();
