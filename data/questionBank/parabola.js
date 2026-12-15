@@ -37418,4 +37418,31 @@ export const questions = [
     videoId: ""
   },
 
+  //Ingrid started to work
+
+    {
+    id: "Par68182",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "WE",
+    difficulty: 2,
+    tags: ["maximum", "standard-form", "x-of-vertex", "projectile-motion"],
+    text: `<p>The height \\(H(t)\\), in feet, of a model rocket \\(t\\) seconds after it is launched is modeled by</p>
+      <p class="eq">\\(H(t) = -\\dfrac{5}{2}t^2 + 30t + 8,\\)</p>
+      <p>where \\(0 \\le t \\le 15\\).</p>
+      <p>According to the model, how many seconds after launch does the rocket reach its <strong>greatest height</strong>?</p>`,
+    answer: "6",
+    graph: null,
+    graphChoices: null,
+    steps: [
+      { text: "The coefficient of \\(t^2\\) is negative, so the parabola opens downward and reaches its greatest height at the vertex.", note: "", gif: "", video: "" },
+      { text: "Enter \\(y = -\\dfrac{5}{2}x^2 + 30x + 8\\) into Desmos, using \\(x\\) for \\(t\\). Restrict the domain to \\(0 \\le x \\le 15\\).", note: "", gif: "", video: "" },
+      { text: "Click the highest point to reveal the vertex at \\((6, 98)\\).", note: "", gif: "", video: "" },
+      { text: "The question asks how many seconds after launch, so read the horizontal coordinate. The rocket reaches its greatest height after \\(6\\) seconds.", note: "", gif: "", video: "" },
+    ],
+    screenshot: "",
+    videoId: "",
+  },
+
 ];
