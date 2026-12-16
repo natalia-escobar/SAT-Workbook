@@ -26,47 +26,47 @@ const vertex = {
       ...asGuided("Par68850"),
       practice: asPractice(["Par94588", "Par27979"]),
       additionalPractice: asAdditional([
-        "Par-Vert-2-AQ-1",
-        "Par-Vert-2-AQ-2",
-        "Par-Vert-2-AQ-3",
-        "Par-Vert-2-AQ-4",
+        "Par13760",
+        "Par14813",
+        "Par97817",
+        "Par69700",
       ]),
     },
 
     // Problem 3
 
     {
-      ...asWorked("Par-Vert-3-E-1"),
-      ...asGuided("Par-Vert-3-GP-1"),
-      practice: asPractice(["Par-Vert-3-Q-1", "Par-Vert-3-Q-2"]),
-      additionalPractice: asAdditional(["Par-Vert-3-AQ-1", "Par-Vert-3-AQ-2", "Par-Vert-3-AQ-3"]),
+      ...asWorked("Par43062"),
+      ...asGuided("Par33532"),
+      practice: asPractice(["Par84764", "Par67315"]),
+      additionalPractice: asAdditional(["Par72118", "Par45915", "Par14646"]),
     },
 
     // Problem 4
 
     {
-      ...asWorked("Par-Vert-4-E-1"),
-      ...asGuided("Par-Vert-4-GP-1"),
-      practice: asPractice(["Par-Vert-4-Q-1", "Par-Vert-4-Q-2"]),
-      additionalPractice: asAdditional(["Par-Vert-4-AQ-1", "Par-Vert-4-AQ-2", "Par-Vert-4-AQ-3"]),
+      ...asWorked("Par68182"),
+      ...asGuided("Par84343"),
+      practice: asPractice(["Par68122", "Par56202"]),
+      additionalPractice: asAdditional(["Par19620", "Par24698", "Par86990"]),
     },
 
     // Problem 5
 
     {
-      ...asWorked(["Par39776", "Par-Vert-5-E-2", "Par-Vert-5-E-3"]),
-      ...asGuided(["Par60720", "Par-Vert-5-GP-2", "Par-Vert-5-GP-3"]),
+      ...asWorked(["Par39776", "Par68771", "Par95016"]),
+      ...asGuided(["Par60720", "Par92347", "Par75661"]),
       practice: asPractice(["Par31371", "Par17950"]),
-      additionalPractice: asAdditional(["Par-Vert-5-AQ-1", "Par-Vert-5-AQ-2", "Par-Vert-5-AQ-3", "Par-Vert-5-AQ-4"]),
+      additionalPractice: asAdditional(["Par50197", "Par19595", "Par52263", "Par29852"]),
     },
 
     // Problem 6
 
     {
-      ...asWorked("Par-Vert-6-E-1"),
-      ...asGuided("Par-Vert-6-GP-1"),
-      practice: asPractice(["Par-Vert-6-Q-1", "Par-Vert-6-Q-2"]),
-      additionalPractice: asAdditional(["Par-Vert-6-AQ-1", "Par-Vert-6-AQ-2", "Par-Vert-6-AQ-3"]),
+      ...asWorked("Par82924"),
+      ...asGuided("Par59345"),
+      practice: asPractice(["Par51153", "Par91290"]),
+      additionalPractice: asAdditional(["Par44233", "Par50366", "Par19723"]),
     },
 
     // Problem 7
