@@ -16040,7 +16040,7 @@ export const questions = [
   },
 
   {
-    id: "Par-Vert-2-AQ-1",
+    id: "Par13760",
     topic: "parabola",
     subtopic: "vertex",
     problem: 2,
@@ -16078,7 +16078,7 @@ export const questions = [
   },
  
   {
-    id: "Par-Vert-2-AQ-2",
+    id: "Par14813",
     topic: "parabola",
     subtopic: "vertex",
     problem: 2,
@@ -16116,7 +16116,7 @@ export const questions = [
   },
  
   {
-    id: "Par-Vert-2-AQ-3",
+    id: "Par97817",
     topic: "parabola",
     subtopic: "vertex",
     problem: 2,
@@ -16155,7 +16155,7 @@ export const questions = [
   },
  
   {
-    id: "Par-Vert-2-AQ-4",
+    id: "Par69700",
     topic: "parabola",
     subtopic: "vertex",
     problem: 2,
@@ -16194,7 +16194,7 @@ export const questions = [
   },
 
   {
-    id: "Par-Vert-3-E-1",
+    id: "Par43062",
     topic: "parabola",
     subtopic: "vertex",
     problem: 3,
@@ -16234,7 +16234,7 @@ export const questions = [
   },
  
   {
-    id: "Par-Vert-3-GP-1",
+    id: "Par33532",
     topic: "parabola",
     subtopic: "vertex",
     problem: 3,
@@ -16274,7 +16274,7 @@ export const questions = [
   },
  
   {
-    id: "Par-Vert-3-Q-1",
+    id: "Par84764",
     topic: "parabola",
     subtopic: "vertex",
     problem: 3,
@@ -16309,7 +16309,7 @@ export const questions = [
   },
  
   {
-    id: "Par-Vert-3-Q-2",
+    id: "Par67315",
     topic: "parabola",
     subtopic: "vertex",
     problem: 3,
@@ -16344,7 +16344,7 @@ export const questions = [
   },
  
   {
-    id: "Par-Vert-3-AQ-1",
+    id: "Par72118",
     topic: "parabola",
     subtopic: "vertex",
     problem: 3,
@@ -16379,7 +16379,7 @@ export const questions = [
   },
  
   {
-    id: "Par-Vert-3-AQ-2",
+    id: "Par45915",
     topic: "parabola",
     subtopic: "vertex",
     problem: 3,
@@ -16414,7 +16414,7 @@ export const questions = [
   },
  
   {
-    id: "Par-Vert-3-AQ-3",
+    id: "Par14646",
     topic: "parabola",
     subtopic: "vertex",
     problem: 3,
@@ -16449,7 +16449,7 @@ export const questions = [
   },
 
   {
-    id: "Par-Vert-4-E-1",
+    id: "Par68182",
     topic: "parabola",
     subtopic: "vertex",
     problem: 4,
@@ -16474,7 +16474,7 @@ export const questions = [
   },
  
   {
-    id: "Par-Vert-4-GP-1",
+    id: "Par84343",
     topic: "parabola",
     subtopic: "vertex",
     problem: 4,
@@ -16499,7 +16499,7 @@ export const questions = [
   },
  
   {
-    id: "Par-Vert-4-Q-1",
+    id: "Par68122",
     topic: "parabola",
     subtopic: "vertex",
     problem: 4,
@@ -16519,7 +16519,7 @@ export const questions = [
   },
  
   {
-    id: "Par-Vert-4-Q-2",
+    id: "Par56202",
     topic: "parabola",
     subtopic: "vertex",
     problem: 4,
@@ -16539,7 +16539,7 @@ export const questions = [
   },
  
   {
-    id: "Par-Vert-4-AQ-1",
+    id: "Par19620",
     topic: "parabola",
     subtopic: "vertex",
     problem: 4,
@@ -16577,7 +16577,7 @@ export const questions = [
   },
  
   {
-    id: "Par-Vert-4-AQ-2",
+    id: "Par24698",
     topic: "parabola",
     subtopic: "vertex",
     problem: 4,
@@ -16615,7 +16615,7 @@ export const questions = [
   },
  
   {
-    id: "Par-Vert-4-AQ-3",
+    id: "Par86990",
     topic: "parabola",
     subtopic: "vertex",
     problem: 4,
@@ -16683,7 +16683,7 @@ export const questions = [
   },
  
   {
-    id: "Par-Vert-5-E-2",
+    id: "Par68771",
     topic: "parabola",
     subtopic: "vertex",
     problem: 5,
@@ -16712,7 +16712,7 @@ export const questions = [
   },
  
   {
-    id: "Par-Vert-5-E-3",
+    id: "Par95016",
     topic: "parabola",
     subtopic: "vertex",
     problem: 5,
@@ -16770,7 +16770,7 @@ export const questions = [
   },
  
   {
-    id: "Par-Vert-5-GP-2",
+    id: "Par92347",
     topic: "parabola",
     subtopic: "vertex",
     problem: 5,
@@ -16799,7 +16799,7 @@ export const questions = [
   },
  
   {
-    id: "Par-Vert-5-GP-3",
+    id: "Par75661",
     topic: "parabola",
     subtopic: "vertex",
     problem: 5,
@@ -16878,7 +16878,7 @@ export const questions = [
   },
  
   {
-    id: "Par-Vert-5-AQ-1",
+    id: "Par50197",
     topic: "parabola",
     subtopic: "vertex",
     problem: 5,
@@ -16903,7 +16903,7 @@ export const questions = [
   },
  
   {
-    id: "Par-Vert-5-AQ-2",
+    id: "Par19595",
     topic: "parabola",
     subtopic: "vertex",
     problem: 5,
@@ -16929,7 +16929,7 @@ export const questions = [
   },
  
   {
-    id: "Par-Vert-5-AQ-3",
+    id: "Par52263",
     topic: "parabola",
     subtopic: "vertex",
     problem: 5,
@@ -16954,7 +16954,7 @@ export const questions = [
   },
  
   {
-    id: "Par-Vert-5-AQ-4",
+    id: "Par29852",
     topic: "parabola",
     subtopic: "vertex",
     problem: 5,
@@ -16979,7 +16979,7 @@ export const questions = [
   },
 
   {
-    id: "Par-Vert-6-E-1",
+    id: "Par82924",
     topic: "parabola",
     subtopic: "vertex",
     problem: 6,
@@ -17009,7 +17009,7 @@ export const questions = [
   },
  
   {
-    id: "Par-Vert-6-GP-1",
+    id: "Par59345",
     topic: "parabola",
     subtopic: "vertex",
     problem: 6,
@@ -17038,7 +17038,7 @@ export const questions = [
   },
  
   {
-    id: "Par-Vert-6-Q-1",
+    id: "Par51153",
     topic: "parabola",
     subtopic: "vertex",
     problem: 6,
@@ -17063,7 +17063,7 @@ export const questions = [
   },
  
   {
-    id: "Par-Vert-6-Q-2",
+    id: "Par91290",
     topic: "parabola",
     subtopic: "vertex",
     problem: 6,
@@ -17088,7 +17088,7 @@ export const questions = [
   },
  
   {
-    id: "Par-Vert-6-AQ-1",
+    id: "Par44233",
     topic: "parabola",
     subtopic: "vertex",
     problem: 6,
@@ -17113,7 +17113,7 @@ export const questions = [
   },
  
   {
-    id: "Par-Vert-6-AQ-2",
+    id: "Par50366",
     topic: "parabola",
     subtopic: "vertex",
     problem: 6,
@@ -17138,7 +17138,7 @@ export const questions = [
   },
  
   {
-    id: "Par-Vert-6-AQ-3",
+    id: "Par19723",
     topic: "parabola",
     subtopic: "vertex",
     problem: 6,
@@ -37416,6 +37416,605 @@ export const questions = [
     steps: [],
     screenshot: "",
     videoId: ""
+  },
+
+  //Ingrid started to work
+  {
+    id: "Par29008",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 5,
+    questionType: "AQ",
+    difficulty: 2,
+    tags: ["minimum", "rearrange-equation", "y-of-vertex"],
+    text: `<p>The variables \\(r\\) and \\(t\\) satisfy</p>
+      <p class="eq">\\(r + 28 = t^2 + 8t.\\)</p>
+      <p>As \\(t\\) varies over all real numbers, what is the <strong>least possible value</strong> of \\(r\\)?</p>
+      <div class="mc-choices">
+        <div class="mc-choice correct"><span class="mc-label">A</span><span>\\(-44\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">B</span><span>\\(-28\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">C</span><span>\\(-16\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">D</span><span>\\(12\\)</span></div>
+      </div>`,
+    answer: "A",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par81620",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 5,
+    questionType: "AQ",
+    difficulty: 2,
+    tags: ["minimum", "rearrange-equation", "y-of-vertex"],
+    text: `<p>For each real number \\(m\\), the corresponding value of \\(w\\) satisfies</p>
+      <p class="eq">\\(w + 50 = m^2 - 14m.\\)</p>
+      <p>What is the <strong>minimum value</strong> that \\(w\\) can have?</p>
+      <div class="mc-choices">
+        <div class="mc-choice correct"><span class="mc-label">A</span><span>\\(-99\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">B</span><span>\\(-50\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">C</span><span>\\(-49\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">D</span><span>\\(99\\)</span></div>
+      </div>`,
+    answer: "A",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par54519",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 4,
+    questionType: "PR",
+    difficulty: 2,
+    tags: ["maximum", "mixed-form", "x-of-vertex", "crop-yield"],
+    text: `<p>A farm adjusts the amount of water supplied to a section of crops each day. The projected crop yield \\(Y(v)\\), in hundreds of pounds, is modeled by</p>
+      <p class="eq">\\(Y(v) = -0.8(v - 4.5)^2 + 4.8v + 96.0,\\)</p>
+      <p>where \\(v\\) represents the number of hundreds of gallons of water supplied.</p>
+      <p>According to the model, for what value of \\(v\\) is the projected crop yield <strong>greatest</strong>?</p>
+      <div class="mc-choices">
+        <div class="mc-choice"><span class="mc-label">A</span><span>\\(4.5\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">B</span><span>\\(6.0\\)</span></div>
+        <div class="mc-choice correct"><span class="mc-label">C</span><span>\\(7.5\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">D</span><span>\\(9.0\\)</span></div>
+      </div>`,
+    answer: "C",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par60652",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "WE",
+    difficulty: 2,
+    tags: ["maximum", "x-of-vertex", "elapsed-years"],
+    text: `<p>The number of visitors to an amusement park each year can be modeled by the function</p>
+      <p class="eq">\\(V(t) = -240(2t - 14)^2 + 58{,}000\\)</p>
+      <p>where \\(t\\) is the number of years after <strong>\\(2012\\)</strong>.</p>
+      <p>Based on the model, <strong>which year</strong> had the greatest number of visitors?</p>
+      <div class="mc-choices">
+        <div class="mc-choice"><span class="mc-label">A</span><span>\\(2017\\)</span></div>
+        <div class="mc-choice correct"><span class="mc-label">B</span><span>\\(2019\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">C</span><span>\\(2021\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">D</span><span>\\(2026\\)</span></div>
+      </div>`,
+    answer: "B",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par46570",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "GP",
+    difficulty: 2,
+    tags: ["maximum", "x-of-vertex", "elapsed-time", "temperature"],
+    text: `<p>The temperature inside a greenhouse during a particular day can be modeled by</p>
+      <p class="eq">\\(T(t) = -3\\left(\\dfrac{t}{2} - 3\\right)^2 + 91\\)</p>
+      <p>where \\(t\\) is the number of hours after <strong>\\(8{:}00\\) a.m.</strong></p>
+      <p>Based on the model, <strong>at what time</strong> does the greenhouse reach its greatest temperature?</p>
+      <div class="mc-choices">
+        <div class="mc-choice"><span class="mc-label">A</span><span>\\(11{:}00\\) a.m.</span></div>
+        <div class="mc-choice"><span class="mc-label">B</span><span>\\(12{:}00\\) p.m.</span></div>
+        <div class="mc-choice correct"><span class="mc-label">C</span><span>\\(2{:}00\\) p.m.</span></div>
+        <div class="mc-choice"><span class="mc-label">D</span><span>\\(4{:}00\\) p.m.</span></div>
+      </div>`,
+    answer: "C",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par92033",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "PR",
+    difficulty: 2,
+    tags: ["maximum", "x-of-vertex", "elapsed-years", "population"],
+    text: `<p>The number of fish in a protected lake can be modeled by the function</p>
+      <p class="eq">\\(F(t) = -125(3t - 24)^2 + 42{,}500\\)</p>
+      <p>where \\(t\\) is the number of years after <strong>\\(2015\\)</strong>.</p>
+      <p>Based on the model, <strong>in which year</strong> does the fish population reach its greatest value?</p>
+      <div class="mc-choices">
+        <div class="mc-choice"><span class="mc-label">A</span><span>\\(2021\\)</span></div>
+        <div class="mc-choice correct"><span class="mc-label">B</span><span>\\(2023\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">C</span><span>\\(2024\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">D</span><span>\\(2039\\)</span></div>
+      </div>`,
+    answer: "B",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par59786",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "PR",
+    difficulty: 2,
+    tags: ["maximum", "x-of-vertex", "elapsed-time", "height"],
+    text: `<p>The height of water in a tidal basin can be modeled by</p>
+      <p class="eq">\\(H(t) = -2\\left(\\dfrac{t - 4}{3}\\right)^2 + 18\\)</p>
+      <p>where \\(t\\) is the number of hours after <strong>\\(6{:}00\\) a.m.</strong></p>
+      <p>Based on the model, <strong>at what time</strong> does the water reach its greatest height?</p>
+      <div class="mc-choices">
+        <div class="mc-choice"><span class="mc-label">A</span><span>\\(7{:}00\\) a.m.</span></div>
+        <div class="mc-choice"><span class="mc-label">B</span><span>\\(9{:}00\\) a.m.</span></div>
+        <div class="mc-choice correct"><span class="mc-label">C</span><span>\\(10{:}00\\) a.m.</span></div>
+        <div class="mc-choice"><span class="mc-label">D</span><span>\\(6{:}00\\) p.m.</span></div>
+      </div>`,
+    answer: "C",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par45122",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "AQ",
+    difficulty: 2,
+    tags: ["maximum", "x-of-vertex", "elapsed-years", "revenue"],
+    text: `<p>The annual revenue of a recreation center can be modeled by the function</p>
+      <p class="eq">\\(R(t) = -180(4t - 36)^2 + 72{,}000\\)</p>
+      <p>where \\(t\\) is the number of years after <strong>\\(2010\\)</strong>.</p>
+      <p>Based on the model, <strong>in which year</strong> does the recreation center reach its greatest annual revenue?</p>
+      <div class="mc-choices">
+        <div class="mc-choice"><span class="mc-label">A</span><span>\\(2014\\)</span></div>
+        <div class="mc-choice correct"><span class="mc-label">B</span><span>\\(2019\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">C</span><span>\\(2020\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">D</span><span>\\(2046\\)</span></div>
+      </div>`,
+    answer: "B",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par89124",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "AQ",
+    difficulty: 2,
+    tags: ["maximum", "x-of-vertex", "elapsed-time", "height"],
+    text: `<p>The height of a weather balloon during a flight can be modeled by</p>
+      <p class="eq">\\(B(t) = -75\\left(\\dfrac{t}{3} - 2\\right)^2 + 1{,}800\\)</p>
+      <p>where \\(t\\) is the number of hours after <strong>\\(7{:}00\\) a.m.</strong></p>
+      <p>Based on the model, <strong>at what time</strong> does the weather balloon reach its greatest height?</p>
+      <div class="mc-choices">
+        <div class="mc-choice"><span class="mc-label">A</span><span>\\(9{:}00\\) a.m.</span></div>
+        <div class="mc-choice"><span class="mc-label">B</span><span>\\(10{:}00\\) a.m.</span></div>
+        <div class="mc-choice"><span class="mc-label">C</span><span>\\(12{:}00\\) p.m.</span></div>
+        <div class="mc-choice correct"><span class="mc-label">D</span><span>\\(1{:}00\\) p.m.</span></div>
+      </div>`,
+    answer: "D",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par47287",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "AQ",
+    difficulty: 2,
+    tags: ["maximum", "x-of-vertex", "elapsed-years", "membership"],
+    text: `<p>The annual number of members of a wildlife conservation program can be modeled by</p>
+      <p class="eq">\\(M(t) = -90(5t - 30)^2 + 18{,}500\\)</p>
+      <p>where \\(t\\) is the number of years after <strong>\\(2018\\)</strong>.</p>
+      <p>Based on the model, <strong>in which year</strong> does the program reach its greatest number of members?</p>
+      <div class="mc-choices">
+        <div class="mc-choice"><span class="mc-label">A</span><span>\\(2023\\)</span></div>
+        <div class="mc-choice correct"><span class="mc-label">B</span><span>\\(2024\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">C</span><span>\\(2025\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">D</span><span>\\(2048\\)</span></div>
+      </div>`,
+    answer: "B",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par86431",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "AQ",
+    difficulty: 2,
+    tags: ["maximum", "x-of-vertex", "elapsed-time", "temperature"],
+    text: `<p>The temperature of an outdoor surface during the afternoon can be modeled by</p>
+      <p class="eq">\\(S(t) = -4\\left(\\dfrac{t - 6}{2}\\right)^2 + 118\\)</p>
+      <p>where \\(t\\) is the number of hours after <strong>\\(9{:}00\\) a.m.</strong></p>
+      <p>Based on the model, <strong>at what time</strong> does the surface reach its greatest temperature?</p>
+      <div class="mc-choices">
+        <div class="mc-choice"><span class="mc-label">A</span><span>\\(12{:}00\\) p.m.</span></div>
+        <div class="mc-choice"><span class="mc-label">B</span><span>\\(1{:}00\\) p.m.</span></div>
+        <div class="mc-choice correct"><span class="mc-label">C</span><span>\\(3{:}00\\) p.m.</span></div>
+        <div class="mc-choice"><span class="mc-label">D</span><span>\\(9{:}00\\) p.m.</span></div>
+      </div>`,
+    answer: "C",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+    {
+    id: "Par27718",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "WE",
+    difficulty: 2,
+    tags: ["table", "vertex-form", "y-of-vertex", "unknown-constant"],
+    text: `<p>The table shows some values of the quadratic function \\(f\\), where \\(p\\) is a constant.</p>
+      <table class="xy-table">
+        <tr><td>\\(x\\)</td><td>\\(f(x)\\)</td></tr>
+        <tr><td>\\(1\\)</td><td>\\(34\\)</td></tr>
+        <tr><td>\\(4\\)</td><td>\\(p\\)</td></tr>
+        <tr><td>\\(7\\)</td><td>\\(34\\)</td></tr>
+      </table>
+      <p>The function \\(f\\) is defined by</p>
+      <p class="eq">\\(f(x) = m(x - 4)^2 + k,\\)</p>
+      <p>where \\(m\\) and \\(k\\) are positive constants.</p>
+      <p>Which of the following is <strong>equivalent to \\(p\\)</strong>?</p>
+      <div class="mc-choices">
+        <div class="mc-choice"><span class="mc-label">A</span><span>\\(34 - 3m\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">B</span><span>\\(34 + 9m\\)</span></div>
+        <div class="mc-choice correct"><span class="mc-label">C</span><span>\\(34 - 9m\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">D</span><span>\\(9m\\)</span></div>
+      </div>`,
+    answer: "C",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par84990",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "GP",
+    difficulty: 2,
+    tags: ["table", "vertex-form", "y-of-vertex", "unknown-constant"],
+    text: `<p>The table shows some values of the quadratic function \\(g\\), where \\(r\\) is a constant.</p>
+      <table class="xy-table">
+        <tr><td>\\(x\\)</td><td>\\(g(x)\\)</td></tr>
+        <tr><td>\\(2\\)</td><td>\\(41\\)</td></tr>
+        <tr><td>\\(6\\)</td><td>\\(r\\)</td></tr>
+        <tr><td>\\(10\\)</td><td>\\(41\\)</td></tr>
+      </table>
+      <p>The function \\(g\\) is defined by</p>
+      <p class="eq">\\(g(x) = a(x - 6)^2 + k,\\)</p>
+      <p>where \\(a\\) and \\(k\\) are positive constants.</p>
+      <p>Which of the following is <strong>equivalent to \\(r\\)</strong>?</p>
+      <div class="mc-choices">
+        <div class="mc-choice correct"><span class="mc-label">A</span><span>\\(41 - 16a\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">B</span><span>\\(41 - 8a\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">C</span><span>\\(41 + 16a\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">D</span><span>\\(16a\\)</span></div>
+      </div>`,
+    answer: "A",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par78699",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "PR",
+    difficulty: 2,
+    tags: ["table", "vertex-form", "y-of-vertex", "unknown-constant"],
+    text: `<p>The table shows some values of the quadratic function \\(h\\), where \\(q\\) is a constant.</p>
+      <table class="xy-table">
+        <tr><td>\\(x\\)</td><td>\\(h(x)\\)</td></tr>
+        <tr><td>\\(3\\)</td><td>\\(52\\)</td></tr>
+        <tr><td>\\(8\\)</td><td>\\(q\\)</td></tr>
+        <tr><td>\\(13\\)</td><td>\\(52\\)</td></tr>
+      </table>
+      <p>The function \\(h\\) is defined by</p>
+      <p class="eq">\\(h(x) = b(x - 8)^2 + k,\\)</p>
+      <p>where \\(b\\) and \\(k\\) are positive constants.</p>
+      <p>Which of the following is <strong>equivalent to \\(q\\)</strong>?</p>
+      <div class="mc-choices">
+        <div class="mc-choice"><span class="mc-label">A</span><span>\\(52 + 25b\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">B</span><span>\\(52 - 10b\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">C</span><span>\\(25b\\)</span></div>
+        <div class="mc-choice correct"><span class="mc-label">D</span><span>\\(52 - 25b\\)</span></div>
+      </div>`,
+    answer: "D",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par69834",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "PR",
+    difficulty: 2,
+    tags: ["table", "vertex-form", "y-of-vertex", "unknown-constant"],
+    text: `<p>The table shows some values of the quadratic function \\(j\\), where \\(s\\) is a constant.</p>
+      <table class="xy-table">
+        <tr><td>\\(x\\)</td><td>\\(j(x)\\)</td></tr>
+        <tr><td>\\(4\\)</td><td>\\(29\\)</td></tr>
+        <tr><td>\\(7\\)</td><td>\\(s\\)</td></tr>
+        <tr><td>\\(10\\)</td><td>\\(29\\)</td></tr>
+      </table>
+      <p>The function \\(j\\) is defined by</p>
+      <p class="eq">\\(j(x) = c(x - 7)^2 + k,\\)</p>
+      <p>where \\(c\\) and \\(k\\) are positive constants.</p>
+      <p>Which of the following is <strong>equivalent to \\(s\\)</strong>?</p>
+      <div class="mc-choices">
+        <div class="mc-choice"><span class="mc-label">A</span><span>\\(29 - 3c\\)</span></div>
+        <div class="mc-choice correct"><span class="mc-label">B</span><span>\\(29 - 9c\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">C</span><span>\\(29 + 9c\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">D</span><span>\\(9c\\)</span></div>
+      </div>`,
+    answer: "B",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par58577",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "AQ",
+    difficulty: 2,
+    tags: ["table", "vertex-form", "y-of-vertex", "unknown-constant"],
+    text: `<p>The table shows some values of the quadratic function \\(v\\), where \\(t\\) is a constant.</p>
+      <table class="xy-table">
+        <tr><td>\\(x\\)</td><td>\\(v(x)\\)</td></tr>
+        <tr><td>\\(2\\)</td><td>\\(47\\)</td></tr>
+        <tr><td>\\(7\\)</td><td>\\(t\\)</td></tr>
+        <tr><td>\\(12\\)</td><td>\\(47\\)</td></tr>
+      </table>
+      <p>The function \\(v\\) is defined by</p>
+      <p class="eq">\\(v(x) = d(x - 7)^2 + k,\\)</p>
+      <p>where \\(d\\) and \\(k\\) are positive constants.</p>
+      <p>Which of the following is <strong>equivalent to \\(t\\)</strong>?</p>
+      <div class="mc-choices">
+        <div class="mc-choice correct"><span class="mc-label">A</span><span>\\(47 - 25d\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">B</span><span>\\(47 - 10d\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">C</span><span>\\(47 + 25d\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">D</span><span>\\(25d\\)</span></div>
+      </div>`,
+    answer: "A",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par99603",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "AQ",
+    difficulty: 2,
+    tags: ["table", "vertex-form", "y-of-vertex", "unknown-constant"],
+    text: `<p>The table shows some values of the quadratic function \\(w\\), where \\(u\\) is a constant.</p>
+      <table class="xy-table">
+        <tr><td>\\(x\\)</td><td>\\(w(x)\\)</td></tr>
+        <tr><td>\\(5\\)</td><td>\\(38\\)</td></tr>
+        <tr><td>\\(9\\)</td><td>\\(u\\)</td></tr>
+        <tr><td>\\(13\\)</td><td>\\(38\\)</td></tr>
+      </table>
+      <p>The function \\(w\\) is defined by</p>
+      <p class="eq">\\(w(x) = n(x - 9)^2 + k,\\)</p>
+      <p>where \\(n\\) and \\(k\\) are positive constants.</p>
+      <p>Which of the following is <strong>equivalent to \\(u\\)</strong>?</p>
+      <div class="mc-choices">
+        <div class="mc-choice"><span class="mc-label">A</span><span>\\(38 + 16n\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">B</span><span>\\(16n\\)</span></div>
+        <div class="mc-choice correct"><span class="mc-label">C</span><span>\\(38 - 16n\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">D</span><span>\\(38 - 8n\\)</span></div>
+      </div>`,
+    answer: "C",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par63406",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "AQ",
+    difficulty: 2,
+    tags: ["table", "vertex-form", "y-of-vertex", "unknown-constant"],
+    text: `<p>The table shows some values of the quadratic function \\(r\\), where \\(v\\) is a constant.</p>
+      <table class="xy-table">
+        <tr><td>\\(x\\)</td><td>\\(r(x)\\)</td></tr>
+        <tr><td>\\(1\\)</td><td>\\(45\\)</td></tr>
+        <tr><td>\\(7\\)</td><td>\\(v\\)</td></tr>
+        <tr><td>\\(13\\)</td><td>\\(45\\)</td></tr>
+      </table>
+      <p>The function \\(r\\) is defined by</p>
+      <p class="eq">\\(r(x) = p(x - 7)^2 + k,\\)</p>
+      <p>where \\(p\\) and \\(k\\) are positive constants.</p>
+      <p>Which of the following is <strong>equivalent to \\(v\\)</strong>?</p>
+      <div class="mc-choices">
+        <div class="mc-choice"><span class="mc-label">A</span><span>\\(45 - 12p\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">B</span><span>\\(45 + 36p\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">C</span><span>\\(36p\\)</span></div>
+        <div class="mc-choice correct"><span class="mc-label">D</span><span>\\(45 - 36p\\)</span></div>
+      </div>`,
+    answer: "D",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par23422",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "AQ",
+    difficulty: 2,
+    tags: ["table", "vertex-form", "y-of-vertex", "unknown-constant"],
+    text: `<p>The table shows some values of the quadratic function \\(z\\), where \\(y\\) is a constant.</p>
+      <table class="xy-table">
+        <tr><td>\\(x\\)</td><td>\\(z(x)\\)</td></tr>
+        <tr><td>\\(6\\)</td><td>\\(33\\)</td></tr>
+        <tr><td>\\(8\\)</td><td>\\(y\\)</td></tr>
+        <tr><td>\\(10\\)</td><td>\\(33\\)</td></tr>
+      </table>
+      <p>The function \\(z\\) is defined by</p>
+      <p class="eq">\\(z(x) = r(x - 8)^2 + k,\\)</p>
+      <p>where \\(r\\) and \\(k\\) are positive constants.</p>
+      <p>Which of the following is <strong>equivalent to \\(y\\)</strong>?</p>
+      <div class="mc-choices">
+        <div class="mc-choice"><span class="mc-label">A</span><span>\\(33 - 2r\\)</span></div>
+        <div class="mc-choice correct"><span class="mc-label">B</span><span>\\(33 - 4r\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">C</span><span>\\(33 + 4r\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">D</span><span>\\(4r\\)</span></div>
+      </div>`,
+    answer: "B",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+    {
+    id: "Par19079",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "AQ",
+    difficulty: 2,
+    tags: ["minimum", "standard-form", "vertex-form", "y-of-vertex", "equivalent-forms"],
+    text: `<p>The function \\(M\\) is defined by</p>
+      <p class="eq">\\(M(x) = 8x^2 - 48x + 56\\)</p>
+      <p>In which of the following equivalent forms does the <strong>minimum value of \\(M(x)\\)</strong> appear directly as a <strong>constant or coefficient</strong>?</p>
+      <div class="mc-choices">
+        <div class="mc-choice correct"><span class="mc-label">A</span><span>\\(M(x) = 8(x - 3)^2 - 16\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">B</span><span>\\(M(x) = 8(x - 3 - \\sqrt{2})(x - 3 + \\sqrt{2})\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">C</span><span>\\(M(x) = 8x(x - 6) + 56\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">D</span><span>\\(M(x) = 4x(2x - 12) + 56\\)</span></div>
+      </div>`,
+    answer: "A",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par68718",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "AQ",
+    difficulty: 2,
+    tags: ["maximum", "standard-form", "vertex-form", "y-of-vertex", "equivalent-forms"],
+    text: `<p>The function \\(V\\) is defined by</p>
+      <p class="eq">\\(V(t) = -14t^2 + 112t - 196\\)</p>
+      <p>In which of the following equivalent forms does the <strong>maximum value of \\(V(t)\\)</strong> appear directly as a <strong>constant or coefficient</strong>?</p>
+      <div class="mc-choices">
+        <div class="mc-choice"><span class="mc-label">A</span><span>\\(V(t) = -14t(t - 8) - 196\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">B</span><span>\\(V(t) = -14(t - 4 - \\sqrt{2})(t - 4 + \\sqrt{2})\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">C</span><span>\\(V(t) = -7t(2t - 16) - 196\\)</span></div>
+        <div class="mc-choice correct"><span class="mc-label">D</span><span>\\(V(t) = -14(t - 4)^2 + 28\\)</span></div>
+      </div>`,
+    answer: "D",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
   },
 
 ];
