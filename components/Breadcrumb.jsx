@@ -145,7 +145,15 @@ export default function Breadcrumb({ fallbackTitle }) {
 
       {/* wide screens: the path, each level a dropdown */}
       <div className="crumbs-row">
-        {shown.map((c, i) => {
+                {shown.map((c, i) => {
+          // the lesson you're on is just a title, not a dropdown
+          if (c === last) {
+            return (
+              <span key={c.key} className="crumb-wrap">
+                <h1 className="crumb current" style={{ cursor: "auto" }} aria-current="page">{c.label}</h1>
+              </span>
+            );
+          }
           const isMore = c === "more";
           const k = isMore ? "more" : c.key;
           const open = openKey === k;
@@ -153,10 +161,9 @@ export default function Breadcrumb({ fallbackTitle }) {
             <span key={k} className="crumb-wrap">
               <button
                 type="button"
-                className={`crumb ${c === last ? "current" : ""} ${open ? "open" : ""}`}
+                className={`crumb ${open ? "open" : ""}`}
                 onClick={() => flip(k)}
                 aria-expanded={open}
-                aria-current={c === last ? "page" : undefined}
                 aria-label={isMore ? "Show the levels in between" : undefined}
               >
                 {isMore ? "…" : c.label}
@@ -166,10 +173,10 @@ export default function Breadcrumb({ fallbackTitle }) {
                   ? menu(middle[0].siblings, middle[0].prefix, new Set(middle.map((m) => m.key)))
                   : menu(c.siblings, c.prefix))}
               {/* the arrow sits after a level, so a long lesson name that wraps starts its line cleanly */}
-              {i < shown.length - 1 && <span className="crumb-sep" aria-hidden="true">›</span>}
+              <span className="crumb-sep" aria-hidden="true">›</span>
             </span>
           );
-        })}
+        })}  
       </div>
 
       {/* phones: the level above with a back arrow, and the lesson as the title beneath */}
