@@ -1,11 +1,9 @@
 "use client";
 
 // components/Breadcrumb.jsx
-// The heading at the top of a page: the lesson name as the big title, with the path to it
-// in small gray text above (SAT Math > Parabola). It is built from the same menu tree as
-// the sidebar (lib/nav.js), so the two always match.
-// Every level in the path opens a dropdown listing everything at that level, and the
-// arrow beside the title lists the other lessons to switch to.
+// The path at the top of a page: SAT Math > Parabola > Evaluating a Function.
+// It is built from the same menu tree as the sidebar (lib/nav.js), so the two always match.
+// Every level is a button that opens a dropdown listing everything at that level.
 //
 // Use it at the top of any page that is in the menu:   <Breadcrumb fallbackTitle={topic.name} />
 // fallbackTitle is the plain title shown if the page hasn't been added to the menu yet.
@@ -69,8 +67,24 @@ function CrumbList({ nodes, prefix = "", onPath, pathname, startOpen, onPick }) 
 export default function Breadcrumb({ fallbackTitle }) {
   const pathname = usePathname();
   const found = useMemo(() => crumbsForPath(pathname), [pathname]);
-  const [openKey, setOpenKey] = useState(null); // which dropdown is open (a level's key)
+  const [openKey, setOpenKey] = useState(null); // which dropdown is open: a crumb's key, "more" or "back"
+  const [tight, setTight] = useState(false);    // true when the full path doesn't fit on one line
   const wrapRef = useRef(null);
+  const rulerRef = useRef(null);
+
+  // Does the whole path fit? An invisible copy of it (the "ruler") is measured against
+  // the space available, again whenever the window changes size.
+  useEffect(() => {
+    const wrap = wrapRef.current;
+    const ruler = rulerRef.current;
+    if (!wrap || !ruler) return;
+    const check = () => setTight(ruler.offsetWidth > wrap.clientWidth);
+    check();
+    const ro = new ResizeObserver(check);
+    ro.observe(wrap);
+    document.fonts?.ready?.then(check);
+    return () => ro.disconnect();
+  }, [pathname]);
 
   // a dropdown closes when you click anywhere else, press Escape, or change page
   useEffect(() => { setOpenKey(null); }, [pathname]);
@@ -96,17 +110,22 @@ export default function Breadcrumb({ fallbackTitle }) {
   }
 
   const { crumbs, onPath } = found;
-  const title = crumbs[crumbs.length - 1]; // the page itself: the big title
-  const parents = crumbs.slice(0, -1);     // the levels above it: the small path
+  const first = crumbs[0];
+  const last = crumbs[crumbs.length - 1];
+  const parent = crumbs.length > 1 ? crumbs[crumbs.length - 2] : null;
+  // too long for one line: the middle levels fold into "…"
+  const middle = tight && crumbs.length > 2 ? crumbs.slice(1, -1) : [];
+  const shown = middle.length ? [first, "more", last] : crumbs;
 
   const flip = (k) => setOpenKey((cur) => (cur === k ? null : k));
-  const menu = (c) => (
+  const menu = (nodes, prefix, startOpen) => (
     <div className="crumb-menu">
       <CrumbList
-        nodes={c.siblings}
-        prefix={c.prefix}
+        nodes={nodes}
+        prefix={prefix}
         onPath={onPath}
         pathname={pathname}
+        startOpen={startOpen}
         onPick={() => setOpenKey(null)}
       />
     </div>
@@ -114,39 +133,62 @@ export default function Breadcrumb({ fallbackTitle }) {
 
   return (
     <nav className="crumbs" aria-label="Breadcrumb" ref={wrapRef}>
-      {parents.length > 0 && (
-        <div className="crumbs-path">
-          {parents.map((c, i) => (
-            <span key={c.key} className="crumb-wrap">
+      {/* invisible full-length copy, only used to measure whether the path fits */}
+      <div className="crumbs-row crumbs-ruler" ref={rulerRef} aria-hidden="true">
+        {crumbs.map((c, i) => (
+          <span key={c.key} className="crumb-wrap">
+            <span className="crumb">{c.label}</span>
+            {i < crumbs.length - 1 && <span className="crumb-sep">›</span>}
+          </span>
+        ))}
+      </div>
+
+      {/* wide screens: the path, each level a dropdown */}
+      <div className="crumbs-row">
+        {shown.map((c, i) => {
+          const isMore = c === "more";
+          const k = isMore ? "more" : c.key;
+          const open = openKey === k;
+          return (
+            <span key={k} className="crumb-wrap">
               <button
                 type="button"
-                className={`crumb ${openKey === c.key ? "open" : ""}`}
-                onClick={() => flip(c.key)}
-                aria-expanded={openKey === c.key}
+                className={`crumb ${c === last ? "current" : ""} ${open ? "open" : ""}`}
+                onClick={() => flip(k)}
+                aria-expanded={open}
+                aria-current={c === last ? "page" : undefined}
+                aria-label={isMore ? "Show the levels in between" : undefined}
               >
-                {c.label}
+                {isMore ? "…" : c.label}
               </button>
-              {openKey === c.key && menu(c)}
-              {i < parents.length - 1 && <span className="crumb-sep" aria-hidden="true">›</span>}
+              {open &&
+                (isMore
+                  ? menu(middle[0].siblings, middle[0].prefix, new Set(middle.map((m) => m.key)))
+                  : menu(c.siblings, c.prefix))}
+              {/* the arrow sits after a level, so a long lesson name that wraps starts its line cleanly */}
+              {i < shown.length - 1 && <span className="crumb-sep" aria-hidden="true">›</span>}
             </span>
-          ))}
-        </div>
-      )}
+          );
+        })}
+      </div>
 
-      <div className="crumb-wrap">
-        <h1 className="crumbs-title">
-          <button
-            type="button"
-            className={`crumbs-title-btn ${openKey === title.key ? "open" : ""}`}
-            onClick={() => flip(title.key)}
-            aria-expanded={openKey === title.key}
-            title="Switch lesson"
-          >
-            {title.label}
-            <i className="ti ti-chevron-down" />
-          </button>
-        </h1>
-        {openKey === title.key && menu(title)}
+      {/* phones: the level above with a back arrow, and the lesson as the title beneath */}
+      <div className="crumbs-phone">
+        {parent && (
+          <span className="crumb-wrap">
+            <button
+              type="button"
+              className="crumbs-back"
+              onClick={() => flip("back")}
+              aria-expanded={openKey === "back"}
+            >
+              <i className="ti ti-arrow-left" />
+              {parent.label}
+            </button>
+            {openKey === "back" && menu(last.siblings, last.prefix)}
+          </span>
+        )}
+        <h1 className="crumbs-title">{last.label}</h1>
       </div>
     </nav>
   );
