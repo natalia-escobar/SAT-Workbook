@@ -448,7 +448,7 @@ export default function WorkbookView({ topic }) {
         <WorkedExampleCarousel problem={problem} problemIndex={problemIndex} showIds={showIds} showAnswers={showAnswers} notes={notes} onNoteSaved={onNoteSaved} key={`wec-${problemIndex}`} />
       </SectionAccordion>
 
-      <SectionAccordion icon="ti-checkbox" title="Guided practice — follow the steps" defaultOpen={false} key={`gp-${problemIndex}`}>
+      <SectionAccordion icon="ti-checkbox" title="Guided practice" defaultOpen={false} key={`gp-${problemIndex}`}>
         {showIds && problem.guidedIds && <div className="qid" style={{ float: "none", marginBottom: 8 }}>{problem.guidedIds.join("  ·  ")}</div>}
         <GuidedPractice
           key={problemIndex}
