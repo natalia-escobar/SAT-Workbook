@@ -43,12 +43,12 @@ const amuniLesson4 = {
             "Par82924",
             "Par59345",
             "Par51153",
-            "Par-Vert-7-E-1",
-            "Par-Vert-7-GP-1",
-            "Par-Vert-7-Q-1",
-            "Par-Vert-8-E-1",
-            "Par-Vert-8-GP-1",
-            "Par-Vert-8-Q-1",
+            "Par53992",
+            "Par50697",
+            "Par82510",
+            "Par16595",
+            "Par62593",
+            "Par65886",
         ]
     )
 

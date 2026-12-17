@@ -17163,7 +17163,7 @@ export const questions = [
   },
 
   {
-    id: "Par-Vert-7-E-1",
+    id: "Par53992",
     topic: "parabola",
     subtopic: "vertex",
     problem: 7,
@@ -17195,7 +17195,7 @@ export const questions = [
   },
  
   {
-    id: "Par-Vert-7-GP-1",
+    id: "Par50697",
     topic: "parabola",
     subtopic: "vertex",
     problem: 7,
@@ -17227,7 +17227,7 @@ export const questions = [
   },
  
   {
-    id: "Par-Vert-7-Q-1",
+    id: "Par82510",
     topic: "parabola",
     subtopic: "vertex",
     problem: 7,
@@ -17254,7 +17254,7 @@ export const questions = [
   },
  
   {
-    id: "Par-Vert-7-Q-2",
+    id: "Par73919",
     topic: "parabola",
     subtopic: "vertex",
     problem: 7,
@@ -17281,7 +17281,7 @@ export const questions = [
   },
  
   {
-    id: "Par-Vert-7-AQ-1",
+    id: "Par43366",
     topic: "parabola",
     subtopic: "vertex",
     problem: 7,
@@ -17308,7 +17308,7 @@ export const questions = [
   },
  
   {
-    id: "Par-Vert-7-AQ-2",
+    id: "Par95357",
     topic: "parabola",
     subtopic: "vertex",
     problem: 7,
@@ -17335,7 +17335,7 @@ export const questions = [
   },
  
   {
-    id: "Par-Vert-7-AQ-3",
+    id: "Par51416",
     topic: "parabola",
     subtopic: "vertex",
     problem: 7,
@@ -17362,7 +17362,7 @@ export const questions = [
   },
 
   {
-    id: "Par-Vert-8-E-1",
+    id: "Par16595",
     topic: "parabola",
     subtopic: "vertex",
     problem: 8,
@@ -17394,7 +17394,7 @@ export const questions = [
   },
  
   {
-    id: "Par-Vert-8-GP-1",
+    id: "Par62593",
     topic: "parabola",
     subtopic: "vertex",
     problem: 8,
@@ -17426,7 +17426,7 @@ export const questions = [
   },
  
   {
-    id: "Par-Vert-8-Q-1",
+    id: "Par65886",
     topic: "parabola",
     subtopic: "vertex",
     problem: 8,
@@ -17453,7 +17453,7 @@ export const questions = [
   },
  
   {
-    id: "Par-Vert-8-Q-2",
+    id: "Par42620",
     topic: "parabola",
     subtopic: "vertex",
     problem: 8,
@@ -17480,7 +17480,7 @@ export const questions = [
   },
  
   {
-    id: "Par-Vert-8-AQ-1",
+    id: "Par92631",
     topic: "parabola",
     subtopic: "vertex",
     problem: 8,
@@ -17501,7 +17501,7 @@ export const questions = [
   },
  
   {
-    id: "Par-Vert-8-AQ-2",
+    id: "Par21329",
     topic: "parabola",
     subtopic: "vertex",
     problem: 8,
@@ -17522,7 +17522,7 @@ export const questions = [
   },
  
   {
-    id: "Par-Vert-8-AQ-3",
+    id: "Par22939",
     topic: "parabola",
     subtopic: "vertex",
     problem: 8,
@@ -17543,7 +17543,7 @@ export const questions = [
   },
  
   {
-    id: "Par-Vert-8-AQ-4",
+    id: "Par51978",
     topic: "parabola",
     subtopic: "vertex",
     problem: 8,
@@ -38017,4 +38017,1557 @@ export const questions = [
     videoId: "",
   },
 
+    {
+    id: "Par38648",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "WE",
+    difficulty: 2,
+    tags: ["minimum", "factored-expression", "vertex-form", "equivalent-forms"],
+    text: `<p class="eq">\\(p(t) = (t - 8)(t + 16) + 42\\)</p>
+      <p>Which of the following equivalent forms of \\(p(t)\\) displays the <strong>minimum value</strong> of the function as a constant or coefficient?</p>
+      <div class="mc-choices">
+        <div class="mc-choice"><span class="mc-label">A</span><span>\\(p(t) = (t - 4)^2 - 102\\)</span></div>
+        <div class="mc-choice correct"><span class="mc-label">B</span><span>\\(p(t) = (t + 4)^2 - 102\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">C</span><span>\\(p(t) = (t + 4)^2 + 102\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">D</span><span>\\(p(t) = (t + 8)^2 - 86\\)</span></div>
+      </div>`,
+    answer: "B",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par26830",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "GP",
+    difficulty: 2,
+    tags: ["maximum", "factored-expression", "vertex-form", "equivalent-forms"],
+    text: `<p class="eq">\\(g(n) = -(n + 13)(n - 7) - 25\\)</p>
+      <p>Which of the following equivalent forms of \\(g(n)\\) displays the <strong>maximum value</strong> of the function as a constant or coefficient?</p>
+      <div class="mc-choices">
+        <div class="mc-choice"><span class="mc-label">A</span><span>\\(g(n) = -(n - 3)^2 + 75\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">B</span><span>\\(g(n) = -(n + 3)^2 - 75\\)</span></div>
+        <div class="mc-choice correct"><span class="mc-label">C</span><span>\\(g(n) = -(n + 3)^2 + 75\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">D</span><span>\\(g(n) = (n + 3)^2 + 75\\)</span></div>
+      </div>`,
+    answer: "C",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par28875",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "PR",
+    difficulty: 2,
+    tags: ["minimum", "factored-expression", "vertex-form", "equivalent-forms"],
+    text: `<p class="eq">\\(P(x) = (x - 21)(x + 9) + 100\\)</p>
+      <p>Which of the following equivalent forms of \\(P(x)\\) displays the <strong>minimum value</strong> of the function as a constant or coefficient?</p>
+      <div class="mc-choices">
+        <div class="mc-choice correct"><span class="mc-label">A</span><span>\\(P(x) = (x - 6)^2 - 125\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">B</span><span>\\(P(x) = (x + 6)^2 - 125\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">C</span><span>\\(P(x) = (x - 6)^2 + 125\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">D</span><span>\\(P(x) = (x - 12)^2 - 89\\)</span></div>
+      </div>`,
+    answer: "A",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par55769",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "PR",
+    difficulty: 2,
+    tags: ["maximum", "factored-expression", "vertex-form", "equivalent-forms"],
+    text: `<p class="eq">\\(y = -(m + 18)(m - 4) - 36\\)</p>
+      <p>Which of the following equivalent forms displays the <strong>maximum value</strong> of the function as a constant or coefficient?</p>
+      <div class="mc-choices">
+        <div class="mc-choice"><span class="mc-label">A</span><span>\\(y = -(m - 7)^2 + 85\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">B</span><span>\\(y = (m + 7)^2 + 85\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">C</span><span>\\(y = -(m + 7)^2 - 85\\)</span></div>
+        <div class="mc-choice correct"><span class="mc-label">D</span><span>\\(y = -(m + 7)^2 + 85\\)</span></div>
+      </div>`,
+    answer: "D",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+    {
+    id: "Par92174",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 7,
+    questionType: "WE",
+    difficulty: 2,
+    tags: ["table", "vertex-form", "match-equation", "axis-of-symmetry"],
+    text: `<p>The table shows three values of \\(x\\) and their corresponding values of \\(f(x)\\).</p>
+      <table class="xy-table">
+        <tr><td>\\(x\\)</td><td>\\(-1\\)</td><td>\\(1\\)</td><td>\\(3\\)</td></tr>
+        <tr><td>\\(f(x)\\)</td><td>\\(6\\)</td><td>\\(2\\)</td><td>\\(6\\)</td></tr>
+      </table>
+      <p>For the quadratic function \\(f\\), <strong>which equation defines \\(f\\)</strong>?</p>
+      <div class="mc-choices">
+        <div class="mc-choice correct"><span class="mc-label">A</span><span>\\(f(x) = (x - 1)^2 + 2\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">B</span><span>\\(f(x) = (x + 1)^2 + 2\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">C</span><span>\\(f(x) = 2(x - 1)^2 + 2\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">D</span><span>\\(f(x) = (x - 1)^2 + 4\\)</span></div>
+      </div>`,
+    answer: "A",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par79178",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 7,
+    questionType: "GP",
+    difficulty: 2,
+    tags: ["table", "vertex-form", "match-equation", "axis-of-symmetry"],
+    text: `<p>The table shows three values of \\(x\\) and their corresponding values of \\(g(x)\\).</p>
+      <table class="xy-table">
+        <tr><td>\\(x\\)</td><td>\\(-2\\)</td><td>\\(0\\)</td><td>\\(2\\)</td></tr>
+        <tr><td>\\(g(x)\\)</td><td>\\(13\\)</td><td>\\(5\\)</td><td>\\(13\\)</td></tr>
+      </table>
+      <p>For the quadratic function \\(g\\), <strong>which equation defines \\(g\\)</strong>?</p>
+      <div class="mc-choices">
+        <div class="mc-choice"><span class="mc-label">A</span><span>\\(g(x) = 2(x + 1)^2 + 3\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">B</span><span>\\(g(x) = 2(x - 1)^2 + 5\\)</span></div>
+        <div class="mc-choice correct"><span class="mc-label">C</span><span>\\(g(x) = 2(x - 0)^2 + 5\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">D</span><span>\\(g(x) = 3(x - 0)^2 + 5\\)</span></div>
+      </div>`,
+    answer: "C",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par69387",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 7,
+    questionType: "PR",
+    difficulty: 2,
+    tags: ["table", "vertex-form", "match-equation", "axis-of-symmetry"],
+    text: `<p>The table shows three values of \\(x\\) and their corresponding values of \\(h(x)\\).</p>
+      <table class="xy-table">
+        <tr><td>\\(x\\)</td><td>\\(0\\)</td><td>\\(2\\)</td><td>\\(4\\)</td></tr>
+        <tr><td>\\(h(x)\\)</td><td>\\(17\\)</td><td>\\(5\\)</td><td>\\(17\\)</td></tr>
+      </table>
+      <p>For the quadratic function \\(h\\), <strong>which equation defines \\(h\\)</strong>?</p>
+      <div class="mc-choices">
+        <div class="mc-choice correct"><span class="mc-label">A</span><span>\\(h(x) = 3(x - 2)^2 + 5\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">B</span><span>\\(h(x) = 2(x - 2)^2 + 5\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">C</span><span>\\(h(x) = 3(x - 1)^2 + 5\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">D</span><span>\\(h(x) = 3(x - 2)^2 + 3\\)</span></div>
+      </div>`,
+    answer: "A",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par32367",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 7,
+    questionType: "PR",
+    difficulty: 2,
+    tags: ["table", "vertex-form", "match-equation", "axis-of-symmetry"],
+    text: `<p>The table shows three values of \\(x\\) and their corresponding values of \\(p(x)\\).</p>
+      <table class="xy-table">
+        <tr><td>\\(x\\)</td><td>\\(-1\\)</td><td>\\(2\\)</td><td>\\(5\\)</td></tr>
+        <tr><td>\\(p(x)\\)</td><td>\\(15\\)</td><td>\\(6\\)</td><td>\\(15\\)</td></tr>
+      </table>
+      <p>For the quadratic function \\(p\\), <strong>which equation defines \\(p\\)</strong>?</p>
+      <div class="mc-choices">
+        <div class="mc-choice"><span class="mc-label">A</span><span>\\(p(x) = 2(x - 2)^2 + 6\\)</span></div>
+        <div class="mc-choice correct"><span class="mc-label">B</span><span>\\(p(x) = (x - 2)^2 + 6\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">C</span><span>\\(p(x) = (x - 1)^2 + 6\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">D</span><span>\\(p(x) = (x - 2)^2 + 4\\)</span></div>
+      </div>`,
+    answer: "B",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par33516",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 7,
+    questionType: "AQ",
+    difficulty: 2,
+    tags: ["table", "vertex-form", "match-equation", "axis-of-symmetry"],
+    text: `<p>The table shows three values of \\(x\\) and their corresponding values of \\(q(x)\\).</p>
+      <table class="xy-table">
+        <tr><td>\\(x\\)</td><td>\\(-2\\)</td><td>\\(1\\)</td><td>\\(4\\)</td></tr>
+        <tr><td>\\(q(x)\\)</td><td>\\(23\\)</td><td>\\(5\\)</td><td>\\(23\\)</td></tr>
+      </table>
+      <p>For the quadratic function \\(q\\), <strong>which equation defines \\(q\\)</strong>?</p>
+      <div class="mc-choices">
+        <div class="mc-choice correct"><span class="mc-label">A</span><span>\\(q(x) = 2(x - 1)^2 + 5\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">B</span><span>\\(q(x) = (x - 1)^2 + 5\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">C</span><span>\\(q(x) = 2(x + 1)^2 + 5\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">D</span><span>\\(q(x) = 2(x - 1)^2 + 3\\)</span></div>
+      </div>`,
+    answer: "A",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par40109",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 7,
+    questionType: "AQ",
+    difficulty: 2,
+    tags: ["table", "vertex-form", "match-equation", "axis-of-symmetry"],
+    text: `<p>The table shows three values of \\(x\\) and their corresponding values of \\(r(x)\\).</p>
+      <table class="xy-table">
+        <tr><td>\\(x\\)</td><td>\\(-3\\)</td><td>\\(-1\\)</td><td>\\(1\\)</td></tr>
+        <tr><td>\\(r(x)\\)</td><td>\\(15\\)</td><td>\\(3\\)</td><td>\\(15\\)</td></tr>
+      </table>
+      <p>For the quadratic function \\(r\\), <strong>which equation defines \\(r\\)</strong>?</p>
+      <div class="mc-choices">
+        <div class="mc-choice"><span class="mc-label">A</span><span>\\(r(x) = 2(x + 1)^2 + 3\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">B</span><span>\\(r(x) = 3(x - 1)^2 + 3\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">C</span><span>\\(r(x) = 3(x + 1)^2 + 5\\)</span></div>
+        <div class="mc-choice correct"><span class="mc-label">D</span><span>\\(r(x) = 3(x + 1)^2 + 3\\)</span></div>
+      </div>`,
+    answer: "D",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par65517",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 7,
+    questionType: "AQ",
+    difficulty: 2,
+    tags: ["table", "vertex-form", "match-equation", "axis-of-symmetry"],
+    text: `<p>The table shows three values of \\(x\\) and their corresponding values of \\(s(x)\\).</p>
+      <table class="xy-table">
+        <tr><td>\\(x\\)</td><td>\\(0\\)</td><td>\\(2\\)</td><td>\\(4\\)</td></tr>
+        <tr><td>\\(s(x)\\)</td><td>\\(14\\)</td><td>\\(6\\)</td><td>\\(14\\)</td></tr>
+      </table>
+      <p>For the quadratic function \\(s\\), <strong>which equation defines \\(s\\)</strong>?</p>
+      <div class="mc-choices">
+        <div class="mc-choice"><span class="mc-label">A</span><span>\\(s(x) = 2(x + 2)^2 + 6\\)</span></div>
+        <div class="mc-choice correct"><span class="mc-label">B</span><span>\\(s(x) = 2(x - 2)^2 + 6\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">C</span><span>\\(s(x) = (x - 2)^2 + 6\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">D</span><span>\\(s(x) = 2(x - 2)^2 + 4\\)</span></div>
+      </div>`,
+    answer: "B",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par33297",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 7,
+    questionType: "AQ",
+    difficulty: 2,
+    tags: ["table", "vertex-form", "match-equation", "axis-of-symmetry"],
+    text: `<p>The table shows three values of \\(x\\) and their corresponding values of \\(t(x)\\).</p>
+      <table class="xy-table">
+        <tr><td>\\(x\\)</td><td>\\(-1\\)</td><td>\\(3\\)</td><td>\\(7\\)</td></tr>
+        <tr><td>\\(t(x)\\)</td><td>\\(37\\)</td><td>\\(5\\)</td><td>\\(37\\)</td></tr>
+      </table>
+      <p>For the quadratic function \\(t\\), <strong>which equation defines \\(t\\)</strong>?</p>
+      <div class="mc-choices">
+        <div class="mc-choice"><span class="mc-label">A</span><span>\\(t(x) = 2(x + 3)^2 + 5\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">B</span><span>\\(t(x) = (x - 3)^2 + 5\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">C</span><span>\\(t(x) = 2(x - 3)^2 + 3\\)</span></div>
+        <div class="mc-choice correct"><span class="mc-label">D</span><span>\\(t(x) = 2(x - 3)^2 + 5\\)</span></div>
+      </div>`,
+    answer: "D",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+    {
+    id: "Par21350",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "WE",
+    difficulty: 2,
+    tags: ["standard-form", "vertex-form", "equivalent-forms", "projectile-motion"],
+    text: `<p>The height \\(h(t)\\), in feet, of a ball \\(t\\) seconds after it is thrown is modeled by</p>
+      <p class="eq">\\(h(t) = -4t^2 + 32t + 12.\\)</p>
+      <p><strong>Which equation</strong> can also describe the height of the ball?</p>
+      <div class="mc-choices">
+        <div class="mc-choice correct"><span class="mc-label">A</span><span>\\(h(t) = -4(t - 4)^2 + 76\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">B</span><span>\\(h(t) = -4(t + 4)^2 + 76\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">C</span><span>\\(h(t) = -4(t - 4)^2 + 44\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">D</span><span>\\(h(t) = 4(t - 4)^2 + 76\\)</span></div>
+      </div>`,
+    answer: "A",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par97377",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "GP",
+    difficulty: 2,
+    tags: ["standard-form", "vertex-form", "equivalent-forms", "profit"],
+    text: `<p>The profit \\(P(x)\\), in hundreds of dollars, earned from selling \\(x\\) units of a product is modeled by</p>
+      <p class="eq">\\(P(x) = -2x^2 + 24x + 35.\\)</p>
+      <p><strong>Which equation</strong> can also describe the profit?</p>
+      <div class="mc-choices">
+        <div class="mc-choice"><span class="mc-label">A</span><span>\\(P(x) = -2(x - 12)^2 + 107\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">B</span><span>\\(P(x) = -2(x + 6)^2 + 107\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">C</span><span>\\(P(x) = 2(x - 6)^2 + 107\\)</span></div>
+        <div class="mc-choice correct"><span class="mc-label">D</span><span>\\(P(x) = -2(x - 6)^2 + 107\\)</span></div>
+      </div>`,
+    answer: "D",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par61462",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "PR",
+    difficulty: 2,
+    tags: ["standard-form", "vertex-form", "equivalent-forms", "depth"],
+    text: `<p>The depth \\(d(t)\\), in feet, of a section of a swimming pool \\(t\\) feet from one end is modeled by</p>
+      <p class="eq">\\(d(t) = 3t^2 - 30t + 82.\\)</p>
+      <p><strong>Which equation</strong> can also describe the depth of the pool?</p>
+      <div class="mc-choices">
+        <div class="mc-choice"><span class="mc-label">A</span><span>\\(d(t) = 3(t + 5)^2 + 7\\)</span></div>
+        <div class="mc-choice correct"><span class="mc-label">B</span><span>\\(d(t) = 3(t - 5)^2 + 7\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">C</span><span>\\(d(t) = 3(t - 5)^2 + 82\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">D</span><span>\\(d(t) = -3(t - 5)^2 + 7\\)</span></div>
+      </div>`,
+    answer: "B",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par25960",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "PR",
+    difficulty: 2,
+    tags: ["standard-form", "vertex-form", "equivalent-forms"],
+    text: `<p>The number \\(N(t)\\), in hundreds, of visitors at an amusement park \\(t\\) hours after opening is modeled by</p>
+      <p class="eq">\\(N(t) = -5t^2 + 60t + 40.\\)</p>
+      <p><strong>Which equation</strong> can also describe the number of visitors?</p>
+      <div class="mc-choices">
+        <div class="mc-choice correct"><span class="mc-label">A</span><span>\\(N(t) = -5(t - 6)^2 + 220\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">B</span><span>\\(N(t) = -5(t + 6)^2 + 220\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">C</span><span>\\(N(t) = -5(t - 6)^2 + 180\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">D</span><span>\\(N(t) = 5(t - 6)^2 + 220\\)</span></div>
+      </div>`,
+    answer: "A",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par98609",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "AQ",
+    difficulty: 2,
+    tags: ["standard-form", "vertex-form", "equivalent-forms", "height"],
+    text: `<p>The height \\(H(x)\\), in feet, of an arch \\(x\\) feet from its left endpoint is modeled by</p>
+      <p class="eq">\\(H(x) = -2x^2 + 40x + 6.\\)</p>
+      <p><strong>Which equation</strong> can also describe the height of the arch?</p>
+      <div class="mc-choices">
+        <div class="mc-choice"><span class="mc-label">A</span><span>\\(H(x) = -2(x - 20)^2 + 206\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">B</span><span>\\(H(x) = 2(x - 10)^2 + 206\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">C</span><span>\\(H(x) = -2(x + 10)^2 + 206\\)</span></div>
+        <div class="mc-choice correct"><span class="mc-label">D</span><span>\\(H(x) = -2(x - 10)^2 + 206\\)</span></div>
+      </div>`,
+    answer: "D",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par92957",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "AQ",
+    difficulty: 2,
+    tags: ["standard-form", "vertex-form", "equivalent-forms", "operating-cost"],
+    text: `<p>The cost \\(C(x)\\), in dollars, of operating a machine at a production level of \\(x\\) units is modeled by</p>
+      <p class="eq">\\(C(x) = 4x^2 - 48x + 175.\\)</p>
+      <p><strong>Which equation</strong> can also describe the operating cost?</p>
+      <div class="mc-choices">
+        <div class="mc-choice"><span class="mc-label">A</span><span>\\(C(x) = 4(x + 6)^2 + 31\\)</span></div>
+        <div class="mc-choice correct"><span class="mc-label">B</span><span>\\(C(x) = 4(x - 6)^2 + 31\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">C</span><span>\\(C(x) = 4(x - 6)^2 + 175\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">D</span><span>\\(C(x) = -4(x - 6)^2 + 31\\)</span></div>
+      </div>`,
+    answer: "B",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par23756",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "AQ",
+    difficulty: 2,
+    tags: ["standard-form", "vertex-form", "equivalent-forms", "projectile-motion"],
+    text: `<p>The height \\(R(t)\\), in feet, of a model rocket \\(t\\) seconds after launch is modeled by</p>
+      <p class="eq">\\(R(t) = -3t^2 + 42t + 18.\\)</p>
+      <p><strong>Which equation</strong> can also describe the height of the rocket?</p>
+      <div class="mc-choices">
+        <div class="mc-choice correct"><span class="mc-label">A</span><span>\\(R(t) = -3(t - 7)^2 + 165\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">B</span><span>\\(R(t) = -3(t + 7)^2 + 165\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">C</span><span>\\(R(t) = -3(t - 7)^2 + 147\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">D</span><span>\\(R(t) = 3(t - 7)^2 + 165\\)</span></div>
+      </div>`,
+    answer: "A",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par67264",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "AQ",
+    difficulty: 2,
+    tags: ["standard-form", "vertex-form", "equivalent-forms", "water-usage"],
+    text: `<p>The amount \\(W(t)\\), in gallons, of water used by a manufacturing process at operating level \\(t\\) is modeled by</p>
+      <p class="eq">\\(W(t) = 2t^2 - 24t + 95.\\)</p>
+      <p><strong>Which equation</strong> can also describe the amount of water used?</p>
+      <div class="mc-choices">
+        <div class="mc-choice"><span class="mc-label">A</span><span>\\(W(t) = 2(t + 6)^2 + 23\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">B</span><span>\\(W(t) = 2(t - 12)^2 + 23\\)</span></div>
+        <div class="mc-choice correct"><span class="mc-label">C</span><span>\\(W(t) = 2(t - 6)^2 + 23\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">D</span><span>\\(W(t) = -2(t - 6)^2 + 23\\)</span></div>
+      </div>`,
+    answer: "C",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+    {
+    id: "Par69373",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "WE",
+    difficulty: 2,
+    tags: ["maximum", "vertex-form", "y-of-vertex", "compare-maxima"],
+    text: `<p>The functions \\(f\\) and \\(g\\) are defined by</p>
+      <p class="eq">\\(f(x) = -3(x - 2)^2 + 7\\)</p>
+      <p>and</p>
+      <p class="eq">\\(g(x) = -2(x + 4)^2 + 13.\\)</p>
+      <p>Let \\(d\\) be the number of units by which the <strong>maximum value of \\(g(x)\\) is greater than the maximum value of \\(f(x)\\)</strong>.</p>
+      <p>What is the value of</p>
+      <p class="eq"><strong>\\(4d\\)</strong>?</p>
+      <div class="mc-choices">
+        <div class="mc-choice"><span class="mc-label">A</span><span>\\(6\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">B</span><span>\\(18\\)</span></div>
+        <div class="mc-choice correct"><span class="mc-label">C</span><span>\\(24\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">D</span><span>\\(52\\)</span></div>
+      </div>`,
+    answer: "C",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par87306",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "GP",
+    difficulty: 2,
+    tags: ["maximum", "vertex-form", "y-of-vertex", "compare-maxima"],
+    text: `<p>The functions \\(f\\) and \\(g\\) are defined by</p>
+      <p class="eq">\\(f(x) = -5(x + 1)^2 + 18\\)</p>
+      <p>and</p>
+      <p class="eq">\\(g(x) = -4(x - 6)^2 + 11.\\)</p>
+      <p>Let \\(r\\) be the number of units by which the <strong>maximum value of \\(f(x)\\) is greater than the maximum value of \\(g(x)\\)</strong>.</p>
+      <p>What is the value of</p>
+      <p class="eq"><strong>\\(3r\\)</strong>?</p>
+      <div class="mc-choices">
+        <div class="mc-choice"><span class="mc-label">A</span><span>\\(7\\)</span></div>
+        <div class="mc-choice correct"><span class="mc-label">B</span><span>\\(21\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">C</span><span>\\(33\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">D</span><span>\\(54\\)</span></div>
+      </div>`,
+    answer: "B",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par33913",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "PR",
+    difficulty: 2,
+    tags: ["maximum", "vertex-form", "y-of-vertex", "compare-maxima"],
+    text: `<p>The functions \\(f\\) and \\(g\\) are defined by</p>
+      <p class="eq">\\(f(x) = -2(x - 5)^2 + 9\\)</p>
+      <p>and</p>
+      <p class="eq">\\(g(x) = -6(x + 3)^2 + 17.\\)</p>
+      <p>Let \\(p\\) be the number of units by which the <strong>maximum value of \\(g(x)\\) is greater than the maximum value of \\(f(x)\\)</strong>.</p>
+      <p>What is the value of</p>
+      <p class="eq"><strong>\\(5p\\)</strong>?</p>
+      <div class="mc-choices">
+        <div class="mc-choice"><span class="mc-label">A</span><span>\\(8\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">B</span><span>\\(25\\)</span></div>
+        <div class="mc-choice correct"><span class="mc-label">C</span><span>\\(40\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">D</span><span>\\(85\\)</span></div>
+      </div>`,
+    answer: "C",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par25993",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "PR",
+    difficulty: 2,
+    tags: ["maximum", "vertex-form", "y-of-vertex", "compare-maxima"],
+    text: `<p>The functions \\(f\\) and \\(g\\) are defined by</p>
+      <p class="eq">\\(f(x) = -4(x + 7)^2 + 22\\)</p>
+      <p>and</p>
+      <p class="eq">\\(g(x) = -3(x - 2)^2 + 14.\\)</p>
+      <p>Let \\(k\\) be the number of units by which the <strong>maximum value of \\(f(x)\\) is greater than the maximum value of \\(g(x)\\)</strong>.</p>
+      <p>What is the value of</p>
+      <p class="eq"><strong>\\(2k\\)</strong>?</p>
+      <div class="mc-choices">
+        <div class="mc-choice"><span class="mc-label">A</span><span>\\(8\\)</span></div>
+        <div class="mc-choice correct"><span class="mc-label">B</span><span>\\(16\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">C</span><span>\\(28\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">D</span><span>\\(44\\)</span></div>
+      </div>`,
+    answer: "B",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par68043",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "AQ",
+    difficulty: 2,
+    tags: ["maximum", "vertex-form", "y-of-vertex", "compare-maxima"],
+    text: `<p>The functions \\(f\\) and \\(g\\) are defined by</p>
+      <p class="eq">\\(f(x) = -7(x - 4)^2 + 12\\)</p>
+      <p>and</p>
+      <p class="eq">\\(g(x) = -2(x + 5)^2 + 21.\\)</p>
+      <p>Let \\(m\\) be the number of units by which the <strong>maximum value of \\(g(x)\\) is greater than the maximum value of \\(f(x)\\)</strong>.</p>
+      <p>What is the value of</p>
+      <p class="eq"><strong>\\(6m\\)</strong>?</p>
+      <div class="mc-choices">
+        <div class="mc-choice"><span class="mc-label">A</span><span>\\(9\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">B</span><span>\\(42\\)</span></div>
+        <div class="mc-choice correct"><span class="mc-label">C</span><span>\\(54\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">D</span><span>\\(126\\)</span></div>
+      </div>`,
+    answer: "C",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par74507",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "AQ",
+    difficulty: 2,
+    tags: ["maximum", "vertex-form", "y-of-vertex", "compare-maxima"],
+    text: `<p>The functions \\(f\\) and \\(g\\) are defined by</p>
+      <p class="eq">\\(f(x) = -3(x + 6)^2 + 25\\)</p>
+      <p>and</p>
+      <p class="eq">\\(g(x) = -8(x - 1)^2 + 15.\\)</p>
+      <p>Let \\(q\\) be the number of units by which the <strong>maximum value of \\(f(x)\\) is greater than the maximum value of \\(g(x)\\)</strong>.</p>
+      <p>What is the value of</p>
+      <p class="eq"><strong>\\(7q\\)</strong>?</p>
+      <div class="mc-choices">
+        <div class="mc-choice"><span class="mc-label">A</span><span>\\(10\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">B</span><span>\\(50\\)</span></div>
+        <div class="mc-choice correct"><span class="mc-label">C</span><span>\\(70\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">D</span><span>\\(175\\)</span></div>
+      </div>`,
+    answer: "C",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par29277",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "AQ",
+    difficulty: 2,
+    tags: ["maximum", "vertex-form", "y-of-vertex", "compare-maxima"],
+    text: `<p>The functions \\(f\\) and \\(g\\) are defined by</p>
+      <p class="eq">\\(f(x) = -6(x - 3)^2 + 16\\)</p>
+      <p>and</p>
+      <p class="eq">\\(g(x) = -4(x + 2)^2 + 23.\\)</p>
+      <p>Let \\(s\\) be the number of units by which the <strong>maximum value of \\(g(x)\\) is greater than the maximum value of \\(f(x)\\)</strong>.</p>
+      <p>What is the value of</p>
+      <p class="eq"><strong>\\(8s\\)</strong>?</p>
+      <div class="mc-choices">
+        <div class="mc-choice"><span class="mc-label">A</span><span>\\(7\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">B</span><span>\\(32\\)</span></div>
+        <div class="mc-choice correct"><span class="mc-label">C</span><span>\\(56\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">D</span><span>\\(184\\)</span></div>
+      </div>`,
+    answer: "C",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par57757",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "AQ",
+    difficulty: 2,
+    tags: ["maximum", "vertex-form", "y-of-vertex", "compare-maxima"],
+    text: `<p>The functions \\(f\\) and \\(g\\) are defined by</p>
+      <p class="eq">\\(f(x) = -2(x + 8)^2 + 27\\)</p>
+      <p>and</p>
+      <p class="eq">\\(g(x) = -5(x - 4)^2 + 18.\\)</p>
+      <p>Let \\(w\\) be the number of units by which the <strong>maximum value of \\(f(x)\\) is greater than the maximum value of \\(g(x)\\)</strong>.</p>
+      <p>What is the value of</p>
+      <p class="eq"><strong>\\(4w\\)</strong>?</p>
+      <div class="mc-choices">
+        <div class="mc-choice"><span class="mc-label">A</span><span>\\(9\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">B</span><span>\\(27\\)</span></div>
+        <div class="mc-choice correct"><span class="mc-label">C</span><span>\\(36\\)</span></div>
+        <div class="mc-choice"><span class="mc-label">D</span><span>\\(72\\)</span></div>
+      </div>`,
+    answer: "C",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+    {
+    id: "Par17435",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "WE",
+    difficulty: 3,
+    tags: ["maximum", "vertex-form", "find-leading-coefficient", "evaluate-function", "profit"],
+    text: `<p>A bakery models its profit, in dollars, during a special sales event as a quadratic function of the number of hours after the event begins. At the beginning of the event, the modeled profit is <strong>\\(\\$420\\)</strong>. The profit reaches a <strong>maximum of \\(\\$1{,}500\\) at \\(6\\) hours</strong>.</p>
+      <p>According to the model, <strong>what is the bakery's profit \\(9\\) hours after the event begins</strong>?</p>`,
+    answer: "$1230",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par17582",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "GP",
+    difficulty: 3,
+    tags: ["minimum", "vertex-form", "find-leading-coefficient", "evaluate-function", "temperature"],
+    text: `<p>The temperature of a refrigerated storage room is modeled as a quadratic function of the number of hours after a cooling system is turned on. When the system is turned on, the temperature is <strong>\\(68^\\circ\\mathrm{F}\\)</strong>. The temperature reaches a <strong>minimum of \\(32^\\circ\\mathrm{F}\\) after \\(3\\) hours</strong>.</p>
+      <p>According to the model, <strong>what is the temperature \\(5\\) hours after the cooling system is turned on</strong>?</p>`,
+    answer: "48°F",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par35196",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "PR",
+    difficulty: 3,
+    tags: ["maximum", "vertex-form", "find-leading-coefficient", "evaluate-function"],
+    text: `<p>The number of customers inside a store is modeled as a quadratic function of the number of hours after the store opens. At opening time, there are <strong>\\(24\\) customers</strong> in the store. The number of customers reaches a <strong>maximum of \\(120\\) after \\(4\\) hours</strong>.</p>
+      <p>According to the model, <strong>how many customers are in the store \\(6\\) hours after it opens</strong>?</p>`,
+    answer: "96 customers",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par46823",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "PR",
+    difficulty: 3,
+    tags: ["minimum", "vertex-form", "find-leading-coefficient", "evaluate-function", "electricity-usage"],
+    text: `<p>The amount of electricity used by a manufacturing facility is modeled as a quadratic function of the number of hours after midnight. At midnight, the facility uses <strong>\\(270\\) kilowatts</strong> of electricity. Electricity usage reaches a <strong>minimum of \\(150\\) kilowatts \\(5\\) hours after midnight</strong>.</p>
+      <p>According to the model, <strong>how many kilowatts of electricity does the facility use \\(8\\) hours after midnight</strong>?</p>`,
+    answer: "193.2 kilowatts",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par88307",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "AQ",
+    difficulty: 3,
+    tags: ["maximum", "vertex-form", "find-leading-coefficient", "evaluate-function"],
+    text: `<p>The number of visitors at a museum is modeled as a quadratic function of the number of hours after the museum opens. At opening time, there are <strong>\\(50\\) visitors</strong> in the museum. The number of visitors reaches a <strong>maximum of \\(338\\) after \\(6\\) hours</strong>.</p>
+      <p>According to the model, <strong>how many visitors are in the museum \\(8\\) hours after it opens</strong>?</p>`,
+    answer: "306 visitors",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par87566",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "AQ",
+    difficulty: 3,
+    tags: ["minimum", "vertex-form", "find-leading-coefficient", "evaluate-function", "water-usage"],
+    text: `<p>The amount of water, in gallons, used by an irrigation system is modeled as a quadratic function of the number of hours after the system begins operating. When the system begins operating, the modeled water usage is <strong>\\(164\\) gallons</strong>. The amount of water used reaches a <strong>minimum of \\(100\\) gallons after \\(4\\) hours</strong>.</p>
+      <p>According to the model, <strong>how many gallons of water are used \\(7\\) hours after the system begins operating</strong>?</p>`,
+    answer: "136 gallons",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par96570",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "AQ",
+    difficulty: 3,
+    tags: ["maximum", "vertex-form", "find-leading-coefficient", "evaluate-function"],
+    text: `<p>The number of people watching an online livestream is modeled as a quadratic function of the number of hours after the livestream begins. At the beginning of the livestream, there are <strong>\\(180\\) viewers</strong>. The number of viewers reaches a <strong>maximum of \\(980\\) after \\(5\\) hours</strong>.</p>
+      <p>According to the model, <strong>how many viewers are watching \\(7\\) hours after the livestream begins</strong>?</p>`,
+    answer: "852 viewers",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par38551",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "AQ",
+    difficulty: 3,
+    tags: ["minimum", "vertex-form", "find-leading-coefficient", "evaluate-function", "temperature"],
+    text: `<p>The temperature of a chemical solution is modeled as a quadratic function of the number of minutes after an experiment begins. At the beginning of the experiment, the temperature is <strong>\\(84^\\circ\\mathrm{C}\\)</strong>. The temperature reaches a <strong>minimum of \\(48^\\circ\\mathrm{C}\\) after \\(6\\) minutes</strong>.</p>
+      <p>According to the model, <strong>what is the temperature \\(10\\) minutes after the experiment begins</strong>?</p>`,
+    answer: "64°C",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+    {
+    id: "Par76171",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "WE",
+    difficulty: 3,
+    tags: ["maximum", "vertex-form", "find-leading-coefficient", "sum-of-values", "projectile-motion"],
+    text: `<p>A ball is launched into the air. Its height, in feet, \\(t\\) seconds after it is launched can be modeled by a quadratic function. The ball reaches a <strong>maximum height of \\(45\\) feet after \\(3\\) seconds</strong>. After \\(1\\) second, the ball is \\(29\\) feet above the ground.</p>
+      <p>What is the <strong>sum</strong>, in feet, of the height of the ball after \\(2\\) seconds and its height after \\(5\\) seconds?</p>`,
+    answer: "70 feet",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par78716",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "GP",
+    difficulty: 3,
+    tags: ["maximum", "vertex-form", "find-leading-coefficient", "sum-of-values", "revenue"],
+    text: `<p>A theater models its daily revenue, in dollars, as a quadratic function of the number \\(x\\) of tickets sold above a certain baseline. The theater earns a <strong>maximum revenue of \\(\\$1{,}200\\) when \\(x = 40\\)</strong>. When \\(x = 30\\), the revenue is \\(\\$1{,}100\\).</p>
+      <p>What is the <strong>sum</strong>, in dollars, of the revenue when \\(x = 35\\) and the revenue when \\(x = 50\\)?</p>`,
+    answer: "$2,275",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par94580",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "PR",
+    difficulty: 3,
+    tags: ["maximum", "vertex-form", "find-leading-coefficient", "sum-of-values", "height"],
+    text: `<p>The path of a stream of water from a fountain can be modeled by a quadratic function, where \\(h(x)\\) is the height of the water, in feet, at a horizontal distance of \\(x\\) feet from the fountain. The water reaches a <strong>maximum height of \\(20\\) feet at a horizontal distance of \\(6\\) feet</strong>. At a horizontal distance of \\(2\\) feet, the water is \\(12\\) feet high.</p>
+      <p>What is the <strong>sum</strong>, in feet, of the height of the water at horizontal distances of \\(4\\) feet and \\(9\\) feet?</p>`,
+    answer: "33.5 feet",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par20338",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "PR",
+    difficulty: 3,
+    tags: ["maximum", "vertex-form", "find-leading-coefficient", "sum-of-values", "height"],
+    text: `<p>The upper edge of a decorative arch can be modeled by a quadratic function, where \\(H(x)\\) represents the height of the arch, in feet, \\(x\\) feet from its left reference point. The arch reaches a <strong>maximum height of \\(18\\) feet when \\(x = 8\\)</strong>. At \\(x = 4\\), the arch is \\(10\\) feet high.</p>
+      <p>What is the <strong>sum</strong>, in feet, of the height of the arch at \\(x = 6\\) and \\(x = 13\\)?</p>`,
+    answer: "21.5 feet",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par14552",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "AQ",
+    difficulty: 3,
+    tags: ["maximum", "vertex-form", "find-leading-coefficient", "sum-of-values", "projectile-motion"],
+    text: `<p>The height of a model rocket can be modeled by a quadratic function of time. The rocket reaches a <strong>maximum height of \\(125\\) meters after \\(5\\) seconds</strong>. After \\(3\\) seconds, the rocket is \\(109\\) meters above the ground.</p>
+      <p>What is the <strong>sum</strong>, in meters, of the rocket's height after \\(4\\) seconds and its height after \\(8\\) seconds?</p>`,
+    answer: "210 meters",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par89103",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "AQ",
+    difficulty: 3,
+    tags: ["maximum", "vertex-form", "find-leading-coefficient", "sum-of-values", "profit"],
+    text: `<p>A company models its weekly profit, in dollars, as a quadratic function \\(P(x)\\), where \\(x\\) represents the number of units of a product sold. The company earns a <strong>maximum profit of \\(\\$5{,}000\\) when \\(60\\) units are sold</strong>. When \\(50\\) units are sold, the profit is \\(\\$4{,}800\\).</p>
+      <p>What is the <strong>sum</strong>, in dollars, of the company's predicted profit when \\(55\\) units are sold and when \\(70\\) units are sold?</p>`,
+    answer: "$9,750",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par67258",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "AQ",
+    difficulty: 3,
+    tags: ["maximum", "vertex-form", "find-leading-coefficient", "sum-of-values", "height"],
+    text: `<p>During a jump, the height of a dolphin above the water can be modeled by a quadratic function of time. The dolphin reaches a <strong>maximum height of \\(16\\) feet after \\(2\\) seconds</strong>. After \\(1\\) second, the dolphin is \\(12\\) feet above the water.</p>
+      <p>What is the <strong>sum</strong>, in feet, of the dolphin's height after \\(1.5\\) seconds and its height after \\(3.5\\) seconds?</p>`,
+    answer: "22 feet",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par74923",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "AQ",
+    difficulty: 3,
+    tags: ["maximum", "vertex-form", "find-leading-coefficient", "sum-of-values", "ticket-sales"],
+    text: `<p>A concert venue models the number of tickets sold as a quadratic function \\(T(x)\\), where \\(x\\) is the ticket price, in dollars. The venue sells a <strong>maximum of \\(800\\) tickets when the ticket price is \\(\\$25\\)</strong>. When the ticket price is \\(\\$20\\), \\(750\\) tickets are sold.</p>
+      <p>What is the <strong>sum</strong> of the number of tickets predicted to be sold when the ticket price is \\(\\$23\\) and when the ticket price is \\(\\$30\\)?</p>`,
+    answer: "1,542 tickets",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+    {
+    id: "Par13058",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "WE",
+    difficulty: 3,
+    tags: ["maximum", "vertex-form", "solve-for-input", "two-solutions", "temperature"],
+    text: `<p>A quadratic function provides an approximation of the outdoor temperature \\(T(t)\\), in degrees Celsius, \\(t\\) hours after \\(6{:}00\\) a.m., where \\(0 \\le t \\le 12\\). According to the function, the temperature is \\(19\\) degrees Celsius at \\(6{:}00\\) a.m. and reaches a maximum of \\(28\\) degrees Celsius \\(6\\) hours later. The function also indicates that the temperature is \\(27\\) degrees Celsius \\(t\\) hours after \\(6{:}00\\) a.m. What is a <strong>possible value of \\(t\\)</strong>?</p>`,
+    answer: "4 or 8 hours",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par76934",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "GP",
+    difficulty: 3,
+    tags: ["maximum", "vertex-form", "solve-for-input", "two-solutions", "revenue"],
+    text: `<p>A quadratic function provides an approximation of a bakery's daily revenue \\(R(x)\\), in dollars, when the price of a pastry is increased by \\(x\\) dollars above its original price, where \\(0 \\le x \\le 6\\). According to the function, the daily revenue is \\(\\$378\\) at the original price and reaches a maximum of \\(\\$450\\) when the price is increased by \\(\\$3\\). The function also indicates that the daily revenue is \\(\\$432\\) when the price is increased by \\(x\\) dollars. What is a <strong>possible value of \\(x\\)</strong>?</p>`,
+    answer: "$1.50 or $4.50",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par68393",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "PR",
+    difficulty: 3,
+    tags: ["maximum", "vertex-form", "solve-for-input", "two-solutions", "depth"],
+    text: `<p>A quadratic function provides an approximation of the water depth \\(D(t)\\), in meters, at a harbor \\(t\\) hours after midnight, where \\(0 \\le t \\le 8\\). According to the function, the water depth is \\(2.2\\) meters at midnight and reaches a maximum of \\(3.8\\) meters \\(4\\) hours after midnight. The function also indicates that the water depth is \\(2.9\\) meters \\(t\\) hours after midnight. What is a <strong>possible value of \\(t\\)</strong>?</p>`,
+    answer: "1 or 7 hours",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par67953",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "PR",
+    difficulty: 3,
+    tags: ["minimum", "vertex-form", "solve-for-input", "two-solutions", "sound-level"],
+    text: `<p>A quadratic function provides an approximation of the sound level \\(S(t)\\), in decibels, in a library \\(t\\) hours after noon, where \\(0 \\le t \\le 6\\). According to the function, the sound level is \\(60\\) decibels at noon and reaches a minimum of \\(42\\) decibels \\(3\\) hours after noon. The function also indicates that the sound level is \\(46.5\\) decibels \\(t\\) hours after noon. What is a <strong>possible value of \\(t\\)</strong>?</p>`,
+    answer: "1.5 or 4.5 hours",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par63953",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "AQ",
+    difficulty: 3,
+    tags: ["maximum", "vertex-form", "solve-for-input", "two-solutions", "height"],
+    text: `<p>A quadratic function provides an approximation of the height \\(H(x)\\), in meters, of a garden arch above level ground at a horizontal distance of \\(x\\) meters from its left end, where \\(0 \\le x \\le 8\\). According to the function, the arch is \\(1\\) meter above the ground at its left end and reaches a maximum height of \\(5\\) meters \\(4\\) meters from its left end. The function also indicates that the arch is \\(4.75\\) meters above the ground at a horizontal distance of \\(x\\) meters from its left end. What is a <strong>possible value of \\(x\\)</strong>?</p>`,
+    answer: "3 or 5 meters",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par15057",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "AQ",
+    difficulty: 3,
+    tags: ["maximum", "vertex-form", "solve-for-input", "two-solutions", "fuel-efficiency"],
+    text: `<p>A quadratic function provides an approximation of a car's fuel efficiency \\(F(x)\\), in miles per gallon, when its speed is \\(x\\) miles per hour above \\(20\\) miles per hour, where \\(0 \\le x \\le 60\\). According to the function, the fuel efficiency is \\(27\\) miles per gallon at \\(20\\) miles per hour and reaches a maximum of \\(36\\) miles per gallon at \\(50\\) miles per hour. The function also indicates that the fuel efficiency is \\(35\\) miles per gallon when the car's speed is \\(x\\) miles per hour above \\(20\\) miles per hour. What is a <strong>possible value of \\(x\\)</strong>?</p>`,
+    answer: "20 or 40 miles per hour",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par13868",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "AQ",
+    difficulty: 3,
+    tags: ["maximum", "vertex-form", "solve-for-input", "two-solutions"],
+    text: `<p>A quadratic function provides an approximation of the number of visitors \\(V(t)\\) at a festival \\(t\\) hours after it opens, where \\(0 \\le t \\le 6\\). According to the function, there are \\(540\\) visitors when the festival opens, and the maximum number of visitors is \\(620\\), reached \\(2\\) hours after opening. The function also indicates that there are \\(575\\) visitors \\(t\\) hours after the festival opens. What is a <strong>possible value of \\(t\\)</strong>?</p>`,
+    answer: "0.5 or 3.5 hours",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par26023",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "AQ",
+    difficulty: 3,
+    tags: ["minimum", "vertex-form", "solve-for-input", "two-solutions", "percentages"],
+    text: `<p>A quadratic function provides an approximation of the percentage \\(P(t)\\) of defective items produced by a machine \\(t\\) hours after a work shift begins, where \\(0 \\le t \\le 8\\). According to the function, \\(6\\%\\) of the items produced when the shift begins are defective, and the minimum percentage is \\(2\\%\\), reached \\(4\\) hours after the shift begins. The function also indicates that \\(4.25\\%\\) of the items produced \\(t\\) hours after the shift begins are defective. What is a <strong>possible value of \\(t\\)</strong>?</p>`,
+    answer: "1 or 7 hours",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+    {
+    id: "Par25917",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "WE",
+    difficulty: 3,
+    tags: ["vertex-form", "find-leading-coefficient", "evaluate-function", "absolute-value"],
+    text: `<p>The quadratic function \\(g\\) has a vertex at \\((2, 7)\\) and passes through the points where \\(g(-1) = -20\\) and \\(g(4) = -5\\). What is the <strong>value</strong> of</p>
+      <p class="eq">\\(\\dfrac{\\left|g(1)\\right| + 2g(3)}{3}\\)?</p>`,
+    answer: "4",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par74695",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "GP",
+    difficulty: 3,
+    tags: ["vertex-form", "find-leading-coefficient", "evaluate-function", "absolute-value"],
+    text: `<p>The quadratic function \\(h\\) has a vertex at \\((-2, -5)\\) and passes through the points where \\(h(-4) = 3\\) and \\(h(1) = 13\\). What is the <strong>value</strong> of</p>
+      <p class="eq">\\(\\left(h(-1)\\right)^2 + \\left|h(0)\\right|\\)?</p>`,
+    answer: "12",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par24864",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "PR",
+    difficulty: 3,
+    tags: ["vertex-form", "find-leading-coefficient", "evaluate-function", "absolute-value"],
+    text: `<p>The quadratic function \\(p\\) has a vertex at \\((1, 6)\\) and passes through the points where \\(p(-2) = -12\\) and \\(p(3) = -2\\). What is the <strong>value</strong> of</p>
+      <p class="eq">\\(\\dfrac{\\left|p(4)\\right| + p(0)}{2}\\)?</p>`,
+    answer: "8",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par26772",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "PR",
+    difficulty: 3,
+    tags: ["vertex-form", "find-leading-coefficient", "evaluate-function", "function-notation"],
+    text: `<p>The quadratic function \\(f\\) has a vertex at \\((-1, 8)\\) and passes through the points where \\(f(-3) = 4\\) and \\(f(2) = -1\\). What is the <strong>value</strong> of</p>
+      <p class="eq">\\(\\dfrac{f(0) \\cdot f(1)}{f(-2)}\\)?</p>`,
+    answer: "4",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par45919",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "AQ",
+    difficulty: 3,
+    tags: ["vertex-form", "find-leading-coefficient", "evaluate-function", "absolute-value"],
+    text: `<p>The quadratic function \\(q\\) has a vertex at \\((3, -4)\\) and passes through the points where \\(q(1) = 4\\) and \\(q(6) = 14\\). What is the <strong>value</strong> of</p>
+      <p class="eq">\\(\\left|q(2) \\cdot q(4)\\right| + 3q(1)\\)?</p>`,
+    answer: "16",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par63451",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "AQ",
+    difficulty: 3,
+    tags: ["vertex-form", "find-leading-coefficient", "evaluate-function", "absolute-value"],
+    text: `<p>The quadratic function \\(r\\) has a vertex at \\((-4, 5)\\) and passes through the points where \\(r(-6) = -3\\) and \\(r(0) = -27\\). What is the <strong>value</strong> of</p>
+      <p class="eq">\\(\\dfrac{r(-3) + 2\\left|r(-5)\\right| + \\left|r(1)\\right|}{3}\\)?</p>`,
+    answer: "18",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par95920",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "AQ",
+    difficulty: 3,
+    tags: ["vertex-form", "find-leading-coefficient", "evaluate-function", "absolute-value"],
+    text: `<p>The quadratic function \\(s\\) has a vertex at \\((2, -3)\\) and passes through the points where \\(s(0) = 5\\) and \\(s(5) = 15\\). What is the <strong>value</strong> of</p>
+      <p class="eq">\\(\\left|s(1) \\cdot s(3)\\right| + \\left|s(2)\\right|\\)?</p>`,
+    answer: "4",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par67534",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "AQ",
+    difficulty: 3,
+    tags: ["vertex-form", "find-leading-coefficient", "evaluate-function", "absolute-value"],
+    text: `<p>The quadratic function \\(t\\) has a vertex at \\((-1, 4)\\) and passes through the points where \\(t(-3) = 0\\) and \\(t(2) = -5\\). What is the <strong>value</strong> of</p>
+      <p class="eq">\\(\\dfrac{\\left|t(0)\\right| + 2\\left|t(-2)\\right| + \\left|t(1)\\right|}{3}\\)?</p>`,
+    answer: "3",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+    {
+    id: "Par78132",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "WE",
+    difficulty: 3,
+    tags: ["vertex", "axis-of-symmetry", "unknown-coefficients", "inequalities"],
+    text: `<p class="eq">\\(f(x) = ax^2 - 12x + c\\)</p>
+      <p>In the given quadratic function, \\(a\\) and \\(c\\) are constants. The graph of \\(y = f(x)\\) in the \\(xy\\)-plane is a parabola that <strong>opens upward</strong> and has a vertex at the point \\((h, k)\\), where \\(h\\) and \\(k\\) are constants. If</p>
+      <p class="eq">\\(k &lt; -20\\)</p>
+      <p>and</p>
+      <p class="eq">\\(f(1) = f(5),\\)</p>
+      <p>which of the following <strong>must be true</strong>?</p>
+      <p>I. \\(c &lt; 0\\)<br>II. \\(a \\ge 2\\)</p>
+      <div class="mc-choices">
+        <div class="mc-choice"><span class="mc-label">A</span><span>I only</span></div>
+        <div class="mc-choice"><span class="mc-label">B</span><span>II only</span></div>
+        <div class="mc-choice correct"><span class="mc-label">C</span><span>I and II</span></div>
+        <div class="mc-choice"><span class="mc-label">D</span><span>Neither I nor II</span></div>
+      </div>`,
+    answer: "C",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par21037",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "GP",
+    difficulty: 3,
+    tags: ["vertex", "axis-of-symmetry", "unknown-coefficients", "inequalities"],
+    text: `<p class="eq">\\(g(x) = ax^2 + 16x + c\\)</p>
+      <p>In the given quadratic function, \\(a\\) and \\(c\\) are constants. The graph of \\(y = g(x)\\) in the \\(xy\\)-plane is a parabola that <strong>opens upward</strong> and has a vertex at the point \\((h, k)\\). If</p>
+      <p class="eq">\\(k &lt; -10\\)</p>
+      <p>and</p>
+      <p class="eq">\\(g(-6) = g(2),\\)</p>
+      <p>which of the following <strong>must be true</strong>?</p>
+      <p>I. \\(c &lt; 0\\)<br>II. \\(a \\ge 3\\)</p>
+      <div class="mc-choices">
+        <div class="mc-choice"><span class="mc-label">A</span><span>I only</span></div>
+        <div class="mc-choice correct"><span class="mc-label">B</span><span>II only</span></div>
+        <div class="mc-choice"><span class="mc-label">C</span><span>I and II</span></div>
+        <div class="mc-choice"><span class="mc-label">D</span><span>Neither I nor II</span></div>
+      </div>`,
+    answer: "B",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par12750",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "PR",
+    difficulty: 3,
+    tags: ["vertex", "axis-of-symmetry", "unknown-coefficients", "inequalities"],
+    text: `<p class="eq">\\(p(x) = ax^2 + 18x + c\\)</p>
+      <p>In the given quadratic function, \\(a\\) and \\(c\\) are constants. The graph of \\(y = p(x)\\) in the \\(xy\\)-plane is a parabola that <strong>opens downward</strong> and has a vertex at the point \\((h, k)\\). If</p>
+      <p class="eq">\\(k &gt; 30\\)</p>
+      <p>and</p>
+      <p class="eq">\\(p(1) = p(5),\\)</p>
+      <p>which of the following <strong>must be true</strong>?</p>
+      <p>I. \\(c &gt; 0\\)<br>II. \\(a \\le -4\\)</p>
+      <div class="mc-choices">
+        <div class="mc-choice correct"><span class="mc-label">A</span><span>I only</span></div>
+        <div class="mc-choice"><span class="mc-label">B</span><span>II only</span></div>
+        <div class="mc-choice"><span class="mc-label">C</span><span>I and II</span></div>
+        <div class="mc-choice"><span class="mc-label">D</span><span>Neither I nor II</span></div>
+      </div>`,
+    answer: "A",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par73459",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "PR",
+    difficulty: 3,
+    tags: ["vertex", "axis-of-symmetry", "unknown-coefficients", "inequalities"],
+    text: `<p class="eq">\\(q(x) = ax^2 + 20x + c\\)</p>
+      <p>In the given quadratic function, \\(a\\) and \\(c\\) are constants. The graph of \\(y = q(x)\\) in the \\(xy\\)-plane is a parabola that <strong>opens upward</strong> and has a vertex at the point \\((h, k)\\). If</p>
+      <p class="eq">\\(k &lt; 0\\)</p>
+      <p>and</p>
+      <p class="eq">\\(q(-7) = q(-3),\\)</p>
+      <p>which of the following <strong>must be true</strong>?</p>
+      <p>I. \\(c &lt; 0\\)<br>II. \\(a \\ge 3\\)</p>
+      <div class="mc-choices">
+        <div class="mc-choice"><span class="mc-label">A</span><span>I only</span></div>
+        <div class="mc-choice"><span class="mc-label">B</span><span>II only</span></div>
+        <div class="mc-choice"><span class="mc-label">C</span><span>I and II</span></div>
+        <div class="mc-choice correct"><span class="mc-label">D</span><span>Neither I nor II</span></div>
+      </div>`,
+    answer: "D",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par39810",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "AQ",
+    difficulty: 3,
+    tags: ["vertex", "axis-of-symmetry", "unknown-coefficients", "inequalities"],
+    text: `<p class="eq">\\(r(x) = ax^2 - 12x + c\\)</p>
+      <p>In the given quadratic function, \\(a\\) and \\(c\\) are constants. The graph of \\(y = r(x)\\) in the \\(xy\\)-plane is a parabola that <strong>opens downward</strong> and has a vertex at the point \\((h, k)\\). If</p>
+      <p class="eq">\\(k &gt; 20\\)</p>
+      <p>and</p>
+      <p class="eq">\\(r(-5) = r(-1),\\)</p>
+      <p>which of the following <strong>must be true</strong>?</p>
+      <p>I. \\(c &gt; 0\\)<br>II. \\(a \\le -2\\)</p>
+      <div class="mc-choices">
+        <div class="mc-choice"><span class="mc-label">A</span><span>I only</span></div>
+        <div class="mc-choice"><span class="mc-label">B</span><span>II only</span></div>
+        <div class="mc-choice correct"><span class="mc-label">C</span><span>I and II</span></div>
+        <div class="mc-choice"><span class="mc-label">D</span><span>Neither I nor II</span></div>
+      </div>`,
+    answer: "C",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par79283",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "AQ",
+    difficulty: 3,
+    tags: ["vertex", "axis-of-symmetry", "unknown-coefficients", "inequalities"],
+    text: `<p class="eq">\\(s(x) = ax^2 - 24x + c\\)</p>
+      <p>In the given quadratic function, \\(a\\) and \\(c\\) are constants. The graph of \\(y = s(x)\\) in the \\(xy\\)-plane is a parabola that <strong>opens upward</strong> and has a vertex at the point \\((h, k)\\). If</p>
+      <p class="eq">\\(k &lt; -50\\)</p>
+      <p>and</p>
+      <p class="eq">\\(s(2) = s(6),\\)</p>
+      <p>which of the following <strong>must be true</strong>?</p>
+      <p>I. \\(c &lt; 0\\)<br>II. \\(a \\ge 4\\)</p>
+      <div class="mc-choices">
+        <div class="mc-choice correct"><span class="mc-label">A</span><span>I only</span></div>
+        <div class="mc-choice"><span class="mc-label">B</span><span>II only</span></div>
+        <div class="mc-choice"><span class="mc-label">C</span><span>I and II</span></div>
+        <div class="mc-choice"><span class="mc-label">D</span><span>Neither I nor II</span></div>
+      </div>`,
+    answer: "A",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par38291",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "AQ",
+    difficulty: 3,
+    tags: ["vertex", "axis-of-symmetry", "unknown-coefficients", "inequalities"],
+    text: `<p class="eq">\\(t(x) = ax^2 - 24x + c\\)</p>
+      <p>In the given quadratic function, \\(a\\) and \\(c\\) are constants. The graph of \\(y = t(x)\\) in the \\(xy\\)-plane is a parabola that <strong>opens downward</strong> and has a vertex at the point \\((h, k)\\). If</p>
+      <p class="eq">\\(k &gt; 40\\)</p>
+      <p>and</p>
+      <p class="eq">\\(t(-5) = t(-1),\\)</p>
+      <p>which of the following <strong>must be true</strong>?</p>
+      <p>I. \\(c &gt; 10\\)<br>II. \\(a \\le -4\\)</p>
+      <div class="mc-choices">
+        <div class="mc-choice"><span class="mc-label">A</span><span>I only</span></div>
+        <div class="mc-choice correct"><span class="mc-label">B</span><span>II only</span></div>
+        <div class="mc-choice"><span class="mc-label">C</span><span>I and II</span></div>
+        <div class="mc-choice"><span class="mc-label">D</span><span>Neither I nor II</span></div>
+      </div>`,
+    answer: "B",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  {
+    id: "Par11348",
+    topic: "parabola",
+    subtopic: "vertex",
+    problem: 1,
+    questionType: "AQ",
+    difficulty: 3,
+    tags: ["vertex", "axis-of-symmetry", "unknown-coefficients", "inequalities"],
+    text: `<p class="eq">\\(v(x) = ax^2 - 30x + c\\)</p>
+      <p>In the given quadratic function, \\(a\\) and \\(c\\) are constants. The graph of \\(y = v(x)\\) in the \\(xy\\)-plane is a parabola that <strong>opens upward</strong> and has a vertex at the point \\((h, k)\\). If</p>
+      <p class="eq">\\(k &lt; -80\\)</p>
+      <p>and</p>
+      <p class="eq">\\(v(1) = v(9),\\)</p>
+      <p>which of the following <strong>must be true</strong>?</p>
+      <p>I. \\(c &lt; 0\\)<br>II. \\(a \\ge 3\\)</p>
+      <div class="mc-choices">
+        <div class="mc-choice"><span class="mc-label">A</span><span>I only</span></div>
+        <div class="mc-choice"><span class="mc-label">B</span><span>II only</span></div>
+        <div class="mc-choice correct"><span class="mc-label">C</span><span>I and II</span></div>
+        <div class="mc-choice"><span class="mc-label">D</span><span>Neither I nor II</span></div>
+      </div>`,
+    answer: "C",
+    graph: null,
+    graphChoices: null,
+    steps: null,
+    screenshot: "",
+    videoId: "",
+  },
+
+  // Parabola - X-Intercepts
 ];

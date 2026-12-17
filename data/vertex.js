@@ -72,19 +72,19 @@ const vertex = {
     // Problem 7
 
     {
-      ...asWorked("Par-Vert-7-E-1"),
-      ...asGuided("Par-Vert-7-GP-1"),
-      practice: asPractice(["Par-Vert-7-Q-1", "Par-Vert-7-Q-2"]),
-      additionalPractice: asAdditional(["Par-Vert-7-AQ-1", "Par-Vert-7-AQ-2", "Par-Vert-7-AQ-3"]),
+      ...asWorked("Par53992"),
+      ...asGuided("Par50697"),
+      practice: asPractice(["Par82510", "Par73919"]),
+      additionalPractice: asAdditional(["Par43366", "Par95357", "Par51416"]),
     },
 
     // Problem 8
 
     {
-      ...asWorked("Par-Vert-8-E-1"),
-      ...asGuided("Par-Vert-8-GP-1"),
-      practice: asPractice(["Par-Vert-8-Q-1", "Par-Vert-8-Q-2"]),
-      additionalPractice: asAdditional(["Par-Vert-8-AQ-1", "Par-Vert-8-AQ-2", "Par-Vert-8-AQ-3", "Par-Vert-8-AQ-4"]),
+      ...asWorked("Par16595"),
+      ...asGuided("Par62593"),
+      practice: asPractice(["Par65886", "Par42620"]),
+      additionalPractice: asAdditional(["Par92631", "Par21329", "Par22939", "Par51978"]),
     },
   ],
 };
