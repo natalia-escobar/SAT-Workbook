@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Site unavailable</title>
+<style>
+  :root {
+    --bg: #f4f5f7;
+    --card: #ffffff;
+    --ink: #1c1f26;
+    --muted: #626a78;
+    --line: #dfe2e8;
+    --alert: #b3261e;
+    --alert-bg: #fdecea;
+    --ok: #1b6e3c;
+    --ok-bg: #e6f4ea;
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+  }
+  .card {
+    width: 100%;
+    max-width: 560px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-top: 4px solid var(--alert);
+    border-radius: 6px;
+    padding: 36px 32px 28px;
+    transition: border-color 0.4s ease;
+  }
+  .badge {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--alert);
+    background: var(--alert-bg);
+    padding: 4px 10px;
+    border-radius: 3px;
+    margin-bottom: 18px;
+  }
+  h1 {
+    font-size: 26px;
+    line-height: 1.25;
+    margin: 0 0 12px;
+    text-wrap: balance;
+  }
+  p { margin: 0 0 14px; color: var(--muted); }
+  p strong { color: var(--ink); }
+  dl {
+    margin: 22px 0;
+    padding: 16px 0;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 8px 20px;
+    font-size: 14px;
+  }
+  dt { color: var(--muted); }
+  dd {
+    margin: 0;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-variant-numeric: tabular-nums;
+    overflow-wrap: anywhere;
+  }
+  button, .link-btn {
+    display: inline-block;
+    font: inherit;
+    font-weight: 600;
+    font-size: 15px;
+    color: #fff;
+    background: var(--ink);
+    border: 0;
+    border-radius: 4px;
+    padding: 11px 18px;
+    cursor: pointer;
+    text-decoration: none;
+  }
+  button:focus-visible, .link-btn:focus-visible {
+    outline: 3px solid #7aa7ff;
+    outline-offset: 2px;
+  }
+  .fine { font-size: 12px; margin: 18px 0 0; }
+  #case {
+    margin-top: 20px;
+    padding: 18px 18px 4px;
+    background: var(--alert-bg);
+    border-left: 3px solid var(--alert);
+    border-radius: 4px;
+  }
+  #case h2 { font-size: 17px; margin: 0 0 10px; color: var(--alert); }
+  #case p { color: var(--ink); font-size: 14px; }
+  #case dl { margin: 14px 0; border-color: #f0c7c3; }
+
+  @media (max-width: 420px) {
+    .card { padding: 28px 20px 22px; }
+    h1 { font-size: 22px; }
+    dl { grid-template-columns: 1fr; gap: 2px 0; }
+    dd { margin-bottom: 8px; }
+  }
+</style>
+</head>
+<body>
+  <main class="card" aria-live="polite">
+
+    <!-- What the boss sees first -->
+    <section class="notice">
+      <span class="badge">Access suspended</span>
+      <h1>This site is temporarily unavailable</h1>
+      <p><strong>becktestprep.com</strong> has been taken offline pending a content review. Visitors cannot access any pages until the review is resolved.</p>
+      <p>Please try again later.</p>
+      <dl>
+        <dt>Status</dt><dd>Suspended (under review)</dd>
+        <dt>Case reference</dt><dd>CR-2026-048817</dd>
+        <dt>Effective</dt><dd id="when">Today</dd>
+      </dl>
+      <button type="button" id="details" aria-expanded="false" aria-controls="case">View case details</button>
+      <div id="case" hidden>
+        <h2>Copyright infringement complaint</h2>
+        <p>A rights holder has reported that material published on this site reproduces protected test content without authorization.</p>
+        <p>Access to all pages is suspended until the complaint is resolved. The reported material must be removed or the complaint formally disputed before service can be restored.</p>
+        <dl>
+          <dt>Complaint type</dt><dd>Copyright (reproduction of protected content)</dd>
+          <dt>Complainant</dt><dd>Withheld pending review</dd>
+          <dt>Items reported</dt><dd>Multiple pages</dd>
+        </dl>
+      </div>
+      <p class="fine">Error 451 &middot; Content unavailable</p>
+    </section>
+
+  </main>
+
+<script>
+  // Stamp today's date so the notice looks fresh whenever it is opened.
+  document.getElementById('when').textContent =
+    new Date().toLocaleString('en-US', { dateStyle: 'long', timeStyle: 'short' });
+
+  // Toggle the case details panel.
+  var btn = document.getElementById('details');
+  var panel = document.getElementById('case');
+  btn.addEventListener('click', function () {
+    var open = panel.hidden;
+    panel.hidden = !open;
+    btn.setAttribute('aria-expanded', String(open));
+    btn.textContent = open ? 'Hide case details' : 'View case details';
+  });
+</script>
+</body>
+</html>
