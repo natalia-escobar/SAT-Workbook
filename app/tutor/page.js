@@ -4,6 +4,7 @@
 import Link from "next/link";
 import { getMyProfile, getMyStudents } from "@/lib/tutor";
 import { AssignWorkButton } from "@/components/AssignWork";
+import StudentSearch from "@/components/StudentSearch";
 
 export const dynamic = "force-dynamic";
 
@@ -159,8 +160,18 @@ export default async function TutorHome() {
 
       {!isAdmin && <GroupedStudents students={students} />}
       
-      {isAdmin &&
-        groups.map((g) => (
+      {isAdmin && (
+        <StudentSearch
+          students={students.map((s) => ({
+            id: s.id,
+            name: s.full_name,
+            tutor: s.tutor?.name ?? "No tutor assigned",
+            classLabel: s.class_label,
+            groups: (s.groups ?? []).map((g) => g.name),
+            lastActive: fmtDate(s.lastActive),
+          }))}
+        >
+        {groups.map((g) => (
           <details key={g.key} open={g.students.length <= 3} style={{ marginTop: 16 }}>
             <summary
               style={{
@@ -200,8 +211,10 @@ export default async function TutorHome() {
             <div style={{ paddingLeft: 16 }}>
               <GroupedStudents students={g.students} />
             </div>
-          </details>
+            </details>
         ))}
+        </StudentSearch>
+      )}
     </main>
   );
 }
