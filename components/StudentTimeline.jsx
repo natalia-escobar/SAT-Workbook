@@ -214,7 +214,7 @@ export function QuestionLabel({ question, index, showId }) {
     <span style={{ fontSize: 13, color: "#555" }}>
       {classroom ? (
         <>
-          <strong style={{ marginRight: 10 }}>{index + 1}.</strong>
+          <strong style={{ marginRight: 10 }}>{question.problem != null ? `${question.problem}.` : "–"}</strong>
           {question.type ?? ""}
         </>
       ) : (

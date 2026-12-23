@@ -5,7 +5,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getStudentReport } from "@/lib/tutor";
-import StudentTimeline from "@/components/StudentTimeline";
+import StudentReport from "@/components/StudentReport";
 import { AssignWorkButton } from "@/components/AssignWork";
 
 export const dynamic = "force-dynamic";
@@ -15,7 +15,7 @@ export default async function StudentPage({ params }) {
   const report = await getStudentReport(studentId);
   if (!report) notFound();
 
-  const { student, timeline, overall, assigned } = report;
+  const { student, overall, openWork, days } = report;
 
   return (
     <main className="page">
@@ -29,7 +29,7 @@ export default async function StudentPage({ params }) {
       {student.class_label && <p style={{ color: "#777", fontSize: 14 }}>{student.class_label}</p>}
 
       {/* ── Overall progress, then lessons and quizzes newest first ── */}
-      <StudentTimeline timeline={timeline} overall={overall} assigned={assigned} viewer="tutor" studentId={student.id} />
+      <StudentReport studentId={student.id} overall={overall} openWork={openWork} days={days} />
     </main>
   );
 }
