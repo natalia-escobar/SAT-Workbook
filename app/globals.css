@@ -1070,3 +1070,7 @@ button.crumb:hover, .crumb.open { background: #f0f0ee; color: #1a1a1a; }
 .order-row .step-text { flex: 1; }
 .order-arrows { display: flex; gap: 4px; flex-shrink: 0; }
 .order-message { font-size: 13px; color: #A62D25; margin-top: 10px; text-align: center; }
+
+.skeleton-bar { background: #e6e6e3; border-radius: 4px; animation: skeleton-pulse 1.4s ease-in-out infinite; }
+@keyframes skeleton-pulse { 50% { opacity: .45; } }
+@media (prefers-reduced-motion: reduce) { .skeleton-bar { animation: none; } }

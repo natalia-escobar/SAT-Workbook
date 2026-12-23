@@ -2,9 +2,10 @@
 // Tutors see their own students, arranged by group. Admins see every student, by tutor
 // and then by group. Groups are created by admins on the Tutors screen.
 import Link from "next/link";
-import { getMyProfile, getMyStudents } from "@/lib/tutor";
 import { AssignWorkButton } from "@/components/AssignWork";
 import StudentSearch from "@/components/StudentSearch";
+import { requireTutor, getMyStudents } from "@/lib/tutor";
+
 
 export const dynamic = "force-dynamic";
 
@@ -108,7 +109,7 @@ function GroupedStudents({ students }) {
 }
 
 export default async function TutorHome() {
-  const me = await getMyProfile();
+  const me = await requireTutor();
   const students = await getMyStudents(me);
   const isAdmin = me.role === "admin";
 

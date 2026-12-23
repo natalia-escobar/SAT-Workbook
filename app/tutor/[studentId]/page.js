@@ -4,15 +4,15 @@
 // Click any question row to see the question, the student's answer, and the correct answer.
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { getStudentReport } from "@/lib/tutor";
 import StudentReport from "@/components/StudentReport";
 import { AssignWorkButton } from "@/components/AssignWork";
+import { requireTutor, getStudentReport } from "@/lib/tutor";
 
 export const dynamic = "force-dynamic";
 
 export default async function StudentPage({ params }) {
   const { studentId } = await params;
-  const report = await getStudentReport(studentId);
+  const [, report] = await Promise.all([requireTutor(), getStudentReport(studentId)]);
   if (!report) notFound();
 
   const { student, overall, openWork, days } = report;
